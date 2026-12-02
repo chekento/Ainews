@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-01 20:50 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-02 16:42 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **The Verge AI** | Products & Agents | 🖼️ | ● HIGH | [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date) |
-| 02 | **The Verge AI** | Products & Agents | 🖼️ | ● HIGH | [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report) |
-| 03 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race](https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/) |
-| 04 | **The Decoder** | Industry | 🖼️ | ◐ MED | [Google is finally showing website owners how much traffic AI-powered search actually sends them](https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/) |
-| 05 | **The Decoder** | Products & Agents | 🖼️ | ● HIGH | [Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million](https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/) |
-| 06 | **TechCrunch AI** | Infrastructure | ◈ | ● HIGH | [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/) |
-| 07 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Meta’s Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/) |
-| 08 | **NVIDIA Developer · provider monitor** | Safety & Security | ◈ | ● HIGH | [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSURmdXJJbzVaY2xtSTlCTFdOd2NjZEJlX0VwamVDNmRDMnduWDhFcWVRUWdCZDVaNUtxWW5hOHVPMkhyRmRHSnNDeXpqQkhmMDhiMGs2dVRUeHFiQTlMZXVKeWZNWGZGVjVqZjYwUVluVEtHd3NXUE9TazU4WFdlSG5UelJFYVFzQmxfZ3FpQzVWS01DdkUyNDQ2X0NXQkNLRXh6OFlodndZdw?oc=5) |
-| 09 | **The Decoder** | Compliance & Ethics | 🖼️ | ● HIGH | [UK AI Security Institute warns AI-driven model development is outpacing safeguards](https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/) |
-| 10 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 11 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) |
-| 12 | **Ollama Blog** | Industry | ◈ | ● HIGH | [- Ollama](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5zRlRDNVVXNW1UTEc1Y3AzWUdrLUVFcUQyMEZ5eVFZMmdISElyYkpRZnc0T3VjQVhhVHVxMnJNSVhpQQ?oc=5) |
+| 01 | **IEEE Spectrum AI** | Infrastructure | 🖼️ | ● HIGH | [The Proof That Shook Mathematics](https://spectrum.ieee.org/riemann-ai-proof) |
+| 02 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/) |
+| 03 | **Hugging Face Blog** | Open Source | ◈ | ● HIGH | [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) |
+| 04 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked) |
+| 05 | **Oracle Blogs · provider monitor** | Industry | ◈ | ● HIGH | [OCI and Cohere Expand Confidential AI on NVIDIA Blackwell](https://news.google.com/rss/articles/CBMikwFBVV95cUxOelMweUdaMEhFVnZVTkZlYkNDTDEzOXFvbG0yUXJiOWFHZU13TU8xS2VBMEJ5SGIyckJXUUlsY2p6N0RDS0dCcWRVaDVRSU5pRmFhWXN6YmxkT3dqRkQ4UVRIRnVsU1lTTmhNbkw5RWYxV0JpZUpKMm0zRHFNZGxGQk94a08yVUNGZUZ6ay1Yc2ZXV1k?oc=5) |
+| 06 | **IBM Research AI** | Research | ◈ | ● HIGH | [Writing quantum code with generative AI - IBM Research](https://news.google.com/rss/articles/CBMiXkFVX3lxTFByOTN4a1o5NnR3eVN6b01MQ0k3YjlsZzBITm5aU0ZETlpqVTFGNDlNclpPQ2lQalJRMFB3aV9mVjI0elY3ay1SWm9GUUNmZ3VyVGk4WDdhbktTVGNXRGc?oc=5) |
+| 07 | **Hugging Face Blog** | Open Source | ◈ | ● HIGH | [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) |
+| 08 | **The Decoder** | Safety & Security | 🖼️ | ● HIGH | [US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon](https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/) |
+| 09 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
+| 10 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Will Congress hunt Jensen Huang for sport?](https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics) |
+| 11 | **Perplexity** | Industry | ◈ | ● HIGH | [What to fix first - Perplexity](https://news.google.com/rss/articles/CBMiekFVX3lxTE5YUUhvWnBWYjBVRG1rSG9WUXRxRW9XN3l4V29MaU5Ecll4TDhrOVFWWkFja3Mzcl9kSmxBRmxEaF9QS3ZBRTlOY2JkWXNLMEd3d3ZXbWdhOHBHcU83TTNRenVIRmRUcHdDNGpqVlFGbG1UMzV5MWF1NlhB?oc=5) |
+| 12 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers](https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
