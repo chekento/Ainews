@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-05 18:54 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-06 00:53 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) |
-| 02 | **Mistral AI** | Frontier Models | ◈ | ● HIGH | [Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5) |
-| 03 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [Fireworks Nexus - Fireworks AI](https://news.google.com/rss/articles/CBMiQEFVX3lxTE84QTQ1cmU5c0ZCbjNNb0VVYkR4Q2Jqb095WHhZb0R3UFpRV0VGa3dGQWQwWHI4dzRCMFVfUUJwbUs?oc=5) |
-| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 05 | **Product Wire · Whisper** | Products & Agents | ◈ | ● HIGH | [VoiceStudio and whisper.cpp Lead 100 Speech Recognition Tools](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVhwWmw5RGo0Z3hNNW90aHVNQmZDMXNtdEEwM1lkM2QwdUgyS1Z5RzlidmhKOEZ0RlZ4UVFOVUdDYUlsTE1ycUd2ZjVYY3BTRFlzd2FSRmZCZ3ZFSFBkNzBKSC1NSnY5Sl96c0VSaWFYM2pjTDl0ZUh4ZGQzOHhNakRtOFpsXzlVazA0?oc=5) |
-| 06 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [- ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
-| 07 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) |
-| 08 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models](https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/) |
-| 09 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Audio Detector - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSFdJbWdpZmxoZnpGZTcxb0pOWGZuMU9ZdEVwUVZJX3BzNEdkQlNsazNZaXp2M2tZbE9xc1h3UEV5SVluLXowaHZCR213b2VUcWc?oc=5) |
-| 10 | **The Decoder** | Industry | 🖼️ | ◐ MED | [Doordash confirms hackers used AI tools to breach customer data across four countries](https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/) |
-| 11 | **The Verge AI** | Robotics & Embodied AI | 🖼️ | ● HIGH | [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation) |
-| 12 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 01 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 02 | **The Verge AI** | Safety & Security | 🖼️ | ● HIGH | [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) |
+| 03 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [- ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
+| 04 | **Mistral AI** | Frontier Models | ◈ | ● HIGH | [Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5) |
+| 05 | **Luma AI** | Industry | ◈ | ● HIGH | [Higgsfield vs Veo: Which Makes Better AI Video? - lumalabs.ai](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKRE1lM2lvdm55UWpGWnFEZzhjVmpSZGxjOEVwRWhnSHF6NDZDSXY3Z0VXTmNGWE9xc0NMamhiWVpmY1BsUHd6d3dUVHRPM0ktSGVDaA?oc=5) |
+| 06 | **Luma AI** | Industry | ◈ | ● HIGH | [Brand Asset Management: How Brand Teams Keep Logos, Colors and Characters Consistent - lumalabs.ai](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Jb0M2Wk1hb1ltcXBTWnEtU28tcGd1b2phQTlock9ROTNYZk1IZUFhbWRSZ2pyNG5OTkktcWpiSGpvcWN3RVhuU1JtX08wc09RUVQtWlhFYlRZenc?oc=5) |
+| 07 | **Luma AI** | Industry | ◈ | ● HIGH | [Creative Brief Template: How Design Teams Brief People and AI - lumalabs.ai](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjOUpzTHJiaWh2TDRvN3o2RFVUdFd2Wkk3c3MxZUQ1Z2dGdWpMaFBZdTVKajF1azBqNGhDMTk5WGVPRWk0WmRQOHhiTVdISTFNVXA1TldlbGloTV8x?oc=5) |
+| 08 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) |
+| 09 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 10 | **The Decoder** | Compliance & Ethics | 🖼️ | ● HIGH | [OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade](https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/) |
+| 11 | **The Decoder** | Industry | 🖼️ | ● HIGH | [The "Bitter Lesson" lesson now applies to the software that runs AI agents](https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/) |
+| 12 | **The Verge AI** | Safety & Security | 🖼️ | ● HIGH | [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
