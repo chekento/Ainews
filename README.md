@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-06 17:47 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-07 00:04 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **The Decoder** | Industry | 🖼️ | ◐ MED | [Why you shouldn't blindly trust AI predictions from Silicon Valley](https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/) |
-| 02 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/) |
-| 03 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music) |
-| 04 | **Mistral AI** | Frontier Models | ◈ | ● HIGH | [Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5) |
-| 05 | **Axios AI** | Industry | ◈ | ◐ MED | [AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout - Axios](https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5) |
-| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 07 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Less news coverage pushed Claude users to seek more voting guidance](https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/) |
-| 08 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 09 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Image & Video - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
-| 10 | **The Decoder** | Industry | 🖼️ | ● HIGH | [Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won't pay until humans understand it](https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/) |
-| 11 | **Character.AI** | Industry | ◈ | ● HIGH | [- Character.AI](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTF4ZGF4ZUdZLWFwVXU0QXJFN2dvTWFlcXctbE1IQUpmcE9DRmJETlNaYU9PTHkyOFdMRzU5YkJ2R0VEZ2k0QTBBZjZYcGFXRHVDWEhCVEhoX1NROXhTU1NSVFdzM1hBdkNqLXQ4RzdWRncyb2hxTHFOVGVmc2loZnBtWkpCWmwzeUtpQWlxQXhZUWc1d2NqZ3kxUEx0SHlH?oc=5) |
-| 12 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [Tidal Is Building a Safe Haven From AI Music Slop](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/) |
+| 01 | **VentureBeat AI** | Industry | ◈ | ◐ MED | [How to Build AI Agents That Enterprise Teams Can Trust - VentureBeat](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5) |
+| 02 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Audio Detector - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSFdJbWdpZmxoZnpGZTcxb0pOWGZuMU9ZdEVwUVZJX3BzNEdkQlNsazNZaXp2M2tZbE9xc1h3UEV5SVluLXowaHZCR213b2VUcWc?oc=5) |
+| 03 | **TechCrunch AI** | Products & Agents | ◈ | ● HIGH | [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) |
+| 04 | **Engadget AI** | Industry | ◈ | ◐ MED | [How Google Maps Uses AI To Forecast Traffic - Engadget](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Cd3drdXFpbWNiMUtJUmtjejlnNDcwTVQ3cXQtRkhQMjl2UDBnTWtlMmMyc0VKamtmZzl6clktMTNTcDJtUENpUXhxR0MwdFpjMGt1am9WZ0pSUTRLU1pJR1NYa1g1WXNYanJXZmZwTlhsWmdSQXNtUQ?oc=5) |
+| 05 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/) |
+| 06 | **Together AI Blog** | Industry | ◈ | ● HIGH | [- Together AI](https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVmdjVUdsdDlDcGdzMHd4OWZQX2FRWElsclZkVGpyZE1ybmx1b3p6YTV4NDB3V0FfVExGNUpjbWtKdmNWazlvYUo1MG54UnJHZlNDYl9OQU5GdnJiWmNJRzVOZ1IzOEc5VjFxZE9selEwY3dJM2hXbUFjbw?oc=5) |
+| 07 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/) |
+| 08 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 09 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 10 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Image & Video - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
+| 11 | **The Verge AI** | Products & Agents | 🖼️ | ● HIGH | [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) |
+| 12 | **LM Studio Blog** | Frontier Models | ◈ | ● HIGH | [qwen/qwen4-35b-a3b - LM Studio](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TY1hKeTlsakRPOE9jSG5YbUxCaVo5dGpRRnYySURZcFc3ajh6Zlh4aGEta2pUTVBOMFFNYzBlR0cwWlI1c2UzT2NBQWdfZEY0VkRPWXNQbU0?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
