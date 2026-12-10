@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-09 18:48 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-10 08:11 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **MIT News AI** | Infrastructure | 🖼️ | ● HIGH | [Data centers can produce pollution that is detectable from space, MIT study finds](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208) |
-| 02 | **GitHub AI & ML** | Products & Agents | 🖼️ | ● HIGH | [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) |
-| 03 | **The Verge AI** | Safety & Security | 🖼️ | ● HIGH | [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare) |
-| 04 | **The Decoder** | Products & Agents | 🖼️ | ● HIGH | [Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates](https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/) |
-| 05 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [Enable safe agentic payments through your agent with AgentCore payments](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/) |
-| 06 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/) |
-| 07 | **TechCrunch AI** | Products & Agents | ◈ | ● HIGH | [As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/) |
-| 08 | **TechCrunch AI** | Frontier Models | ◈ | ● HIGH | [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/) |
-| 09 | **The Verge AI** | Safety & Security | 🖼️ | ● HIGH | [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing) |
-| 10 | **Product Wire · Ideogram AI** | Products & Agents | ◈ | ● HIGH | [Ideogram Opens 4.6 Dev Weights With Commercial Limits](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVFXRzMySjUwd2RVSTdxSmJRUkVmaHV2cUhxME53dFE1TDZPM0UzSWFyMkRxaTBBTWZpcWVDQ3liOU9zV2dOUFM3eDREeWl4bFlxcWJWZUt2NFlWbWJKd3RLU0kzT1o4UGxwd0N1ZlNkWmRLcjg0VUhUMTJzTXRLZGFadlV0SldFYzlhemtkS1A?oc=5) |
-| 11 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Gemini 4 Carbon nears human practice gains on Earthborne Rangers](https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/) |
-| 12 | **Hugging Face Blog** | Open Source | ◈ | ● HIGH | [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) |
+| 01 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing](https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/) |
+| 02 | **Product Wire · Ideogram AI** | Products & Agents | ◈ | ● HIGH | [Ideogram releases open weights for 4.6 Dev, a 9.3B image-editing model that runs on a single 24GB GPU](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUo0aVFFdmpRNzVFbmtIQXZBRjl3WHZ2ZEk4TDhVQTJ3S0tHWGQ0XzB0TTVvMzVKd2thaFhCZm9kbWJsOHFUdjFTZjdwVVh0NGRZT1dGV1dKRmFPMTRCYnpRTlZDTDF5Q0tMZWpuLXQwT2s2SXRBcm5pcVlWSVpxU2ZHalZuSFIzSUhidWhTSmtDMFBYQjFMZlduR1BFTXc2N3RBOTFhZ3ZJNFZCRWsxWFpfOEpsOFFOMGQzZ0RYcFhVZWIxZ0JsbDdGd1A4NjA?oc=5) |
+| 03 | **Product Wire · Tavus** | Products & Agents | ◈ | ● HIGH | [Tavus introduces PAL Portal, giving its AI teammate a kiosk of its own](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwOTdoU3U0WDgtNUFvQTc2Wkh0Y1gzdV9yVGcyX3pfa0NqVC1EZVdpbkotUjZtMHA4UWVPMElMTzA3UQ?oc=5) |
+| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 06 | **MIT News AI** | Robotics & Embodied AI | 🖼️ | ● HIGH | [Reasoning system guides LLMs to choose the best problem-solving strategy](https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210) |
+| 07 | **arXiv cs.LG** | Safety & Security | ◈ | ● HIGH | [Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data](https://arxiv.org/abs/2612.13757) |
+| 08 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting](https://arxiv.org/abs/2612.13758) |
+| 09 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery](https://arxiv.org/abs/2612.13759) |
+| 10 | **arXiv cs.LG** | Safety & Security | ◈ | ● HIGH | [SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.13760) |
+| 11 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels](https://arxiv.org/abs/2612.13761) |
+| 12 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models](https://arxiv.org/abs/2612.13762) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
