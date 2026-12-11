@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-10 08:11 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-11 01:55 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing](https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/) |
-| 02 | **Product Wire · Ideogram AI** | Products & Agents | ◈ | ● HIGH | [Ideogram releases open weights for 4.6 Dev, a 9.3B image-editing model that runs on a single 24GB GPU](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUo0aVFFdmpRNzVFbmtIQXZBRjl3WHZ2ZEk4TDhVQTJ3S0tHWGQ0XzB0TTVvMzVKd2thaFhCZm9kbWJsOHFUdjFTZjdwVVh0NGRZT1dGV1dKRmFPMTRCYnpRTlZDTDF5Q0tMZWpuLXQwT2s2SXRBcm5pcVlWSVpxU2ZHalZuSFIzSUhidWhTSmtDMFBYQjFMZlduR1BFTXc2N3RBOTFhZ3ZJNFZCRWsxWFpfOEpsOFFOMGQzZ0RYcFhVZWIxZ0JsbDdGd1A4NjA?oc=5) |
-| 03 | **Product Wire · Tavus** | Products & Agents | ◈ | ● HIGH | [Tavus introduces PAL Portal, giving its AI teammate a kiosk of its own](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwOTdoU3U0WDgtNUFvQTc2Wkh0Y1gzdV9yVGcyX3pfa0NqVC1EZVdpbkotUjZtMHA4UWVPMElMTzA3UQ?oc=5) |
-| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 06 | **MIT News AI** | Robotics & Embodied AI | 🖼️ | ● HIGH | [Reasoning system guides LLMs to choose the best problem-solving strategy](https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210) |
-| 07 | **arXiv cs.LG** | Safety & Security | ◈ | ● HIGH | [Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data](https://arxiv.org/abs/2612.13757) |
-| 08 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting](https://arxiv.org/abs/2612.13758) |
-| 09 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery](https://arxiv.org/abs/2612.13759) |
-| 10 | **arXiv cs.LG** | Safety & Security | ◈ | ● HIGH | [SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.13760) |
-| 11 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels](https://arxiv.org/abs/2612.13761) |
-| 12 | **arXiv cs.LG** | Research | ◈ | ● HIGH | [Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models](https://arxiv.org/abs/2612.13762) |
+| 01 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/) |
+| 02 | **Product Wire · Veo** | Products & Agents | ◈ | ● HIGH | [Agnes Video 3.0 Preview vs Google Veo 3.1: 213 Elo Apart](https://news.google.com/rss/articles/CBMifEFVX3lxTE5neGZsRGxoZ2RYNFd3STJ5eS1kbmlxNlMtUVhhTGJsZXJwejduWXNsOEJfVHpES1FLcmVQUXB4TDlHVWJEZkNKX3BmX3pQaDA3c2p6V0dmUnN4azJGVFRpbmFpTmpXNUg3aFUxMDZuM3Y2TU9lU2hqT2tYTmQ?oc=5) |
+| 03 | **OrcaRouter · provider monitor** | Products & Agents | ◈ | ● HIGH | [Agnes Video 3.0 Preview vs Runway Gen 4.5: Workflow](https://news.google.com/rss/articles/CBMifEFVX3lxTE1LcnZ1X3I2Mk9qS0hZX1NYR3hJWktneHpicmxJcHJTdjltOGtCVDAydDljLXpuQ2ZpS0NfeWJRU0JuX0JDaUlBMHRwd2tBdnIwcnlHaUhqUWo4QmlSbXduem1sN1d0QVlXRzU5SHpBekpLUTkyaGs0NHBydlg?oc=5) |
+| 04 | **Anthropic News** | Safety & Security | ◈ | ● HIGH | [Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 06 | **DeepLearning.AI The Batch** | Industry | ◈ | ● HIGH | [Adapting Web Applications for AI Agents - DeepLearning.AI](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFhnek9yWGpCejVBOWpJQmxpdWRsREtNc3ptUHM4TVBiUDdrUmZONXplZWpnRktxX3hWZWw3V0EwTGpCVjY1Tll6VmRnQkJTdERhVnptMm5EZV9Tc2N5MjZPY29VVF9odHhiN0M5NmdwNjJXZ0pjQ0g2dDhpRXNVMw?oc=5) |
+| 07 | **WIRED AI** | Infrastructure | 🖼️ | ● HIGH | [The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/) |
+| 08 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Spending dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WMzdSQmkyTm5lRkx5eWR1ZXFLSTV1TG5JQnlPX3BTWXdwVnZfYnEwbVZoNXo3V3hTLTVpenpFUVYyd1lMb3FXY00zX1RRQQ?oc=5) |
+| 09 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/) |
+| 10 | **Baseten Blog** | Industry | ◈ | ● HIGH | [AI Leaders Dinner @ Indigo - San Francisco - Baseten](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYVZQR0VuS0Zkdl9uUnNSWDdHUlJoVU8yWEt0NXVFZ1ZucTFWa2ZIYklsMGFoM1o3VjdpdW43UXZCVmowTXlodUFkdGFVR1dmV0MzVDdVUW5sdjgtNmVfVzEzWUhCNjd2QVF0LXpjb2stXzZtMkNwTFBhQnFlNHJVT1pkZno?oc=5) |
+| 11 | **Mistral AI** | Frontier Models | ◈ | ● HIGH | [Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5) |
+| 12 | **Product Wire · Text Embeddings Inference** | Products & Agents | ◈ | ● HIGH | [Forrester TEI Model: 190% ROI with Observe by Snowflake](https://news.google.com/rss/articles/CBMiekFVX3lxTE5id2U1UGxaWmp0NC1UeDI0OUNtQlc5a0hyaUJncTktM1pyTWpxS0d0YlJMeGNseFFoOXlBS1diRG9GLUpNSWxfZXVlejdCZmZTS2cyNjlNbnRBUUF5dUR4SjBVOG5CVlFYUEQ2dFdDWTJRaWs5N1AyUC1n?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
