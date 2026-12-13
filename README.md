@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-13 01:28 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-13 14:57 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Product Wire · Ray-Ban Meta AI** | Products & Agents | ◈ | ● HIGH | [Ray-Ban Meta AI Glasses Distribution and Training in Columbus, OH](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRXdjdnhhM3FQczRfMFFRb0toRkxSX21JQnBLZzlKNmx3aFozSl9MRy15OUR1MjhqcjVzUXVIQkZ2WDdJMmhCV2psQk5fS2dYUmE1TzRHSlF1ZkltNXVWcmNsRWVfOHV4M3FGUDJzUHNSVHpwbFR2UnVHX3NlZ2UzZXRBSlhNVkkwOXlqZjBhaW40aWpLSV9TcERibk9oaERkWUs3NnlYaldHVzloZUtLOEthT3pob0NRZGM4M184RjE0TElDMnh6aUc3dUZSTVRFRmo0eDA5Z3UyTmZhZUxjbXl3UQ?oc=5) |
-| 02 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard > Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
-| 03 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 04 | **Luma AI** | Industry | ◈ | ● HIGH | [- app.lumalabs.ai](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qQUlUMmtXb3E5ZDdEREQ4Ri1VS3E3bEpEek5mWGxxUGdIUm13dW0tUnFYcDNRQjFqbmdtZWwwR0tSdw?oc=5) |
-| 05 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
+| 01 | **The Decoder** | Products & Agents | 🖼️ | ● HIGH | [GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes](https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/) |
+| 02 | **Stability AI** | Industry | ◈ | ● HIGH | [- Stability AI Platform](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4dlotd2xUTzRQbkdFQ1dCRFRPTUxpd3RqNEhBSEVXT19sLWRMbU5qRk9SQWQyemZZV0tIdHlfZk9mZDJvbVpjOGpWYWJjeXBfVjdYWm5SWQ?oc=5) |
+| 03 | **The Decoder** | Industry | 🖼️ | ◐ MED | [Messy, open-ended tasks might not be the permanent wall for AI that critics expect](https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/) |
+| 04 | **www.tokenpost.com · provider monitor** | Industry | ◈ | ● HIGH | [PaddlePaddle Records Tie Baidu ERNIE Development to Nvidia B300-Class Hardware](https://news.google.com/rss/articles/CBMiW0FVX3lxTE11NlBOTE1jZV9ReUF0NHpVVVZSNlZlSjItdE1Rb1h1ejA4emN3b01iR2VBNEtVbXozVjNWR3ZOOGdNR2FVeVN4cWJHajFvajZfOVBzOFBuaTFTM2s?oc=5) |
+| 05 | **Luma AI** | Industry | ◈ | ● HIGH | [- app.lumalabs.ai](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qQUlUMmtXb3E5ZDdEREQ4Ri1VS3E3bEpEek5mWGxxUGdIUm13dW0tUnFYcDNRQjFqbmdtZWwwR0tSdw?oc=5) |
 | 06 | **DeepLearning.AI The Batch** | Industry | ◈ | ● HIGH | [Adapting Web Applications for AI Agents - DeepLearning.AI](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFhnek9yWGpCejVBOWpJQmxpdWRsREtNc3ptUHM4TVBiUDdrUmZONXplZWpnRktxX3hWZWw3V0EwTGpCVjY1Tll6VmRnQkJTdERhVnptMm5EZV9Tc2N5MjZPY29VVF9odHhiN0M5NmdwNjJXZ0pjQ0g2dDhpRXNVMw?oc=5) |
-| 07 | **Axios AI** | Industry | ◈ | ◐ MED | [Trump wants federal agencies to fight AI hackers with AI - Axios](https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUlVMd0hoXzRHbk1ObmVUdWk0MUx4V0NFVDZwVWt6WHcwb1FxN1EycWxLZVVUSTg3V2duTGVSZXVjbXdoLTJHOWQ3WkdkQ0xZN3N0OXRzRGdPQXl0TUtILUdtNUFRcjhRVzZaUENTWDh1NlJBRHptY2RwVQ?oc=5) |
-| 08 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Spending dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WMzdSQmkyTm5lRkx5eWR1ZXFLSTV1TG5JQnlPX3BTWXdwVnZfYnEwbVZoNXo3V3hTLTVpenpFUVYyd1lMb3FXY00zX1RRQQ?oc=5) |
-| 09 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) |
-| 10 | **The Verge AI** | Safety & Security | 🖼️ | ● HIGH | [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) |
-| 11 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/) |
-| 12 | **Mila** | Compliance & Ethics | ◈ | ● HIGH | [Foundations in Responsible AI and AI Ethics - Mila - Quebec Artificial Intelligence Institute](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mUUg3YU1ZYnpybEtWOGNWWG9wZkM2ZGJ3VExpYW80cnFRZW1EclY3dVY2OTJ2UjY3SlZtWTFrZXAwQ0ZidEswaUlRekZ6SFJZYzNETTAxTkJlMGduSEE?oc=5) |
+| 07 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 08 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard > Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
+| 09 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Spending dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WMzdSQmkyTm5lRkx5eWR1ZXFLSTV1TG5JQnlPX3BTWXdwVnZfYnEwbVZoNXo3V3hTLTVpenpFUVYyd1lMb3FXY00zX1RRQQ?oc=5) |
+| 10 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/) |
+| 11 | **The Decoder** | Industry | 🖼️ | ● HIGH | [Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/) |
+| 12 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
