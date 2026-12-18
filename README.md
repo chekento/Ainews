@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-18 19:49 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-18 23:33 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/) |
-| 02 | **AWS Machine Learning** | Industry | ◈ | ● HIGH | [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/) |
-| 03 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/) |
-| 04 | **Ars Technica AI** | Frontier Models | 🖼️ | ● HIGH | [Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/) |
-| 05 | **GitHub AI & ML** | Industry | ◈ | ● HIGH | [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) |
-| 06 | **MIT News AI** | Infrastructure | 🖼️ | ● HIGH | [Concerto Biosciences is tapping into the power of microbial communities](https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218) |
-| 07 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) |
-| 08 | **WIRED AI** | Safety & Security | 🖼️ | ● HIGH | [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/) |
-| 09 | **The Verge AI** | Frontier Models | 🖼️ | ● HIGH | [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) |
-| 10 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/) |
-| 11 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors](https://www.wired.com/story/the-20-most-wired-books-of-all-time/) |
-| 12 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say](https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/) |
+| 01 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [Nexus: Smart model router for code and cowork \| Fireworks - Fireworks AI](https://news.google.com/rss/articles/CBMiQEFVX3lxTE84QTQ1cmU5c0ZCbjNNb0VVYkR4Q2Jqb095WHhZb0R3UFpRV0VGa3dGQWQwWHI4dzRCMFVfUUJwbUs?oc=5) |
+| 02 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) |
+| 03 | **Engadget AI** | Industry | ◈ | ◐ MED | [AI - Engadget](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaWppekJIanAxREhUcFNSaWlEMmRCYzVJd1dNZWhYQkEwaEpxaHJPRU9FaWdvZi1PM0lib0FnMEFYT3RUQjd2eFF6YXFKQQ?oc=5) |
+| 04 | **The Verge AI** | Compliance & Ethics | 🖼️ | ● HIGH | [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 06 | **TechCrunch AI** | Products & Agents | ◈ | ● HIGH | [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) |
+| 07 | **BigGo Finance · provider monitor** | Research | ◈ | ● HIGH | [South Korea's LG AI Research Taps "Tacit Knowledge" to Push Small Models Past Limits, Closing Gap With GPT-5.2 to 10%](https://news.google.com/rss/articles/CBMidkFVX3lxTFBNRGNkUmhoNmtxa3dwZ1VmS3JfYW5HLXNvc3lNREtBQVpaUmhETkE4QUlqUnpYNFJCaGRyWW5BUk1zaUJSV3p6MDdzUXVxUjFkYVVEYVIwTmthZmJVeEV3b2Eza1oyaWk3bDhQOTdjbG14M0xFY0E?oc=5) |
+| 08 | **Product Wire · Gemini API** | Products & Agents | ◈ | ● HIGH | [Google doubles Gemini API rates as AI-assisted coding costs surge](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5) |
+| 09 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) |
+| 10 | **Product Wire · IBM watsonx** | Products & Agents | ◈ | ● HIGH | [How Helilopter links conservation plans to field decisions with IBM watsonx and IBM Maximo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3Y1ZWpRelFMWllDc1FLbWNZS05aV05WRUVLU19tc0I4T05jeUVfOVRVQVJ0VnFDdE5DaFcydFl6OFo0dnZZX2FkbmQxdlNmQkVCdGRvUlFlOENJMWtla2l5ZGJZUUFxR3VDUk1wNnEteGY1MXFQLTFxRG5BNFNheERaNGJhTXdTVXlxbF9fcUtIRkJWLWpzZkY1ZVBVaXgxeFlWU2g3MTVVZm5fY1RIN2FQN2pGbElnM3NRSVl5ZWV1WDVkQWc?oc=5) |
+| 11 | **Modal Blog** | Industry | ◈ | ● HIGH | [Modal Ambassadors: Bring AI builders together in your city, funded and supported by Modal. - Modal](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1oRklqMkhGVkRjeWdiaGtPZEJOMmREdzZwYWNKR0UzVy1wV3puMGlZSjRRR1dvRnJfbmpnRjZiQ2E2UEE?oc=5) |
+| 12 | **ServiceNow AI Research** | Research | ◈ | ● HIGH | [Bassem Makni - ServiceNow](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fZmlBMjVXX3phek9CTi1Bc0plQjNqMXh4ODhuS0JjSzA1blR6WExCQU5tSmp1eEMzQVo4Q29iTUxqN2VrVGs1Um00QVhsQ1JLTnBMZVJXbFhnZWtseUUtUjFRTTNYNDc0RDB0MQ?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
