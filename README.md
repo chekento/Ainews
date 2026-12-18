@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-17 23:00 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-18 02:05 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [Nexus: Smart model router for code and cowork \| Fireworks - Fireworks AI](https://news.google.com/rss/articles/CBMiQEFVX3lxTE84QTQ1cmU5c0ZCbjNNb0VVYkR4Q2Jqb095WHhZb0R3UFpRV0VGa3dGQWQwWHI4dzRCMFVfUUJwbUs?oc=5) |
-| 02 | **Hugging Face Blog** | Open Source | ◈ | ● HIGH | [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) |
-| 03 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 04 | **TechCrunch AI** | Frontier Models | ◈ | ● HIGH | [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/) |
-| 05 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing) |
-| 06 | **Product Wire · Windsurf** | Products & Agents | ◈ | ● HIGH | [Cognition's Jeff Wang on Devin bots demand and surviving the Windsurf saga](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmpmc1pvNk9mSXBxcjJHd0dZWFV0djU3R19obXFyRGg0Vm5pbHNmbU5keWZiTTZiQk5neVZ4aTJzX3NLdVF2NVRrYUVXMkJ2dmNfRzVta1M2N1dRb2hoVlN1V0dSaXhsNDNTbDFiU1pwbzBPRnc3OGZEdGdnZ25EZUw5UkE2SFl2bDNhS3ZRSlMyV2NDc2FKUC1wSFF6MjNnbTV5Z1hKXzRRTDN4QldVZXRicjJVN2k5Q011eA?oc=5) |
-| 07 | **WIRED AI** | Safety & Security | 🖼️ | ● HIGH | [Why Do Feds Care About AI Researchers’ Sex Lives?](https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/) |
-| 08 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
-| 09 | **AWS Machine Learning** | Industry | ◈ | ● HIGH | [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/) |
-| 10 | **MIT News AI** | Research | 🖼️ | ● HIGH | [To adapt an AI model to a small device, keep its training notes concise](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217) |
-| 11 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/) |
-| 12 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/) |
+| 01 | **The Verge AI** | Compliance & Ethics | 🖼️ | ● HIGH | [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) |
+| 02 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [Nexus: Smart model router for code and cowork \| Fireworks - Fireworks AI](https://news.google.com/rss/articles/CBMiQEFVX3lxTE84QTQ1cmU5c0ZCbjNNb0VVYkR4Q2Jqb095WHhZb0R3UFpRV0VGa3dGQWQwWHI4dzRCMFVfUUJwbUs?oc=5) |
+| 03 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) |
+| 04 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/) |
+| 05 | **IBM Research AI** | Research | ◈ | ● HIGH | [Blog - IBM Research](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xS2ViNmxZZkpFRGdzS0d2dVJUOUdBYlhqMlplZmdEUDFJOFVDdW1YZ1V5Nk11NGNUdjZwbkM3aXBOdkFpOUlTTlZxV3VNYTg3X0JaTEt3NjJrVkU?oc=5) |
+| 06 | **The Verge AI** | Frontier Models | 🖼️ | ● HIGH | [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine) |
+| 07 | **Product Wire · Jan** | Products & Agents | ◈ | ● HIGH | [NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5) |
+| 08 | **GitHub AI & ML** | Industry | 🖼️ | ● HIGH | [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) |
+| 09 | **Stanford HAI** | Industry | ◈ | ● HIGH | [Most Americans Who Use AI Chatbots Say They're Benefiting - Stanford HAI](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUtMQnp0MnFTVVROR3pUazFxZkZJX0hxNWV5MnVjcU1kTmhkREw1dG9nV1ZXM0NaSVU4OTR5VUk4eTQzSzZfV29OZ2o1TDM0ejJPeEs1Vzd4MXBvUTN5dWlQTnptVURyWUxfMjNuUFFNb3Z4MTlzTmk1Tnp5S0xsSzhIc3BQQVV6X0tpdmgwOA?oc=5) |
+| 10 | **Hugging Face Blog** | Open Source | ◈ | ● HIGH | [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) |
+| 11 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 12 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard → Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
