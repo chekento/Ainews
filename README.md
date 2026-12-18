@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-18 14:54 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-18 19:49 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Product Wire · OpenAI Evals** | Products & Agents | ◈ | ● HIGH | [How to Build Better Infrastructure for Humane Evals](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamY3a1YwUVdocVVxMWNHR2pMZzBPb3JHV3lLNzJzVnlXUW5waERZWVFaaVlwUUpDYnJNQjl5dEtPZnZpUzlOcWlmRUd6WVVYT0ltMFZLY2NfWTZUX21FeFhYMXFJbkdSakFzd0R6dnB5NlZVZmZzVzNsZGw2N3VrcDNvZHAtSmJNSmVN?oc=5) |
-| 02 | **ENISA AI Security** | Compliance & Ethics | ◈ | ● HIGH | [Joint statement on the increased level of cyber threat activities across the Union - ENISA](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXRBUW9iVi0zQ2FQR3JHWmc1TERVNkd3X3BCX2JWQ3l0QjBWSXNzN1VFZHlrbXVNVFR1WllxczZpR2VrTVlwSDlEamlDdTYxRGZSY2JpSkVsamtYZHVoTlpKY0JnbnBPS2pUVGFmTlhpVEwwZmZBSk4tQW13NDhDS2ZUNFFSaXAxTWNZWEJfYUEyYi1FVFFyX2xYYlRaRGFOa0c3QzJhWENsNlNRRUwzU29USTFEQQ?oc=5) |
-| 03 | **Product Wire · DeepSeek API** | Products & Agents | ◈ | ● HIGH | [DeepSeek API Tutorial: Python Client in 12 Steps, 70 Min](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTZoaXZzbGh0Tk5wc1JaTmN0UHdMVmhvN21Tb0t2NXN2QkYzUGNxRy1IdXc5X2RtWV9pSWt1VURQZnc1V3Y3ck5pMXBDZW1ZUTJqcm9WdkF4VzNLZGxaWTF5MjliaGlaYWR3WHhLZGV5a25BUUNaUERYSS1JeUo2YVZLdWxjYU1f?oc=5) |
-| 04 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [Nexus: Smart model router for code and cowork \| Fireworks - Fireworks AI](https://news.google.com/rss/articles/CBMiQEFVX3lxTE84QTQ1cmU5c0ZCbjNNb0VVYkR4Q2Jqb095WHhZb0R3UFpRV0VGa3dGQWQwWHI4dzRCMFVfUUJwbUs?oc=5) |
-| 05 | **Mistral AI** | Frontier Models | ◈ | ● HIGH | [Sovereign AI Summit - sovereignai-summit.mistral.ai](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySW9iblNJdVp6TXNCVlF1cmhoUkxmVXhpNGg0MHNMX1hnYjU1VVpWbEZmTjdVdGZPUnhEWVg1cmRjZmZYalRsdUJqeFV6TEk?oc=5) |
-| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 07 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests](https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/) |
-| 08 | **Product Wire · Windsurf** | Products & Agents | ◈ | ● HIGH | [Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict](https://news.google.com/rss/articles/CBMinAFBVV95cUxPemptdXdfemtWYi1XeUVGbk1hVTBXdm9yQlhER3Qyd2MtcGYzaWdITUE5eHpOc3NTem45dW9saXBNNlVpSkZ1VGFQbTMzczNkaHBSQ3FCczJKQV9pcWtLSFV2R3o5M0hnUWVqNElHNjZhZEthLXhXZlVOR2VIUVBVdWhYWnRfUTQ4dVZ4eENDZVNLSjQ1QmExd19Id2E?oc=5) |
+| 01 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/) |
+| 02 | **AWS Machine Learning** | Industry | ◈ | ● HIGH | [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/) |
+| 03 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/) |
+| 04 | **Ars Technica AI** | Frontier Models | 🖼️ | ● HIGH | [Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/) |
+| 05 | **GitHub AI & ML** | Industry | ◈ | ● HIGH | [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) |
+| 06 | **MIT News AI** | Infrastructure | 🖼️ | ● HIGH | [Concerto Biosciences is tapping into the power of microbial communities](https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218) |
+| 07 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) |
+| 08 | **WIRED AI** | Safety & Security | 🖼️ | ● HIGH | [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/) |
 | 09 | **The Verge AI** | Frontier Models | 🖼️ | ● HIGH | [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) |
-| 10 | **Product Wire · Typeface** | Products & Agents | ◈ | ● HIGH | [Typeface choice affects how quickly, accurately drivers read in-car screens](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXIzcUF5bmtZNHB3MFVfNXFlU2J0d3psYTVYSDFJbGRRVnlyRmpMdnRicFIweGpPSUlBRlNfVlVrZ0tBcGpzRmhpdG9NR0l1emJTaktvNGtTeU12Vy1Qb0lWWTZOV0cyX0xZMEhpMzNsY2I4blQwSVRtYmRfYWFmY0ltcFhvdTNORzFR?oc=5) |
-| 11 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/) |
-| 12 | **The Decoder** | Open Source | 🖼️ | ● HIGH | [Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China](https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/) |
+| 10 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/) |
+| 11 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors](https://www.wired.com/story/the-20-most-wired-books-of-all-time/) |
+| 12 | **WIRED AI** | Industry | 🖼️ | ● HIGH | [You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say](https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
