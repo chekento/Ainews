@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:28:45.750Z",
+  "generatedAt": "2026-12-19T14:32:57.483Z",
   "refreshMinutes": 30,
   "aiOnly": true,
   "filterVersion": 4,
@@ -9,13 +9,13 @@
   "feedCount": 29,
   "healthyFeeds": 22,
   "sourceMonitors": 132,
-  "healthySourceMonitors": 132,
+  "healthySourceMonitors": 130,
   "providerMonitors": 61,
   "healthyProviderMonitors": 61,
   "productMonitors": 264,
   "healthyProductMonitors": 264,
   "productCount": 264,
-  "productItemCount": 140,
+  "productItemCount": 143,
   "productCoverage": {
     "claude-code": 2,
     "google-antigravity": 2,
@@ -29,9 +29,9 @@
     "chatgpt": 0,
     "openai-codex": 1,
     "sora": 1,
-    "gemini": 0,
+    "gemini": 1,
     "google-ai-studio": 2,
-    "notebooklm": 0,
+    "notebooklm": 1,
     "microsoft-copilot": 0,
     "github-copilot": 0,
     "azure-ai-foundry": 0,
@@ -49,7 +49,7 @@
     "canva-magic": 2,
     "heygen": 1,
     "synthesia": 0,
-    "notion-ai": 1,
+    "notion-ai": 2,
     "gamma": 0,
     "lovable": 1,
     "bolt": 0,
@@ -83,7 +83,7 @@
     "codestral": 0,
     "mistral-ocr": 0,
     "magistral": 0,
-    "cohere-command": 1,
+    "cohere-command": 2,
     "cohere-north": 2,
     "grok": 0,
     "xai-api": 0,
@@ -118,7 +118,7 @@
     "langflow": 0,
     "flowise": 0,
     "palantir-aip": 0,
-    "sap-joule": 0,
+    "sap-joule": 1,
     "now-assist": 0,
     "snowflake-cortex": 2,
     "watsonx": 1,
@@ -131,7 +131,7 @@
     "figure-helix": 0,
     "inspect-ai": 2,
     "google-whisk": 0,
-    "whisper": 1,
+    "whisper": 0,
     "dall-e": 1,
     "operator": 1,
     "chatgpt-search": 0,
@@ -204,15 +204,15 @@
     "transformers": 0,
     "diffusers": 2,
     "text-generation-inference": 0,
-    "text-embeddings-inference": 2,
+    "text-embeddings-inference": 1,
     "safetensors": 0,
     "smolagents": 0,
     "lerobot": 0,
     "autotrain": 0,
-    "optimum": 2,
+    "optimum": 1,
     "peft": 0,
     "trl": 1,
-    "evaluate": 2,
+    "evaluate": 1,
     "mlflow": 1,
     "mosaic-ai-agent-framework": 0,
     "ai-gateway": 0,
@@ -225,7 +225,7 @@
     "photoshop-generative-fill": 1,
     "premiere-ai": 0,
     "stable-diffusion": 2,
-    "stable-video-diffusion": 0,
+    "stable-video-diffusion": 1,
     "stable-fast-3d": 0,
     "runway-gen4": 0,
     "act-two": 0,
@@ -256,7 +256,7 @@
     "tensorrt-llm": 2,
     "onnxruntime-genai": 0,
     "langchain": 2,
-    "langgraph": 1,
+    "langgraph": 2,
     "llamaindex": 2,
     "crewai": 0,
     "pydanticai": 0,
@@ -287,11 +287,11 @@
   "failedSocialFeeds": [
     {
       "feed": "Reddit · r/artificial",
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "feed": "Reddit · r/MachineLearning",
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "feed": "Reddit · r/LocalLLaMA",
@@ -333,46 +333,55 @@
       "error": "HTTP 403"
     }
   ],
-  "failedSourceMonitors": [],
+  "failedSourceMonitors": [
+    {
+      "source": "EU AI Act",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "The Register AI",
+      "error": "HTTP 429"
+    }
+  ],
   "failedProviderMonitors": [],
   "providerCoverage": {
     "openai": 39,
-    "anthropic": 26,
-    "google": 51,
-    "microsoft": 10,
-    "meta": 15,
-    "xai": 5,
-    "mistral": 13,
-    "cohere": 4,
-    "perplexity": 5,
-    "qwen": 5,
+    "anthropic": 29,
+    "google": 53,
+    "microsoft": 11,
+    "meta": 18,
+    "xai": 4,
+    "mistral": 11,
+    "cohere": 5,
+    "perplexity": 4,
+    "qwen": 6,
     "kimi": 4,
-    "deepseek": 11,
+    "deepseek": 10,
     "zai": 2,
     "minimax": 0,
-    "ai21": 2,
+    "ai21": 1,
     "amazon": 18,
     "nvidia": 15,
     "ibm": 2,
-    "huggingface": 23,
+    "huggingface": 20,
     "apple": 3,
     "databricks": 6,
-    "together": 4,
+    "together": 2,
     "groq": 0,
     "cerebras": 2,
-    "stability": 5,
+    "stability": 6,
     "elevenlabs": 7,
-    "runway": 5,
+    "runway": 6,
     "bfl": 1,
-    "writer": 3,
+    "writer": 1,
     "alephalpha": 3,
-    "sakana": 0,
+    "sakana": 1,
     "reka": 0,
-    "liquid": 1,
+    "liquid": 3,
     "baidu": 4,
     "tencent": 1,
     "bytedance": 4,
-    "yi": 1,
+    "yi": 0,
     "tii": 1,
     "lg": 2,
     "naver": 4,
@@ -387,7 +396,7 @@
     "qualcomm": 1,
     "cognition": 0,
     "cursor": 4,
-    "windsurf": 5,
+    "windsurf": 6,
     "midjourney": 2,
     "luma": 4,
     "pika": 3,
@@ -400,23 +409,23 @@
   },
   "sourceCoverage": {
     "OpenAI News": 12,
-    "Anthropic News": 2,
-    "Google DeepMind": 8,
+    "Anthropic News": 3,
+    "Google DeepMind": 7,
     "Google AI Blog": 10,
     "Microsoft AI": 1,
     "NVIDIA AI Blog": 1,
-    "Meta AI": 0,
+    "Meta AI": 1,
     "Hugging Face Blog": 12,
     "Mistral AI": 3,
     "Cohere": 0,
-    "xAI": 2,
+    "xAI": 1,
     "Perplexity": 3,
     "AWS Machine Learning": 12,
     "GitHub AI & ML": 5,
     "IBM Research AI": 1,
     "Apple Machine Learning Research": 2,
     "MIT News AI": 3,
-    "Stanford HAI": 2,
+    "Stanford HAI": 3,
     "arXiv cs.AI": 0,
     "arXiv cs.LG": 0,
     "Reuters AI & Technology": 1,
@@ -426,13 +435,13 @@
     "WIRED AI": 10,
     "Ars Technica AI": 6,
     "The Verge AI": 10,
-    "IEEE Spectrum AI": 8,
+    "IEEE Spectrum AI": 9,
     "The Decoder": 10,
     "AI News": 0,
     "European AI Office": 2,
     "EU AI Act": 0,
     "NIST Artificial Intelligence": 2,
-    "OECD.AI": 3,
+    "OECD.AI": 2,
     "UNESCO AI Ethics": 3,
     "Council of Europe AI": 1,
     "IAPP AI Governance Center": 1,
@@ -450,7 +459,7 @@
     "Scale AI Blog": 2,
     "Databricks AI": 3,
     "LangChain Blog": 0,
-    "LlamaIndex Blog": 2,
+    "LlamaIndex Blog": 1,
     "Stability AI": 1,
     "ElevenLabs Blog": 2,
     "Epoch AI": 3,
@@ -468,11 +477,11 @@
     "Ollama Blog": 3,
     "LM Studio Blog": 3,
     "Mozilla.ai": 1,
-    "Red Hat AI": 2,
+    "Red Hat AI": 1,
     "Intel AI": 3,
     "AMD AI": 3,
     "Qualcomm AI": 0,
-    "Cloudflare AI": 2,
+    "Cloudflare AI": 3,
     "Salesforce AI Research": 0,
     "Adobe AI": 0,
     "ServiceNow AI Research": 3,
@@ -487,9 +496,9 @@
     "Midjourney Updates": 0,
     "Writer AI": 0,
     "Aleph Alpha": 1,
-    "Sakana AI": 0,
+    "Sakana AI": 1,
     "Reka AI": 0,
-    "Liquid AI": 1,
+    "Liquid AI": 2,
     "Nous Research": 0,
     "TII Falcon": 1,
     "Baidu ERNIE": 0,
@@ -516,17 +525,17 @@
     "arXiv cs.CV": 0,
     "arXiv cs.RO": 0,
     "arXiv stat.ML": 0,
-    "Mila": 1,
+    "Mila": 0,
     "Vector Institute": 0,
-    "Alan Turing Institute AI": 0,
+    "Alan Turing Institute AI": 1,
     "Nature Machine Intelligence": 0,
     "EleutherAI": 1,
     "LAION": 0,
     "Axios AI": 3,
-    "Semafor AI": 1,
+    "Semafor AI": 0,
     "CNBC AI": 3,
     "Rest of World AI": 1,
-    "The Register AI": 2,
+    "The Register AI": 0,
     "ZDNET AI": 3,
     "404 Media AI": 1,
     "Tom's Hardware AI": 3,
@@ -542,7 +551,7 @@
     "Japan AI Safety Institute": 0,
     "US AI.gov": 0,
     "ISO AI Standards": 0,
-    "IEEE Standards AI": 2,
+    "IEEE Standards AI": 1,
     "ENISA AI Security": 2,
     "Linux Foundation AI & Data": 0,
     "C2PA": 0,
@@ -553,7 +562,7 @@
     "POLITICO AI Policy": 3,
     "U.S. Federal Trade Commission AI": 2,
     "U.S. Copyright Office AI": 0,
-    "United Nations AI Governance": 2,
+    "United Nations AI Governance": 1,
     "Data & Society AI": 1,
     "Future of Privacy Forum AI": 2,
     "Algorithmic Justice League": 0,
@@ -562,12 +571,32 @@
   },
   "items": [
     {
+      "id": "a80633144ef95f8e75",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T14:30:32.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Multimodal"
+      ],
+      "providers": [
+        "openai"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
+      "imageOrigin": "feed"
+    },
+    {
       "id": "9d17ae3ad7cc0245ca",
       "title": "Nexus: Smart model router for code and cowork | Fireworks - Fireworks AI",
       "summary": "AI-only source monitor surfaced this update from Fireworks AI Blog. Open the original publication for full context.",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE84QTQ1cmU5c0ZCbjNNb0VVYkR4Q2Jqb095WHhZb0R3UFpRV0VGa3dGQWQwWHI4dzRCMFVfUUJwbUs?oc=5",
       "source": "Fireworks AI Blog",
-      "publishedAt": "2026-12-19T08:24:08.000Z",
+      "publishedAt": "2026-12-19T14:24:51.000Z",
       "category": "Industry",
       "provenance": "primary",
       "tags": [
@@ -575,6 +604,575 @@
       ],
       "providers": [
         "fireworks"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "8410989e5ff0e050f0",
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T14:17:14.000Z",
+      "category": "Safety & Security",
+      "provenance": "journalism",
+      "tags": [
+        "Safety",
+        "Research"
+      ],
+      "providers": [
+        "anthropic"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "33cf777cbb43019903",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake video",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "source": "IEEE Spectrum AI",
+      "publishedAt": "2026-12-19T14:00:01.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Multimodal",
+        "Enterprise"
+      ],
+      "providers": [],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=980",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "9273f955ab7c612345",
+      "title": "Build AI Research Agents with LangGraph: React, Planning, and Memory",
+      "summary": "Product wire coverage surfaced for LangGraph. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2ZLTGNIOE90Y0hFeW1jeDdJeUw4SWUxY3U0NHFLM2MtaVJZYUEtOEdCUjVMcEdiOG5hSTJONE9rU2J6cFAtZVJWTjdzdmVRSmRkSGxCN2VJd2cwbUJydkR3ZlhEQlgxbjhVeDdTY0hxNWNRVll2SWFSQm1RQThvWFVZNm1mVGlNOTRISjlTU0RZaTQyNGd0SDdSRGRRM2tzVW5Wa3BaTE4yeFNybUFKcWtIWUM0RVo5c2JJUlQ0S3dmT2dVeTFVdmtraTRzUG5mWFVZ?oc=5",
+      "source": "Product Wire · LangGraph",
+      "publishedAt": "2026-12-19T13:07:02.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "LangGraph",
+        "AI ecosystem",
+        "agents",
+        "developer",
+        "open source"
+      ],
+      "providers": [],
+      "productId": "langgraph",
+      "productName": "LangGraph",
+      "productPublisher": "AI ecosystem",
+      "monitor": true,
+      "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "b562ecbbc85cb40fb4",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "WIRED AI",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Safety"
+      ],
+      "providers": [],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "b5504a84c4f3e9e632",
+      "title": "Perplexity for Engineering | AI Coding Agents for Your Stack - Perplexity",
+      "summary": "AI-only source monitor surfaced this update from Perplexity. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHd2RDemtRS0UwaTE2LVRpb3lPWWg4aUFWbWFqajRNRlpsQko0ZFc1b3FpcDlWT0g3YWFkRTN3S1ZfSWlKUTRnMldUdVQ2UHJid2ZyaXNVZDJIMTR1WDNBcg?oc=5",
+      "source": "Perplexity",
+      "publishedAt": "2026-12-19T12:49:33.000Z",
+      "category": "Products & Agents",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor",
+        "Agents"
+      ],
+      "providers": [
+        "perplexity"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "7d96997076123ca75a",
+      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T12:48:12.000Z",
+      "category": "Research",
+      "provenance": "journalism",
+      "tags": [
+        "Agents"
+      ],
+      "providers": [
+        "anthropic"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "2bb381e491590f77c5",
+      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use AI to match bullet ",
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T12:41:16.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "RAG"
+      ],
+      "providers": [],
+      "monitor": false,
+      "aiConfidence": "medium",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/revelen.jpg",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "84d06cd73884bfc8b3",
+      "title": "Inside SAP Joule Studio: How Agentic AI, Joule Work Agents, and n8n Workflows Are Reshaping Enterprise Automation + Video",
+      "summary": "Product wire coverage surfaced for SAP Joule. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRmJZVXQ4aGU1WUc1VzR1MU00RHVyNllqNlhCRWR1M19rNTkycmVma3BBa2lRXzlmaHZV?oc=5",
+      "source": "Product Wire · SAP Joule",
+      "publishedAt": "2026-12-19T12:37:23.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "SAP Joule",
+        "AI ecosystem",
+        "enterprise",
+        "assistant",
+        "workflow"
+      ],
+      "providers": [],
+      "productId": "sap-joule",
+      "productName": "SAP Joule",
+      "productPublisher": "AI ecosystem",
+      "monitor": true,
+      "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "2e431ce4a9c981d086",
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The arti",
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T12:31:48.000Z",
+      "category": "Safety & Security",
+      "provenance": "journalism",
+      "tags": [
+        "Safety",
+        "Research"
+      ],
+      "providers": [
+        "openai",
+        "anthropic"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "f9fe95f87c7c9f3162",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to blo",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T12:04:45.000Z",
+      "category": "Safety & Security",
+      "provenance": "journalism",
+      "tags": [
+        "Safety",
+        "Research"
+      ],
+      "providers": [
+        "anthropic"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "a0a830ee08dbf9103c",
+      "title": "Windsurf AI Editor Statistics 2026: Usage, Pricing and the Devin Desktop Switch",
+      "summary": "AI provider-monitor coverage surfaced for Windsurf. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8teWQzWHpZSkZ2eG1OWEwwbHQ5elAyb2k5eTEybTZnZFdxNDJISi03MHRxUWZXc2Jaa2std0ZvY01qODQwcThIcHV6ZTZKVUlWVnpmMlJnb21ldEUwVERzWGNHVE1oeGxkZl9NemNBRlA?oc=5",
+      "source": "About Chromebooks · provider monitor",
+      "publishedAt": "2026-12-19T11:10:05.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor",
+        "Agents"
+      ],
+      "providers": [
+        "windsurf"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "57035a9f01f9ca12eb",
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI. The article Google Deepmind safety resear",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T11:09:35.000Z",
+      "category": "Safety & Security",
+      "provenance": "journalism",
+      "tags": [
+        "Safety",
+        "Research"
+      ],
+      "providers": [
+        "google"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models.png",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "95e33d7df895c1b7cc",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "source": "WIRED AI",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [],
+      "providers": [],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "c9dc3eab1ba185429e",
+      "title": "Usage Dashboard - Cursor - Cursor",
+      "summary": "AI-only source monitor surfaced this update from Cursor Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5",
+      "source": "Cursor Blog",
+      "publishedAt": "2026-12-19T10:48:54.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "cursor"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "5f034c97cb576669b3",
+      "title": "Notion AI Features 2027: Uses, Pricing, and G2 Review Insights",
+      "summary": "Product wire coverage surfaced for Notion AI. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfTEF2cFR5WUc0Um1ackY5TVFHQmxyUFYxeXp6WlN1UmV0UjJyMFZlLW9IdlpBZENEVmtpYVFCc0lPM003QzJCYVJmekFrT0Rz0gFgQVVfeXFMUGJtVGs5SFF6RHBueGp1UnBzSngxV2hhb0ZpT29ZNlRMaFRVbUNCckw1R05ySkJKVlBIOWpmOWZ1Ti0xMVdGUl85SjVoYW1VWWpkelplRk5rV0dtM1phMTdQ?oc=5",
+      "source": "Product Wire · Notion AI",
+      "publishedAt": "2026-12-19T10:42:12.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "Notion AI",
+        "AI ecosystem",
+        "productivity",
+        "assistant",
+        "workflow"
+      ],
+      "providers": [],
+      "productId": "notion-ai",
+      "productName": "Notion AI",
+      "productPublisher": "AI ecosystem",
+      "monitor": true,
+      "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "8cc7c13ca03f5b5f8e",
+      "title": "Cursor Dashboard > Integrations - Cursor",
+      "summary": "AI-only source monitor surfaced this update from Cursor Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5",
+      "source": "Cursor Blog",
+      "publishedAt": "2026-12-19T10:40:46.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "cursor"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "8072f7aecf4941ba5a",
+      "title": "Billing - Cursor - Cursor",
+      "summary": "AI-only source monitor surfaced this update from Cursor Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5",
+      "source": "Cursor Blog",
+      "publishedAt": "2026-12-19T10:24:32.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "cursor"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "99748586eedf07647b",
+      "title": "Google doubles Gemini API rates as AI-assisted coding costs surge",
+      "summary": "Product wire coverage surfaced for Gemini API. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5",
+      "source": "Product Wire · Gemini API",
+      "publishedAt": "2026-12-19T10:21:19.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "Gemini API",
+        "Google DeepMind",
+        "developer",
+        "models",
+        "platform"
+      ],
+      "providers": [
+        "google"
+      ],
+      "productId": "gemini-api",
+      "productName": "Gemini API",
+      "productPublisher": "Google DeepMind",
+      "monitor": true,
+      "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "c691ef3f89afea9e10",
+      "title": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
+      "summary": "Product wire coverage surfaced for NotebookLM. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mU1I4b0g1QlpldGJDb0YyWS1ETmlXR2tuVlU5Ync4ZkwzazNWcnFDSU1zZlR1Y1I4RFIwYU5EX0xrZnRJYWk2YzlFMHRtMGtk?oc=5",
+      "source": "Product Wire · NotebookLM",
+      "publishedAt": "2026-12-19T10:13:03.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "NotebookLM",
+        "Google DeepMind",
+        "research",
+        "assistant",
+        "product"
+      ],
+      "providers": [
+        "google"
+      ],
+      "productId": "notebooklm",
+      "productName": "NotebookLM",
+      "productPublisher": "Google DeepMind",
+      "monitor": true,
+      "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "cc70890ae298877d8f",
+      "title": "From pine chemicals to puja essentials: SVD PineChem, the Dujodwala family's six-decade business journey",
+      "summary": "Product wire coverage surfaced for Stable Video Diffusion. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1gzdWNLYkgzOUZuUnQ5eDB3UUJxekFZTl9iSElqU1hPX25RRFdNdTlQeUx2M1pvSEhUcHlzd3dfWjFPdlktOVRkRkZoWkkxUldhTUNqTmNkRVFobEpteVZ6YW1sNEMxQW9XQkVXZGxDcHh5RmZDa19HaGkxRUxuTEkxczE?oc=5",
+      "source": "Product Wire · Stable Video Diffusion",
+      "publishedAt": "2026-12-19T10:05:24.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "Stable Video Diffusion",
+        "Stability AI",
+        "video",
+        "open source",
+        "creative AI"
+      ],
+      "providers": [
+        "stability"
+      ],
+      "productId": "stable-video-diffusion",
+      "productName": "Stable Video Diffusion",
+      "productPublisher": "Stability AI",
+      "monitor": true,
+      "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "7724f3a48d150aba96",
+      "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory appeared first on The Decoder .",
+      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T10:00:53.000Z",
+      "category": "Open Source",
+      "provenance": "journalism",
+      "tags": [
+        "Agents",
+        "Open source"
+      ],
+      "providers": [
+        "meta"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "6e2e5566ccb9e915ec",
+      "title": "Runway vs Pika: Which AI Video Generator Is Better? - lumalabs.ai",
+      "summary": "AI-only source monitor surfaced this update from Luma AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQaF85Q0E0b0xiLTg3ZUdkWXQ2TTFHNzhKQ1hjOERvYlkwemFEcjA5X3R2b0VjSHNXRkhCY3NTb2ZEWjlVTVRGcm1RV0h4M0lJ?oc=5",
+      "source": "Luma AI",
+      "publishedAt": "2026-12-19T09:37:36.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor",
+        "Multimodal"
+      ],
+      "providers": [
+        "luma"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "5a3d578b8b23c9f5c9",
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "summary": "AI provider-monitor coverage surfaced for Liquid AI. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQm02cGJYWW5MT0NiaWFlS3BoaDJ3RWtxeFJrT2pvUFU1VUUwbWRsdnRwR1FmeWhyQjlfR0VwYnhqRjVoMi1QVFlSWjhuQ00ycjRkUDBub3lLZTJoTGRXT0lTS2QyQi1Ta3ZQNHJIdHB2VzdwYllxX2xvN1Y0WWZGMHhzWmY2YU1TakVsSnJWZ9IBjwFBVV95cUxPQm02cGJYWW5MT0NiaWFlS3BoaDJ3RWtxeFJrT2pvUFU1VUUwbWRsdnRwR1FmeWhyQjlfR0VwYnhqRjVoMi1QVFlSWjhuQ00ycjRkUDBub3lLZTJoTGRXT0lTS2QyQi1Ta3ZQNHJIdHB2VzdwYllxX2xvN1Y0WWZGMHhzWmY2YU1TakVsSnJWZw?oc=5",
+      "source": "MarkTechPost · provider monitor",
+      "publishedAt": "2026-12-19T09:26:59.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor"
+      ],
+      "providers": [
+        "liquid"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "947419a5b360ebd13b",
+      "title": "PSI Bench: Personal Superintelligence Bench - Scale AI",
+      "summary": "AI-only source monitor surfaced this update from Scale AI Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vc244N1o4SzVZckc5U2U5WHp0WkNOZkFlV2pQZzFLaUJ1N1J6YUdoMFZHNXBNVnM2aF9kNUF4bU1pS3NWOGtz?oc=5",
+      "source": "Scale AI Blog",
+      "publishedAt": "2026-12-19T08:50:54.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "5cc6202edcb517d6e0",
+      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 in",
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-19T08:50:32.000Z",
+      "category": "Research",
+      "provenance": "journalism",
+      "tags": [
+        "Agents",
+        "Research",
+        "Enterprise"
+      ],
+      "providers": [
+        "openai",
+        "anthropic"
+      ],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "4a42c6180737962a53",
+      "title": "API key - platform.lumalabs.ai",
+      "summary": "AI-only source monitor surfaced this update from Luma AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5",
+      "source": "Luma AI",
+      "publishedAt": "2026-12-19T08:41:14.000Z",
+      "category": "Products & Agents",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "luma"
       ],
       "monitor": true,
       "aiConfidence": "high",
@@ -600,6 +1198,53 @@
       "imageOrigin": null
     },
     {
+      "id": "e138e7108e125b0b9d",
+      "title": "HeyGen Identity Vault: A Consent Check for AI Avatars",
+      "summary": "Product wire coverage surfaced for HeyGen. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RcWJvVlhkSm1yUFVBSnV6ekJvZ05XZzgzTlhobHhJZllXUmktekZ4amhCYlc1RzhPTjRGS0ltOUZhWnlWNl9LNFBYZE43QjBoRUl0Zm5TTFprVUJVYTVYRkwzbnhCVW56dlpOZg?oc=5",
+      "source": "Product Wire · HeyGen",
+      "publishedAt": "2026-12-19T06:56:15.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "HeyGen",
+        "AI ecosystem",
+        "video",
+        "avatars",
+        "creative AI"
+      ],
+      "providers": [],
+      "productId": "heygen",
+      "productName": "HeyGen",
+      "productPublisher": "AI ecosystem",
+      "monitor": true,
+      "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "a12ba844c66bc44014",
+      "title": "INTELLECT-4 (free) - API Pricing & Providers - OpenRouter",
+      "summary": "AI-only source monitor surfaced this update from OpenRouter Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFSDBTenRKWHk3SHRIOFRkU2lyMlhIT3VBLUlLX0VnRXczTjFjS3E4SlRCM3RPbm5lYTlhaURrVW9SQmY1bFdENGRjOE9FUVJ4UTBkcnpmMlFPVEp5Qm9tWG5MNEs?oc=5",
+      "source": "OpenRouter Blog",
+      "publishedAt": "2026-12-19T05:25:11.000Z",
+      "category": "Products & Agents",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "openrouter"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "def36c5bb805edd79a",
       "title": "Anthropic expands Claude safeguards on AI research",
       "summary": "AI provider-monitor coverage surfaced for Anthropic. Open the linked publication for the complete report and context.",
@@ -614,66 +1259,6 @@
       ],
       "providers": [
         "anthropic"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "c9dc3eab1ba185429e",
-      "title": "Usage Dashboard - Cursor - Cursor",
-      "summary": "AI-only source monitor surfaced this update from Cursor Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5",
-      "source": "Cursor Blog",
-      "publishedAt": "2026-12-19T04:51:20.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "cursor"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "8cc7c13ca03f5b5f8e",
-      "title": "Cursor Dashboard > Integrations - Cursor",
-      "summary": "AI-only source monitor surfaced this update from Cursor Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5",
-      "source": "Cursor Blog",
-      "publishedAt": "2026-12-19T04:39:06.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "cursor"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "8072f7aecf4941ba5a",
-      "title": "Billing - Cursor - Cursor",
-      "summary": "AI-only source monitor surfaced this update from Cursor Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5",
-      "source": "Cursor Blog",
-      "publishedAt": "2026-12-19T04:24:09.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "cursor"
       ],
       "monitor": true,
       "aiConfidence": "high",
@@ -728,12 +1313,52 @@
       "imageOrigin": null
     },
     {
+      "id": "8867318aea5b03a341",
+      "title": "Mistral 5 Nano - LM Studio",
+      "summary": "AI-only source monitor surfaced this update from LM Studio Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SOW50aTFlR0JnSW1DVnczdVVjSHVEbWtPNTBJZ0g3d2h0MmdwZ2E2MkdYV0lFTzRXNFRLNlQtMDFMOU1EUlQ0RGNMdWJKaExWUDFF?oc=5",
+      "source": "LM Studio Blog",
+      "publishedAt": "2026-12-19T03:22:14.000Z",
+      "category": "Frontier Models",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "mistral"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "94b5148878d70f0efe",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition? - AI at Meta",
+      "summary": "AI-only source monitor surfaced this update from Meta AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjg2N3RUSFJhMjVkeFBhZW5zY282UW5XMmUzS2pHa0ltUVVFeGhvc2ZwTlNwNzJLZmlIREstbTRxaW80WUNqaDJLZ3g1OVBIT3NycUtZRjlkaTFhakotY3dwOUtoVWtFMHJFaktKRUhHQmktN1lKU3lTTEF2MVdKVnBFczJQX0xvVUoxSktqdF9ySzFfZTJXUnpIWnlSd0lKQWdoV1FaZ055RFU?oc=5",
+      "source": "Meta AI",
+      "publishedAt": "2026-12-19T02:46:18.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "meta"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "5b45c5770d46253717",
       "title": "Muse Glimmer 1.5 - LM Studio",
       "summary": "AI-only source monitor surfaced this update from LM Studio Blog. Open the original publication for full context.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54d3V6ZmpsRmw4dHphc2VEb2J0ZzVXb1FxcjlidUZiSUR6OC1QWVUwYzM2UlVMQU1wMlkyVE4wN21TMy1jTGFjOGJrU3h4Rko3VUNnRVV3?oc=5",
       "source": "LM Studio Blog",
-      "publishedAt": "2026-12-19T02:21:06.000Z",
+      "publishedAt": "2026-12-19T02:26:06.000Z",
       "category": "Industry",
       "provenance": "primary",
       "tags": [
@@ -753,7 +1378,7 @@
       "summary": "AI-only source monitor surfaced this update from Engadget AI. Open the original publication for full context.",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaWppekJIanAxREhUcFNSaWlEMmRCYzVJd1dNZWhYQkEwaEpxaHJPRU9FaWdvZi1PM0lib0FnMEFYT3RUQjd2eFF6YXFKQQ?oc=5",
       "source": "Engadget AI",
-      "publishedAt": "2026-12-19T02:21:06.000Z",
+      "publishedAt": "2026-12-19T02:18:35.000Z",
       "category": "Industry",
       "provenance": "journalism",
       "tags": [
@@ -834,6 +1459,44 @@
       "imageOrigin": null
     },
     {
+      "id": "056629e47c301292ce",
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-19T00:45:16.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Multimodal"
+      ],
+      "providers": [],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "923f13c5fac5888e2b",
+      "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+      "summary": "AI-only source monitor surfaced this update from SiliconANGLE AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
+      "source": "SiliconANGLE AI",
+      "publishedAt": "2026-12-19T00:17:00.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "openai"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "3fbf643ec9f48f4403",
       "title": "Qwen4 35B A3B API: Pricing, Benchmarks & Docs - Together AI",
       "summary": "AI-only source monitor surfaced this update from Together AI Blog. Open the original publication for full context.",
@@ -856,6 +1519,48 @@
       "imageOrigin": null
     },
     {
+      "id": "068372e3ba89c3ad0d",
+      "title": "Muse Glimmer 1.5 - API Pricing & Providers - OpenRouter",
+      "summary": "AI-only source monitor surfaced this update from OpenRouter Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uVExiNHdOQnRyb21NVENKOXB0aHE2WUxrb3FscWtJc2ViUmhwb280Wk5lNExZUDZuMFVCSzdsaFZ4Z3BBSWtmWmpHMXpxV1pZV1JzT05B?oc=5",
+      "source": "OpenRouter Blog",
+      "publishedAt": "2026-12-19T00:01:40.000Z",
+      "category": "Products & Agents",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "meta",
+        "openrouter"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "a16f595390cd682190",
+      "title": "People - IBM Research",
+      "summary": "AI-only source monitor surfaced this update from IBM Research AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rOGlRMWN1VTdiekdrM1dDU2dxSW1sNU1FUzRhZGh6ekx6REtDREhQTVduWlFGVWVBN1RNZjcyOHM5X1dDTFR0OWZFS3JGZXp3RkQtXw?oc=5",
+      "source": "IBM Research AI",
+      "publishedAt": "2026-12-19T00:00:05.000Z",
+      "category": "Research",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor",
+        "Research"
+      ],
+      "providers": [
+        "ibm"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "42cb4b37b30cb2f397",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
@@ -867,26 +1572,6 @@
       "tags": [],
       "providers": [],
       "monitor": false,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "7a7dfb12f768d74bee",
-      "title": "Seedance 3.0 on Pika: Release Date, Access and Updates - Pika",
-      "summary": "AI-only source monitor surfaced this update from Pika. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxY2FVbVZ6MHdSZVEyX0NKTm0ybHVBSlBzbC0ySlhKNjExOGtkNkkzOF8yS0F6WmdnbzNHYWE2bzlRSF9sbFNwcA?oc=5",
-      "source": "Pika",
-      "publishedAt": "2026-12-18T23:42:50.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "pika"
-      ],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -931,25 +1616,6 @@
       "imageOrigin": "feed"
     },
     {
-      "id": "b0c0dae37fba5e9d2a",
-      "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks - Artificial Analysis",
-      "summary": "AI-only source monitor surfaced this update from Artificial Analysis. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UZ0o5cWNxNVNGb19EbE91alJ5VHVnLXdnUl9FTTcxZWdkMmNJZFpmRUxBYlB0cHEwUHQza0N4RlpPcm1PY2NxblhVeFJFVUxOTzVTY2U2RDZZTzBFRWhvVXRKcw?oc=5",
-      "source": "Artificial Analysis",
-      "publishedAt": "2026-12-18T23:03:11.000Z",
-      "category": "Industry",
-      "provenance": "research",
-      "tags": [
-        "Source monitor",
-        "Agents"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "3f53bb09f335f98c32",
       "title": "HANDBOOK ON LONG-TERM GOVERNANCE - Welcome to the United Nations",
       "summary": "AI-only source monitor surfaced this update from United Nations AI Governance. Open the original publication for full context.",
@@ -962,27 +1628,6 @@
         "Source monitor"
       ],
       "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "e2e2bdc2da31530f45",
-      "title": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters - Artificial Analysis",
-      "summary": "AI-only source monitor surfaced this update from Artificial Analysis. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hQXJjU2JRenZXNFIwQldsRVBzVHRqOE02Z2FHWmw1dVlYR1B6alo1dnJnNzRZdmJKZXpuVzFvQ3A5VjlPcUlpd0dQWmpoWEZ4RjNKNlA1b3hZZVlNd0hhTnZUZ1AtME1fLWJUcg?oc=5",
-      "source": "Artificial Analysis",
-      "publishedAt": "2026-12-18T22:39:06.000Z",
-      "category": "Open Source",
-      "provenance": "research",
-      "tags": [
-        "Source monitor",
-        "Open source"
-      ],
-      "providers": [
-        "meta"
-      ],
       "monitor": true,
       "aiConfidence": "high",
       "image": null,
@@ -1042,6 +1687,26 @@
       "imageOrigin": null
     },
     {
+      "id": "8a7e0b3a781a19fb72",
+      "title": "Muse Glimmer 1.5 - Intelligence, Performance & Price Analysis - Artificial Analysis",
+      "summary": "AI-only source monitor surfaced this update from Artificial Analysis. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vbDE3RmdQQmE5c2U3dnF6cVp3SmRjNkFNWExCMnoxWjVlV0xrNllFUndYQmU0bWNlTkliZ2NLLXJDMGJNaU9lQVVJdUY3bENOVE8zaFJhcU5ZWVg2YUp2MnFUWQ?oc=5",
+      "source": "Artificial Analysis",
+      "publishedAt": "2026-12-18T21:49:17.000Z",
+      "category": "Industry",
+      "provenance": "research",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "meta"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "79a34fec0a6cb0c51e",
       "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
       "summary": "AI provider-monitor coverage surfaced for Meta AI. Open the linked publication for the complete report and context.",
@@ -1058,55 +1723,6 @@
         "meta"
       ],
       "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "8867318aea5b03a341",
-      "title": "Mistral 5 Nano - LM Studio",
-      "summary": "AI-only source monitor surfaced this update from LM Studio Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SOW50aTFlR0JnSW1DVnczdVVjSHVEbWtPNTBJZ0g3d2h0MmdwZ2E2MkdYV0lFTzRXNFRLNlQtMDFMOU1EUlQ0RGNMdWJKaExWUDFF?oc=5",
-      "source": "LM Studio Blog",
-      "publishedAt": "2026-12-18T21:03:36.000Z",
-      "category": "Frontier Models",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "mistral"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "99748586eedf07647b",
-      "title": "Google doubles Gemini API rates as AI-assisted coding costs surge",
-      "summary": "Product wire coverage surfaced for Gemini API. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5",
-      "source": "Product Wire · Gemini API",
-      "publishedAt": "2026-12-18T20:50:13.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Product wire",
-        "Gemini API",
-        "Google DeepMind",
-        "developer",
-        "models",
-        "platform"
-      ],
-      "providers": [
-        "google"
-      ],
-      "productId": "gemini-api",
-      "productName": "Gemini API",
-      "productPublisher": "Google DeepMind",
-      "monitor": true,
-      "isProduct": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -1129,24 +1745,6 @@
       ],
       "monitor": false,
       "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "b535bc21b2eaedc6b9",
-      "title": "Open-weight models as good as frontier LLMs for diagnosing outages - The Register",
-      "summary": "AI-only source monitor surfaced this update from The Register AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlFHNDROVTIxNWFlcHE4RHNPN19YMldZck0yOTJRdG92b043ZFZyQjR4eVVBaHlVQi1LTXpBWVl2aV94Rkhpcm01VGpMN0hYUGxWelFKaERzVnpfMjU4YmI2YnZtWWlCRHlSRUlRWHZkVml0QUpnX1Z1ZU5PTVo1RGFpVWVYTUFCLWtwZHpQT0FnLVJ2NEF1WW1YOXNzbzRZNjBBOVBLdlRPQUQ4cVRCdVFud1RUXzRkTjlZcmlWWlo?oc=5",
-      "source": "The Register AI",
-      "publishedAt": "2026-12-18T20:47:01.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
       "image": null,
       "imageOrigin": null
     },
@@ -1338,6 +1936,40 @@
       "imageOrigin": null
     },
     {
+      "id": "c7e79b2adf86070a27",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T19:59:49.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [],
+      "providers": [],
+      "monitor": false,
+      "aiConfidence": "high",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageOrigin": "feed"
+    },
+    {
+      "id": "13937aca97a63f8e8c",
+      "title": "AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks - CNET",
+      "summary": "AI-only source monitor surfaced this update from CNET AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM1dTbmlPcVcxOU5zeGphVG9DZ1kxaF91MzdGM2diMXVKeXllWGRXdWJyOXBoc2tQVkptWU1scWptMlVYRzYxV25QcnVUUl8yYTZ5c01YZXd4MXRxUF9tbnRDSDJmVjBYWWFLandobUxET1U3QTlPd0tvNUF4Uk1vcWxhV0JNUXZLUk1ISEFCZzRaS1EtVWQ4QlhKS2FaUEFNX1E4?oc=5",
+      "source": "CNET AI",
+      "publishedAt": "2026-12-18T19:55:02.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "9a5f16d85fe6b48d1b",
       "title": "Are Chinese AI models distilled from American ones? - Epoch AI",
       "summary": "AI-only source monitor surfaced this update from Epoch AI. Open the original publication for full context.",
@@ -1502,27 +2134,6 @@
       "imageOrigin": null
     },
     {
-      "id": "ed9fe37f7b81225ba1",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
-      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T18:34:29.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Agents"
-      ],
-      "providers": [
-        "anthropic",
-        "google"
-      ],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-      "imageOrigin": "feed"
-    },
-    {
       "id": "620f776b67750604f6",
       "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
       "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
@@ -1543,37 +2154,20 @@
       "imageOrigin": null
     },
     {
-      "id": "2fe65bf20595c45364",
-      "title": "FDA Approves First-Ever Blood Test to Detect Multiple Cancers - CNET",
-      "summary": "AI-only source monitor surfaced this update from CNET AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXVYNDRhUWNUQ0JOZl8wY01fSFplc2tsbFQ5d2UxZEQ1SzRBc3U5MTA2VmQ1VFJWV29UMTRVbnZ6cWpYYnRLT0plRzgxNlFhQUFkN25SUzZiVDMtRWpYR2VKVnVpWEZjX3hHZTBkU21vNUc1akdjR1M3cWh0cFBncmtNZUhqUlotU1VRYmM2S3kxSFdiaEp0Rlo1Z25Udkt1N1ZOMk85b08yOUdlR0Y1STczdDhGdw?oc=5",
-      "source": "CNET AI",
-      "publishedAt": "2026-12-18T18:09:25.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "4a42c6180737962a53",
-      "title": "API key - platform.lumalabs.ai",
-      "summary": "AI-only source monitor surfaced this update from Luma AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5",
-      "source": "Luma AI",
-      "publishedAt": "2026-12-18T18:02:55.000Z",
-      "category": "Products & Agents",
-      "provenance": "primary",
+      "id": "20e36d04359eb2df7d",
+      "title": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task - Artificial Analysis",
+      "summary": "AI-only source monitor surfaced this update from Artificial Analysis. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4cUVZNmVEYm9IckVTNTM4a1Ywc1EyM1V1ekpLcmdVUUhNelJfVlNvNV9DX0JaLXNNWVYtbnA0UHZaMHVlcGR4VVAxQy1tam1pTXdTTlV2SzFxV25BbFhieFBB?oc=5",
+      "source": "Artificial Analysis",
+      "publishedAt": "2026-12-18T17:54:53.000Z",
+      "category": "Frontier Models",
+      "provenance": "research",
       "tags": [
         "Source monitor"
       ],
       "providers": [
-        "luma"
+        "anthropic",
+        "google"
       ],
       "monitor": true,
       "aiConfidence": "high",
@@ -1581,14 +2175,14 @@
       "imageOrigin": null
     },
     {
-      "id": "dfb05a09b5ebeb7a62",
-      "title": "- DeepLearning.AI",
-      "summary": "AI-only source monitor surfaced this update from DeepLearning.AI The Batch. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaYmRnSTM4dkxKdG9sQzFXVlk3TV9hN0ZxcHpxOGpqSnhNay1vTjAyclpTSkNQWUZGUnY5cUl3MzRqYWVFelhPT3Vwdy1LUQ?oc=5",
-      "source": "DeepLearning.AI The Batch",
-      "publishedAt": "2026-12-18T17:57:46.000Z",
+      "id": "c113eade5edc555a33",
+      "title": "What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts - Stanford HAI",
+      "summary": "AI-only source monitor surfaced this update from Stanford HAI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjdxaU9UVC1XZVg3ZEF5blZoSTFlUHZFNjRlSWJldlBLU0d4cklsaTVlclZoaURxUWhJU3VMM0lPY19EUF9yS2tTVG1oSmcwc3NIR2FTclVTRjdxODhYWkJpbERadXFNdUtmRlkyTFdMWlFJLThXSmJ4OFh4UG9WLTg4ZTk2YUUzeGlCZXpBMV9PUDRkMXZSX2lhcUVROWFBNEw1MWI5TQ?oc=5",
+      "source": "Stanford HAI",
+      "publishedAt": "2026-12-18T17:30:23.000Z",
       "category": "Industry",
-      "provenance": "journalism",
+      "provenance": "research",
       "tags": [
         "Source monitor"
       ],
@@ -1604,7 +2198,7 @@
       "summary": "Product wire coverage surfaced for DALL·E. Open the original publication for the complete report and context.",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QYndhaGtmNGR6QUs4b19fem9CQWdWaDJhUnFic1o3NU52MC00dEhrMWE5N3pyUkZORTV2UXpvcVdBa2VTZy10Y0MwTjVuQUZ4cUpuempiMjdtMGNOVFZvTHhWR0hfR1M4eXZiUXM1TEVzUQ?oc=5",
       "source": "Product Wire · DALL·E",
-      "publishedAt": "2026-12-18T17:57:17.000Z",
+      "publishedAt": "2026-12-18T17:27:05.000Z",
       "category": "Products & Agents",
       "provenance": "journalism",
       "tags": [
@@ -1626,26 +2220,6 @@
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
-    },
-    {
-      "id": "0893a36ea434ff14fd",
-      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decoder .",
-      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T17:43:37.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Multimodal"
-      ],
-      "providers": [
-        "openai"
-      ],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
-      "imageOrigin": "feed"
     },
     {
       "id": "1e1a8a0e339ceead01",
@@ -1857,21 +2431,30 @@
       "imageOrigin": null
     },
     {
-      "id": "b3597df06f1af765a4",
+      "id": "b806ec8a9df1133099",
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "summary": "AI provider-monitor coverage surfaced for Google DeepMind. Open the linked publication for the complete report and context.",
+      "summary": "Product wire coverage surfaced for Gemini. Open the original publication for the complete report and context.",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "source": "CNBC · provider monitor",
+      "source": "Product Wire · Gemini",
       "publishedAt": "2026-12-18T16:00:01.000Z",
       "category": "Products & Agents",
       "provenance": "journalism",
       "tags": [
-        "Provider monitor"
+        "Product wire",
+        "Gemini",
+        "Google DeepMind",
+        "assistant",
+        "models",
+        "consumer AI"
       ],
       "providers": [
         "google"
       ],
+      "productId": "gemini",
+      "productName": "Gemini",
+      "productPublisher": "Google DeepMind",
       "monitor": true,
+      "isProduct": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -1972,24 +2555,26 @@
       "imageOrigin": "feed"
     },
     {
-      "id": "aa11f5069b3b6fc0d4",
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR repor",
-      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T15:10:36.000Z",
-      "category": "Safety & Security",
+      "id": "45f2b248e88fb2b5bd",
+      "title": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action - DeepLearning.AI",
+      "summary": "AI-only source monitor surfaced this update from DeepLearning.AI The Batch. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44d3NVX3YyLTJYUXJncXF2dVdqcUtpV2ZJendTYzR4TVBVYm1STE5ZS2dGWS03Vk1ibXB6MXFvdFNmTnlhbGR4VC1DRFliSXNOdmF4NzZVT3pSNzg?oc=5",
+      "source": "DeepLearning.AI The Batch",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "category": "Frontier Models",
       "provenance": "journalism",
       "tags": [
-        "Safety"
+        "Source monitor"
       ],
       "providers": [
-        "anthropic"
+        "openai",
+        "google",
+        "qwen"
       ],
-      "monitor": false,
+      "monitor": true,
       "aiConfidence": "high",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
-      "imageOrigin": "feed"
+      "image": null,
+      "imageOrigin": null
     },
     {
       "id": "eef0582fffc2e26398",
@@ -2080,26 +2665,6 @@
       "imageOrigin": null
     },
     {
-      "id": "822859a3fc46515307",
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appear",
-      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T13:22:46.000Z",
-      "category": "Frontier Models",
-      "provenance": "journalism",
-      "tags": [
-        "Agents"
-      ],
-      "providers": [
-        "openai"
-      ],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
-      "imageOrigin": "feed"
-    },
-    {
       "id": "7e7a3e48585345aaf5",
       "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
       "summary": "Product wire coverage surfaced for Windsurf. Open the original publication for the complete report and context.",
@@ -2147,33 +2712,6 @@
       "aiConfidence": "high",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
       "imageOrigin": "feed"
-    },
-    {
-      "id": "a8a04bf754fbff6d72",
-      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-      "summary": "Product wire coverage surfaced for Typeface. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXIzcUF5bmtZNHB3MFVfNXFlU2J0d3psYTVYSDFJbGRRVnlyRmpMdnRicFIweGpPSUlBRlNfVlVrZ0tBcGpzRmhpdG9NR0l1emJTaktvNGtTeU12Vy1Qb0lWWTZOV0cyX0xZMEhpMzNsY2I4blQwSVRtYmRfYWFmY0ltcFhvdTNORzFR?oc=5",
-      "source": "Product Wire · Typeface",
-      "publishedAt": "2026-12-18T12:50:01.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Product wire",
-        "Typeface",
-        "AI ecosystem",
-        "marketing",
-        "creative AI",
-        "enterprise"
-      ],
-      "providers": [],
-      "productId": "typeface",
-      "productName": "Typeface",
-      "productPublisher": "AI ecosystem",
-      "monitor": true,
-      "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
     },
     {
       "id": "6db4910b40a38ad524",
@@ -2236,28 +2774,6 @@
       "imageOrigin": null
     },
     {
-      "id": "b80198fecdf156f76d",
-      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google. The articl",
-      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T11:49:29.000Z",
-      "category": "Open Source",
-      "provenance": "journalism",
-      "tags": [
-        "Open source"
-      ],
-      "providers": [
-        "openai",
-        "anthropic",
-        "mistral"
-      ],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
-      "imageOrigin": "feed"
-    },
-    {
       "id": "fa763c9f87d7eed5e3",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -2279,24 +2795,6 @@
       "imageOrigin": null
     },
     {
-      "id": "0a3c81a6074f1f5c79",
-      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
-      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T11:05:32.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Agents"
-      ],
-      "providers": [],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png",
-      "imageOrigin": "feed"
-    },
-    {
       "id": "6edf6b33e13de870d9",
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
@@ -2310,28 +2808,6 @@
       "monitor": false,
       "aiConfidence": "high",
       "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
-      "imageOrigin": "feed"
-    },
-    {
-      "id": "bfe740e03da7bd204b",
-      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
-      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T10:39:24.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Agents"
-      ],
-      "providers": [
-        "openai",
-        "anthropic",
-        "perplexity"
-      ],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
       "imageOrigin": "feed"
     },
     {
@@ -2371,44 +2847,25 @@
       "imageOrigin": "feed"
     },
     {
-      "id": "8206977608a1dc3ad1",
+      "id": "cf96b3944a84346f43",
       "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay ",
-      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-      "source": "The Decoder",
+      "summary": "AI provider-monitor coverage surfaced for Nous Research. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdWd3eHZ6cFVZTi1qeGZSM25JVEQwaWpZWkk5ZHliN05FbHBvNExqTDU4N2JuSTBUZ2R0MWVPR3hNaHJxUFd4WGRDRzAyLXQ0MHRmOTNqZy0yYzkyem5VcEhScTh2dWtDdkRsU0VnR1E2REtGWmoteUJyQWxTQ2RTMDhfcWJadG1FN3pUelBTbktnbHp2NFRwQzZEa3pveDZPUWcxbXNYSzJ3TGxmYjhqc2NlM0xTZTB4TXdPaE9DdWZoQzBWaUNHbzRqbFdGZ25YcVE?oc=5",
+      "source": "The Decoder · provider monitor",
       "publishedAt": "2026-12-18T10:03:32.000Z",
-      "category": "Open Source",
+      "category": "Research",
       "provenance": "journalism",
       "tags": [
-        "Agents",
-        "Open source",
+        "Provider monitor",
         "Research"
       ],
       "providers": [
         "nous"
       ],
-      "monitor": false,
-      "aiConfidence": "medium",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
-      "imageOrigin": "feed"
-    },
-    {
-      "id": "133803344e19337ba2",
-      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from acc",
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-18T08:55:23.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Agents"
-      ],
-      "providers": [],
-      "monitor": false,
-      "aiConfidence": "medium",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-      "imageOrigin": "feed"
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
     },
     {
       "id": "e426209c24dc461f20",
@@ -2444,6 +2901,27 @@
         "openai"
       ],
       "monitor": false,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "fcef570b5d3c2cfc12",
+      "title": "Seedance 2.6 on Pika | Create 4K AI Video with Native Audio - Pika",
+      "summary": "AI-only source monitor surfaced this update from Pika. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yeTd1NnUwNzdsNkpHWFdfeTlBUUNfOWhLdk1UeDd0amNjNzg0MFVMWGZNWWh1b1cxa2xYNE9vaWpzVENWNHc0R0g1aw?oc=5",
+      "source": "Pika",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor",
+        "Multimodal"
+      ],
+      "providers": [
+        "pika"
+      ],
+      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -2849,26 +3327,6 @@
       "imageOrigin": null
     },
     {
-      "id": "b6a30557b2dbddb871",
-      "title": "molmoweb2 - Ollama",
-      "summary": "AI-only source monitor surfaced this update from Ollama Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CSFFzZDhJWlRLSTI5UV9tMF9LbWdkSUt2ZTRFT3BHRHlRQ0dzd2JOV1F6anRPUS11c0huMzJaRjI3WWdIOGhsVzJzelg?oc=5",
-      "source": "Ollama Blog",
-      "publishedAt": "2026-12-17T23:41:17.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "meta"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "9cef5b5654749267b7",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
@@ -2885,6 +3343,26 @@
       "aiConfidence": "high",
       "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg",
       "imageOrigin": "feed"
+    },
+    {
+      "id": "fb2e8ce951ff55b183",
+      "title": "Intel® Xeon® CPUs deliver strong HPL-MxP performance with Intel® AMX acceleration - Intel",
+      "summary": "AI-only source monitor surfaced this update from Intel AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTVWWVdab3EyeW9iY3ZLazhVT0xiY0FhWVhjMXdKQmo1U0dOZ0FEbXhITjhNZmlxZXgyZFY4RTNZa3NWWU5IWFpqd2U2Q3FXS3lHNmFnT3NLTHFWOXBtWkpMQlFCMmhubUtfRTBpVGlkc0h2VE9KRXJGMFVIdFA4MS1zNWV0YmF2TXBsMjRzRDJyZk9GOWpHbFNzWThkWHVs?oc=5",
+      "source": "Intel AI",
+      "publishedAt": "2026-12-17T22:34:19.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "intel"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
     },
     {
       "id": "6a23769afd3b35b6d1",
@@ -2922,6 +3400,33 @@
         "xai"
       ],
       "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "5e39f05ff91a43fa24",
+      "title": "Typeface Choice Affects How Quickly, Accurately Drivers Read In-Car Screens",
+      "summary": "Product wire coverage surfaced for Typeface. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnNwRzhzNHFCM0Z3NVpSb01vMWNVX01PRjRKVklWaTRuMXIxSVk1OXJ5cGF3eVpfWkhzSDBZQUdqTlV2NU5HLVZqRl9KMGFMQlBNSFd4WEp3a3FIb3NPUnFleTZMaTAzVkVvcVRSNWNPMDBid202elR0M2JWOHQzaV9WQkpIQkNiOFE1Vjc0VGxCZHZfeV92d0hkWnZfTEcyNnc?oc=5",
+      "source": "Product Wire · Typeface",
+      "publishedAt": "2026-12-17T22:12:11.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "Typeface",
+        "AI ecosystem",
+        "marketing",
+        "creative AI",
+        "enterprise"
+      ],
+      "providers": [],
+      "productId": "typeface",
+      "productName": "Typeface",
+      "productPublisher": "AI ecosystem",
+      "monitor": true,
+      "isProduct": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -2980,7 +3485,7 @@
       "summary": "AI-only source monitor surfaced this update from Council of Europe AI. Open the original publication for full context.",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMFZOTjRGb3FCSC1odlZaSXhnV3dvWlo1NHgxRFFBQ2dOTjZNcXBaRW5sRlRLQ3BmVFBLRXRLM2hPQ2xaTERZN3N2SHBtY1R5c1JzMWNoSVJlRjRDLU44cXJ2NURFeG8tNnBmUWNVOVhKU3JZZkZJekViSE9jLW9tdlY3WEZoMDNwYjBNaFVLU2ZmaWNuUGY2bzdpM0FkUU5ELWc?oc=5",
       "source": "Council of Europe AI",
-      "publishedAt": "2026-12-17T21:22:30.000Z",
+      "publishedAt": "2026-12-17T21:25:01.000Z",
       "category": "Compliance & Ethics",
       "provenance": "official",
       "tags": [
@@ -3127,24 +3632,6 @@
       "productPublisher": "AI ecosystem",
       "monitor": true,
       "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "3b857e7ff1fba9a072",
-      "title": "The geography of AI: When data borders become AI borders - IAPP",
-      "summary": "AI-only source monitor surfaced this update from IAPP AI Governance Center. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXZnQzNwZkdxelVWTEx3am1wSXdMeFZjTktpM19ZeDhnWmNZNWt6LWFESDU3aWxsVTNwaUV2WnFCbjdLTWV1czFpRW40T1pXcEg1MGdfeHp6Nlo1dTAtcTN1UTdGcnptVTJOY3E4aTVrdm95UTdxV0xGLUpCLUJ1REtVdlNRdy00cDJONHZIejg0R3B3?oc=5",
-      "source": "IAPP AI Governance Center",
-      "publishedAt": "2026-12-17T20:46:20.000Z",
-      "category": "Compliance & Ethics",
-      "provenance": "governance",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -3359,24 +3846,6 @@
       "imageOrigin": null
     },
     {
-      "id": "f5e03987b89fce8e62",
-      "title": "Mila’s expertise and leadership highlighted at NeurIPS 2026 in Sydney - Mila - Quebec Artificial Intelligence Institute",
-      "summary": "AI-only source monitor surfaced this update from Mila. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1VhbmNYR3ZHUHpIYmZoR0N6SkU0ejFHNGJCN1JRNGxybGw1Vkp5eGhkS2dpcnJzTzlMVFhtZkZKRENlVkMwM25RbThpb2JHS3RKT0FTajVQODlXOUhJc0NudlRtdXJRRzhHRkFLRUl5QWJzSWpkRkJVNnAwN3BMTS1EQk94XzZmN0JnRjRJV0hZcnBxZGgtNlJIVzk?oc=5",
-      "source": "Mila",
-      "publishedAt": "2026-12-17T18:47:49.000Z",
-      "category": "Industry",
-      "provenance": "research",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "20cd52b6081bdff971",
       "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
       "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
@@ -3579,6 +4048,24 @@
       "imageOrigin": null
     },
     {
+      "id": "61c7756ed49c1555cf",
+      "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+      "summary": "AI-only source monitor surfaced this update from IAPP AI Governance Center. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+      "source": "IAPP AI Governance Center",
+      "publishedAt": "2026-12-17T18:08:44.000Z",
+      "category": "Compliance & Ethics",
+      "provenance": "governance",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "e9f364311500762471",
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
       "summary": "Product wire coverage surfaced for Gemma. Open the original publication for the complete report and context.",
@@ -3681,27 +4168,6 @@
         "huggingface"
       ],
       "monitor": false,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "8569bbf418e5ef8f27",
-      "title": "AI21 says automated agent tuning raised test accuracy from 86.7% to 96.7%",
-      "summary": "AI provider-monitor coverage surfaced for AI21 Labs. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmJzd3NVQllCLXpaSGFubkVPUi12RXdqdS1vNzM2Zzd4QWM3aTdOWlhoTW1FUmMwS0dudFRBVXIwcEdqcVBkM3ZQVVFZSWRDOTVrV1I1WjI3aVFmXzRXajNQbnNlNWdyYkVpcUpuVmhRQmZldC1pQWctQTNXM0toaks5OGVnNGJSLU1WZDB3dGVxTUhHMDd3aEpYbmFITFRkNHQtVmVnbE8?oc=5",
-      "source": "Superpower Daily · provider monitor",
-      "publishedAt": "2026-12-17T17:43:44.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor",
-        "Agents"
-      ],
-      "providers": [
-        "ai21"
-      ],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -3891,27 +4357,6 @@
       "imageOrigin": null
     },
     {
-      "id": "b5504a84c4f3e9e632",
-      "title": "Perplexity for Engineering | AI Coding Agents for Your Stack - Perplexity",
-      "summary": "AI-only source monitor surfaced this update from Perplexity. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHd2RDemtRS0UwaTE2LVRpb3lPWWg4aUFWbWFqajRNRlpsQko0ZFc1b3FpcDlWT0g3YWFkRTN3S1ZfSWlKUTRnMldUdVQ2UHJid2ZyaXNVZDJIMTR1WDNBcg?oc=5",
-      "source": "Perplexity",
-      "publishedAt": "2026-12-17T16:46:53.000Z",
-      "category": "Products & Agents",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor",
-        "Agents"
-      ],
-      "providers": [
-        "perplexity"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "5664b28d9e3da54cb4",
       "title": "PSI Bench - Scale AI",
       "summary": "AI-only source monitor surfaced this update from Scale AI Blog. Open the original publication for full context.",
@@ -4042,28 +4487,6 @@
       "productPublisher": "NVIDIA",
       "monitor": true,
       "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "c9cf9f0cad00c67ccc",
-      "title": "Mistral 5 Nano - API Pricing & Benchmarks - OpenRouter",
-      "summary": "AI-only source monitor surfaced this update from OpenRouter Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMFN4N05HS0I0djUwUlVaRjhSRFduQ09iMjFpT2JNLXNnaUhqTWQtVThUSVgtVUs0Y052NFpTMWZqNjB5N3hVTk1qWVo5X0F6ZnVhM0lEdjE0Zw?oc=5",
-      "source": "OpenRouter Blog",
-      "publishedAt": "2026-12-17T16:03:48.000Z",
-      "category": "Products & Agents",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor",
-        "Research"
-      ],
-      "providers": [
-        "mistral",
-        "openrouter"
-      ],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -4251,28 +4674,6 @@
       "imageOrigin": null
     },
     {
-      "id": "678104db977c61a858",
-      "title": "World models and the rise of physical AI for industry - IBM Research",
-      "summary": "AI-only source monitor surfaced this update from IBM Research AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0ZKbDFLVUJ4dXpHYlhJbV84aXhINFlpMi1RYmxGakhzX3FpcUp6VUFBc0owQUU5OXl1M3ZnaS1UajdSc0psRGh0UkhEZTJjVFp5dl80TjlTcnVDUjVzR19jakdPLWhKVU45azB3eXRqeTFTdUdLNld1d3B2bXM3TXZIOXFWNW02ZHU0?oc=5",
-      "source": "IBM Research AI",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "category": "Robotics & Embodied AI",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor",
-        "Research",
-        "Robotics"
-      ],
-      "providers": [
-        "ibm"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "0cfbae5cda6fa32be1",
       "title": "What To Expect At CES 2027 - Engadget",
       "summary": "AI-only source monitor surfaced this update from Engadget AI. Open the original publication for full context.",
@@ -4359,51 +4760,6 @@
       "imageOrigin": null
     },
     {
-      "id": "53e5f8fd0cdb48bb97",
-      "title": "How Optimum Nutrition Used AI-Powered Consumer Insights to Attract a New Wave of Clear Protein Customers — LBB",
-      "summary": "Product wire coverage surfaced for Optimum. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1lZVDJ4VE5iNW9sc05XRE1oMHZZUmJENFJWNGg1X2JLNVhPeUVaQVBrRmxJU29YdWhyQ3MyWHFwanl3ekVpOVVLaThSbk9QSl9Rb1dwWkRabjE0a2RzRnVKRndUQU93d2pCRVhlZnFBbWFUeEs0LVhKWGFUMG1vTGVLWVBGQ3pIUVhPMkpGenZ3Z3M?oc=5",
-      "source": "Product Wire · Optimum",
-      "publishedAt": "2026-12-17T11:59:21.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Product wire",
-        "Optimum",
-        "Hugging Face",
-        "inference",
-        "edge",
-        "open source"
-      ],
-      "providers": [
-        "huggingface"
-      ],
-      "productId": "optimum",
-      "productName": "Optimum",
-      "productPublisher": "Hugging Face",
-      "monitor": true,
-      "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "7e0692a523a34d7410",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "source": "WIRED AI",
-      "publishedAt": "2026-12-17T11:45:00.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [],
-      "providers": [],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
-      "imageOrigin": "feed"
-    },
-    {
       "id": "f6f877c4ed114f4236",
       "title": "From Principles to Practice: Understanding IEEE 7014 - IEEE Standards Association",
       "summary": "AI-only source monitor surfaced this update from IEEE Standards AI. Open the original publication for full context.",
@@ -4467,6 +4823,26 @@
       "imageOrigin": null
     },
     {
+      "id": "bbfc45e5e439c73c4a",
+      "title": "NFL Week 15 predictions by Microsoft Copilot AI for every game",
+      "summary": "AI provider-monitor coverage surfaced for Microsoft AI. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjQtTEtNR2w0NnVCZUN5ZDlta19HWHlzU2REM3BSQWltc1ZOaWVid19ON3IzSEFPU2Q1a3lEa1lmdU5RVW92QTZtZ21Uek4zbjY1am44WWQtUUV6UE9mMXRYNkFMdnB5Vm9WSWhEU2NaR01LQXg5T3lNZ1hSSTY3Z2pESnFUZnV6RTR3N0lYcTlJZUcxWFBvS1hINGJxSXBOdHBoNWdR?oc=5",
+      "source": "USA Today · provider monitor",
+      "publishedAt": "2026-12-17T11:02:00.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor"
+      ],
+      "providers": [
+        "microsoft"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "765b4d60ad8d76f5e2",
       "title": "Associate Programme Specialist (MOST Programme, Ethics of AI, and Youth) Job Details - Careers UNESCO",
       "summary": "AI-only source monitor surfaced this update from UNESCO AI Ethics. Open the original publication for full context.",
@@ -4478,6 +4854,24 @@
       "tags": [
         "Source monitor",
         "Ethics"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "1f281b672519c8b60e",
+      "title": "New training method helps AI forecasts retain finer weather detail across different scales - The Alan Turing Institute",
+      "summary": "AI-only source monitor surfaced this update from Alan Turing Institute AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWloWnVGdmVYR3ZqSFl0by1pa2VNdUxIc0U3X0xvVWRuZUxnS295ZkFGMUtjb2FxNDRYRWdjUzEzMzhaWnZwSVNtTVRMLXFvV01lRjlrV2NFZlJkRmdIR3RJcm9qOW9Gel9GUWxTWnB1Y2psNW9HOUhkNWJvZUt5T0dZZjh5c0IzVXItN1JxSlZtTUVfNXlqRDZMcUVES0NndWJfUXVRTXB2RVVHUDNqQ1ZlX3lsTVJyYm8wMA?oc=5",
+      "source": "Alan Turing Institute AI",
+      "publishedAt": "2026-12-17T10:34:06.000Z",
+      "category": "Research",
+      "provenance": "research",
+      "tags": [
+        "Source monitor"
       ],
       "providers": [],
       "monitor": true,
@@ -4505,22 +4899,6 @@
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
-    },
-    {
-      "id": "42cc85900ded15f641",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "source": "WIRED AI",
-      "publishedAt": "2026-12-17T10:00:00.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [],
-      "providers": [],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
-      "imageOrigin": "feed"
     },
     {
       "id": "ab903a7bc699faf430",
@@ -4615,6 +4993,26 @@
         "Safety"
       ],
       "providers": [],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "c0ef4b4bcc90c50ea5",
+      "title": "Pika Pricing: Free, Starter, Creator & Fancy Plans - Pika",
+      "summary": "AI-only source monitor surfaced this update from Pika. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9QeEVib3RISS1jNjBMTXZwdEJDSEYxVWVnSkFldDVPcFd1eTVtRVlnSXFISWUyRkFhRXZWeQ?oc=5",
+      "source": "Pika",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "pika"
+      ],
       "monitor": true,
       "aiConfidence": "high",
       "image": null,
@@ -4769,26 +5167,6 @@
       "imageOrigin": null
     },
     {
-      "id": "6642fbdf8882789820",
-      "title": "How to Make an Anime Scene With Kling 4.5 Preview - Pika",
-      "summary": "AI-only source monitor surfaced this update from Pika. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzbExRRUtGSnBDckFfSjgzeWFqbWd0YU5pUVdCWENvOXBtZWhRT0R5WkEzY3FraGR4MzRIS2dGS09ta2FyV015UTZCN3RvTzRKd0JJb3hqbExXMkJkUFlVSmh3?oc=5",
-      "source": "Pika",
-      "publishedAt": "2026-12-17T05:25:35.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "pika"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "799c081fc49aff5e28",
       "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
       "summary": "AI provider-monitor coverage surfaced for Perplexity. Open the linked publication for the complete report and context.",
@@ -4802,27 +5180,6 @@
       ],
       "providers": [
         "perplexity"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "49048f56700dc0f100",
-      "title": "Missouri authorities respond to 2-vehicle crash south of Palmyra",
-      "summary": "AI provider-monitor coverage surfaced for Writer. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOFZ5MnNOT3RWLVo2dTFiUTFWbjY5a1BPdVhla2lEa1gxR3NzQ2pOMnZZakkyV1ZUTHBNN2xjRS1DSE1VcFduTHp5OW11U0ljNXRvUWZlem9nU0VTanUtcmlRcFhORnRQYnNDVldubUwxR1lUTHBsMjByX3QtREhHRWJ2WWZRcE42blpGVzJKaURWN3liUnfSAaoBQVVfeXFMTU1lUG1rUkxPUHNyMkhEX2tvbE1mSFhRckV2cmR4VDhuS3JLbFVkeVpFdXZJT0dQaWt5cGNWQ0V2dmlrUHpDS0NtbmJ5SDlleVJBUnp5Y2xRQmplYUhGbnpOVGFReDlWWFBucFlXLS13U3F4OWY4Nmk0Q2M0blZ2RDM3VmJ1d0xyR0EzSHdBSzNFc2pJeGUyejhfZ25WSzRvcWhFNS0tVFZtQ3c?oc=5",
-      "source": "WGEM · provider monitor",
-      "publishedAt": "2026-12-17T05:18:00.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor",
-        "Enterprise"
-      ],
-      "providers": [
-        "writer"
       ],
       "monitor": true,
       "aiConfidence": "high",
@@ -4923,6 +5280,35 @@
         "runway"
       ],
       "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "45a567ea6fcac51294",
+      "title": "Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers",
+      "summary": "Product wire coverage surfaced for Segment Anything. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZVgwS1ZwOHNGVHlEZV95WHpaM0cwRWNvZTlWaGxBZ210cF9zRVZ3S0hiZHlWNWM3MFJ4dWN2NkRSVzJGSkJkOTNXb3E5ZS1LSmNpSFFsQmdUby1iN3J4ZkF3LUlNYk1wb1hzdXJYMk5FeHV0aEVmeVY5TGVCZlZyNjA4bmFoMklLWXA2TU0wdjlqMDdMUnZrelotbWJzUQ?oc=5",
+      "source": "Product Wire · Segment Anything",
+      "publishedAt": "2026-12-17T00:22:01.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Product wire",
+        "Segment Anything",
+        "Meta AI",
+        "computer vision",
+        "open source",
+        "research"
+      ],
+      "providers": [
+        "meta"
+      ],
+      "productId": "segment-anything",
+      "productName": "Segment Anything",
+      "productPublisher": "Meta AI",
+      "monitor": true,
+      "isProduct": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -5098,30 +5484,20 @@
       "imageOrigin": null
     },
     {
-      "id": "6da79a8b8e321e29c9",
-      "title": "UNICEF is developing global criteria to evaluate how safely AI chatbots respond to children",
-      "summary": "Product wire coverage surfaced for Evaluate. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWnkxY3RDUzFMWE5OVGhZX2c1bENkRG45a0tRd3Z3UkgwX2ZYNGduY0RCRTVGbmY4NWlCMGstZ3ZCb25jTTEwbmx3TmdyYXUwNUh4ZHVlZUZJWnFlTFZwRHFPb1JZekVRS29PODlUZUUzbmI1b2NDNmVOLXIxM3JNRzJHak5pTjBmV3BaakFnNlZ6OXVLQ0xaZmxvUVBQTnU1c293c09YNUZ0Zmp4S1dmbnhfMmhpRGdlVE54ajZhM1ZfUQ?oc=5",
-      "source": "Product Wire · Evaluate",
-      "publishedAt": "2026-12-16T23:40:26.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
+      "id": "9237f87c5dd4732d65",
+      "title": "Industry Supervision - ICO",
+      "summary": "AI-only source monitor surfaced this update from UK ICO AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOU092cEpQMm1fRnJmaXV1LTlsZGZ4YWJvYTA3U2xsbm9BR2JlamhQdWJCbEtqTEpCOU92bGR1cUV3M1RMTDlsVmtYYTc0UC1BLVV1R2t3aEJibm9lUjJWZGZ4ekVZZzRqdHhRTUtUQnpFY05US1JXUDJRbGJtNENjNFdMVmlkUC1LMnpEVDBwd2E4V0oxSHZJOFBKS2s3Nkl3eHN1cXRtU3JNbDhZa1poNGZ4M3ZVZzM4eWROS0NjYmtTdVlCY0huV1FLQ0F6T0NITUZqbEJZZFlKYU9BWUJwRnI1SHNzMjlzdE5UVkROQTNNQ2M1QVlTYmQ0SEdubURUMTB5RV84TFcyeXpNSFJKMkM4cEw2Q3pFbFdwSXpYSjBleTgxZ0ZnSEllT3h0UTBMalFVTUtnZVBpakdn?oc=5",
+      "source": "UK ICO AI",
+      "publishedAt": "2026-12-16T23:13:39.000Z",
+      "category": "Industry",
+      "provenance": "official",
       "tags": [
-        "Product wire",
-        "Evaluate",
-        "Hugging Face",
-        "evaluation",
-        "research",
-        "open source"
+        "Source monitor",
+        "Multimodal"
       ],
-      "providers": [
-        "huggingface"
-      ],
-      "productId": "evaluate",
-      "productName": "Evaluate",
-      "productPublisher": "Hugging Face",
+      "providers": [],
       "monitor": true,
-      "isProduct": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -5144,44 +5520,6 @@
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
-    },
-    {
-      "id": "0d84c46aeba8f2a4ca",
-      "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models - SiliconANGLE",
-      "summary": "AI-only source monitor surfaced this update from SiliconANGLE AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
-      "source": "SiliconANGLE AI",
-      "publishedAt": "2026-12-16T22:29:00.000Z",
-      "category": "Frontier Models",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "google"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "145faeb832c3bb9794",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T22:15:17.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Agents"
-      ],
-      "providers": [],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "imageOrigin": "feed"
     },
     {
       "id": "aba63672952c870740",
@@ -5379,24 +5717,6 @@
       "imageOrigin": null
     },
     {
-      "id": "4b057c5260c150c4c9",
-      "title": "Overcooking, Underskimming and More Slow Cooker Mistakes to Avoid This Winter - CNET",
-      "summary": "AI-only source monitor surfaced this update from CNET AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3ZKejZuVWdzV0xHRldlbjUtLUt2Nk1TcWN3ck1hWG9TaGJQc2IxYzRwWlFrX0VvbklzS2xhWkxDdTJDMG5nQ2ZTVVVnQXdEcnFBV3JMazdXbUZQX0p3TV9SR09oaW56bTYtaHJLMzFLMmNvanljNGp0cEZmYzVaVUVMN3ZhMXRKMXZBRGtlTDNodl9FYlE?oc=5",
-      "source": "CNET AI",
-      "publishedAt": "2026-12-16T19:52:00.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "8c55d60109ec5dec33",
       "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
       "summary": "AI provider-monitor coverage surfaced for Meta AI. Open the linked publication for the complete report and context.",
@@ -5407,26 +5727,6 @@
       "provenance": "journalism",
       "tags": [
         "Provider monitor"
-      ],
-      "providers": [
-        "meta"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "0d62d9da7b6626ca8f",
-      "title": "embeddinggemma-biomed - Ollama",
-      "summary": "AI-only source monitor surfaced this update from Ollama Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ua19udGJ2TlU5c3pBaERDa3hvRmZqNmw2NHNXMmJrcmN5TkhzcTI0eUJXUGR1Vm9zM0Q5dEhXWWY1Tl9EazVGNnJnUVJjRDd1WUlXOTRsQjNuUUlt?oc=5",
-      "source": "Ollama Blog",
-      "publishedAt": "2026-12-16T19:43:52.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
       ],
       "providers": [
         "meta"
@@ -5473,22 +5773,6 @@
       "imageOrigin": null
     },
     {
-      "id": "e764673abccd8ee760",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T18:00:15.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [],
-      "providers": [],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "imageOrigin": "feed"
-    },
-    {
       "id": "88a1878bc12dfaa785",
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
@@ -5519,6 +5803,24 @@
       "providers": [],
       "monitor": true,
       "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "bb0b73f35aec084e28",
+      "title": "How to slash your AI subscription bill in 2027 – in 5 easy steps - ZDNET",
+      "summary": "AI-only source monitor surfaced this update from ZDNET AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4UHlRV2FObGJlamFpb09oWkxBcHMxMlhRS1AwZkdHaGNDNjJYcWo1N0hnMVpCbFZNRXZmQlVjbFNVRUtfdklUSFZlQTlqeHZEeHF3WUdrM1RDTnFpRnNiQlpnTmVJaEh6M1ZtZjFEUjhqdw?oc=5",
+      "source": "ZDNET AI",
+      "publishedAt": "2026-12-16T17:33:41.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
       "image": null,
       "imageOrigin": null
     },
@@ -5630,6 +5932,24 @@
       "imageOrigin": null
     },
     {
+      "id": "7e87579083a797d643",
+      "title": "Allstate admits an AI-driven cyberattack led to it taking down systems - TechRadar",
+      "summary": "AI-only source monitor surfaced this update from TechRadar AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2NmeXZySG82Mm45NU5uMDQ1cVZrYXRvUjBaaXhtVTFjenBhdGkyakEzSmlGX0lUbk9UVWszUUpFRjhBTWhhX3Q4d2dtMWUyTkNsVlhQaWhJOHRVNHVjd1l6ckg5Wl9MZGV6TWU3MWo3eTNFeGVpNVNwR2NsM2l5LXJGTmk1ckhMVXFpMmFCTDRfcXk3emRoUmh5YkNRc1NpQ3h4cXhPRllQOHRkYkE?oc=5",
+      "source": "TechRadar AI",
+      "publishedAt": "2026-12-16T17:05:00.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "a9877daab303aaee0f",
       "title": "Trust in Depth at work: Let agents do more, on your terms",
       "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
@@ -5669,17 +5989,18 @@
       "imageOrigin": null
     },
     {
-      "id": "e9d3439876d5e3b8e9",
-      "title": "Agentic Security - MLCommons",
+      "id": "9fa4558cde18cd644d",
+      "title": "Agentic Security 1.0 Launch: Self-Service AI Benchmark - MLCommons",
       "summary": "AI-only source monitor surfaced this update from MLCommons. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vMUVjZUJyd2hkRWJqbW5iVWQ1NlVmS3F5ODNUSmp2OU1fcmk3YmNmN3NrcE5oM3pZT0M4b0c2a09aZURQTWNVNVBTNElZeHdSMUxZakFfQVhuN05IVkdrN3JkSUFldExxTEdKNm9hMzBsb0N0VTN6UVIxZFZiWW8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94akl6c1FRZnZySlV6U1lSeWY4ZGViRW94T0MyTTA0czFjVlhJODgyWUNBdFpZcFY4Q3owQVpyRnJ2QkpJMWxIay10RkNUYUgycVlET3M0RXFUUjNzNk1RaG9sUzQwT1ZlVXc?oc=5",
       "source": "MLCommons",
-      "publishedAt": "2026-12-16T16:09:37.000Z",
+      "publishedAt": "2026-12-16T16:09:38.000Z",
       "category": "Safety & Security",
       "provenance": "research",
       "tags": [
         "Source monitor",
-        "Agents"
+        "Agents",
+        "Research"
       ],
       "providers": [],
       "monitor": true,
@@ -5930,6 +6251,24 @@
       "imageOrigin": null
     },
     {
+      "id": "9ee3f2fc635498cb90",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers - Cloudflare Blog",
+      "summary": "AI-only source monitor surfaced this update from Cloudflare AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rN0hjeTk1R21ydkhCNVdyb21XRDgyTWZxSGRJTWx0WlIxMmFyNUpIWnE0YXZIQVB5VGsxbWEyQ2ZlOXljZWRhYVRCNVlZUWJJT1lsLWplcDBlVjloR2hF?oc=5",
+      "source": "Cloudflare AI",
+      "publishedAt": "2026-12-16T14:05:02.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "008da733abfe0f1737",
       "title": "Bots have taken over the internet. The data confirms it",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
@@ -6132,24 +6471,6 @@
       "imageOrigin": null
     },
     {
-      "id": "4b8c5d236c2eae2317",
-      "title": "From prototype to production: Serving AI models at scale - Red Hat",
-      "summary": "AI-only source monitor surfaced this update from Red Hat AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0wwal8wamlTajh5WmFQVFc3VDlTNk5Damx1VWF5QmZnZ2ZlVjR1VHhEV290ekQxRzlKdjJMSkg0SnJxMGVpUlVIY2RsX1ZsaWJtTjN1QnhJZUNzTEVQenFLNEVYUHJWNXRkUHUzaEQ0MTU3WDdUd3VwcmR0azd0bEowaHdxMEwxZ2lSbkNqT0VOZm10MnhSd2h4Tmo?oc=5",
-      "source": "Red Hat AI",
-      "publishedAt": "2026-12-16T12:31:21.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "bf4f8d62c963dfbcd0",
       "title": "Hugging Face Memo Series",
       "summary": "Open the original source for full context.",
@@ -6181,6 +6502,26 @@
       ],
       "providers": [
         "ai21"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "0d62d9da7b6626ca8f",
+      "title": "embeddinggemma-biomed - Ollama",
+      "summary": "AI-only source monitor surfaced this update from Ollama Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ua19udGJ2TlU5c3pBaERDa3hvRmZqNmw2NHNXMmJrcmN5TkhzcTI0eUJXUGR1Vm9zM0Q5dEhXWWY1Tl9EazVGNnJnUVJjRDd1WUlXOTRsQjNuUUlt?oc=5",
+      "source": "Ollama Blog",
+      "publishedAt": "2026-12-16T11:57:17.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "meta"
       ],
       "monitor": true,
       "aiConfidence": "high",
@@ -6429,24 +6770,6 @@
       "imageOrigin": null
     },
     {
-      "id": "66471b76bd25b8feb1",
-      "title": "AI-Generated Job Coaching Materials Used in Fraudulent 'Job Companion' Services in China - OECD AI Policy Observatory",
-      "summary": "AI-only source monitor surfaced this update from OECD.AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KTDBYNmc2OVhuX25JcmF3dWwwS2stN21oZXZsLTZ6RjhNcm55c2VmeWpsWEoxM0ZkOHVSVkdvMHRlSVB2ZC1ZQld0bW1ERzNqYnJzVDlQTQ?oc=5",
-      "source": "OECD.AI",
-      "publishedAt": "2026-12-16T08:52:31.000Z",
-      "category": "Compliance & Ethics",
-      "provenance": "official",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "f3068a17a6a9ec8e8a",
       "title": "OpenAI asks for a regulator that could inspect AI development and require safeguards",
       "summary": "Product wire coverage surfaced for Inspect AI. Open the original publication for the complete report and context.",
@@ -6685,6 +7008,26 @@
       "imageOrigin": null
     },
     {
+      "id": "da9a1f960af29eec35",
+      "title": "Ship more, spend less. - Ollama",
+      "summary": "AI-only source monitor surfaced this update from Ollama Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95Tk53WHhZTXh4YURWbmlFbVNSNWV3VmNqZ2JsZWQ2dVRGT1J4QmZ1cnZBSnU4VzdXNDRBNFJjUUVDQkZGZk8tR2c1cw?oc=5",
+      "source": "Ollama Blog",
+      "publishedAt": "2026-12-16T05:28:15.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "meta"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "6a43f2a78826e616d7",
       "title": "Photoshop AI: Adobe's new AI Assisted Editor mode",
       "summary": "Product wire coverage surfaced for Photoshop Generative Fill. Open the original publication for the complete report and context.",
@@ -6905,24 +7248,6 @@
         "Source monitor",
         "Agents",
         "Research"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "87d7a7195e1a54c8aa",
-      "title": "Senior Full-Stack Software Engineer (Defense), GPS - Scale AI",
-      "summary": "AI-only source monitor surfaced this update from Scale AI Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PR3J0TFh5V2xzSlcybkFsa3BaM3lVTlhpVUhtcFFNTzJxaWs3Z2VteFFTdkdESEtodUhUWkRWOWd5Z0p4Y3Jfd1Q0WU8?oc=5",
-      "source": "Scale AI Blog",
-      "publishedAt": "2026-12-16T00:11:04.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
       ],
       "providers": [],
       "monitor": true,
@@ -7248,6 +7573,27 @@
       "imageOrigin": null
     },
     {
+      "id": "9f3737e5c91ec6e7fe",
+      "title": "AMD Hyperloom Expands to Select Radeon GPUs and Ryzen AI Max - AMD",
+      "summary": "AI-only source monitor surfaced this update from AMD AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnAzMFc0UG85dURrS0o1R3MxaW1RVGppaDZnbXVSR2ctZDloUTN0TGhaZlVqMXAycTF1Rlk5b0VpV0tNVHNVQkp5VHltcHJ5blFRYU9uWUxwdzdKWnptNGtpMDlSVnY5aGx6M3p4aXR2U3RDWWhKMTF3aHRhd2d5MHh2TjRPVTlJbVNDbldhalgzT2VGSnc?oc=5",
+      "source": "AMD AI",
+      "publishedAt": "2026-12-15T19:38:51.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor",
+        "Chips"
+      ],
+      "providers": [
+        "amd"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "a6a04e18e4d63b4b0e",
       "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
       "summary": "Product wire coverage surfaced for Amazon Bedrock Guardrails. Open the original publication for the complete report and context.",
@@ -7339,6 +7685,26 @@
       "productPublisher": "Databricks / Mosaic AI",
       "monitor": true,
       "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "a83b6d5739b661995f",
+      "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
+      "summary": "AI-only source monitor surfaced this update from Anthropic News. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
+      "source": "Anthropic News",
+      "publishedAt": "2026-12-15T18:07:56.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "anthropic"
+      ],
+      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -7468,35 +7834,6 @@
       "imageOrigin": null
     },
     {
-      "id": "9a998d02518681b77e",
-      "title": "Article | Sam Altman says federal AI safety plan should target model development",
-      "summary": "Product wire coverage surfaced for Segment Anything. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbF9CWkthdmo3bmRia0xPTTNDYjVLRy05VkJja3VaX0Q0cnlXNnpUck1TXzVxS3hGaEtyNm9nTUstTkV3cEE5YmFUVDBaSW5maDRPckh3My1qSExhcDc1ZzlSYW1jclNNOGVWVUltZi1WWFF3ampJSzVucmF2Z0RHeGFqWHBGbWFldnZRSDdpT3hBc0dCYktsaEJ0eE9od3lkY1RuR2tROTZPeGJJZGtlMk8tZmJMYnB3UmcyMVB2a0tLV2Vnd2U5UWhR?oc=5",
-      "source": "Product Wire · Segment Anything",
-      "publishedAt": "2026-12-15T17:53:23.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Product wire",
-        "Segment Anything",
-        "Meta AI",
-        "computer vision",
-        "open source",
-        "research"
-      ],
-      "providers": [
-        "meta"
-      ],
-      "productId": "segment-anything",
-      "productName": "Segment Anything",
-      "productPublisher": "Meta AI",
-      "monitor": true,
-      "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "23fc33f51c8e61f4ac",
       "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
       "summary": "Product wire coverage surfaced for Kling AI. Open the original publication for the complete report and context.",
@@ -7524,6 +7861,26 @@
       "imageOrigin": null
     },
     {
+      "id": "b25be0b2197835293c",
+      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - AP News",
+      "summary": "AI-only source monitor surfaced this update from AP News AI Policy. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5",
+      "source": "AP News AI Policy",
+      "publishedAt": "2026-12-15T17:20:00.000Z",
+      "category": "Compliance & Ethics",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "openai"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "b005c82d269f7413c3",
       "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
       "summary": "Product wire coverage surfaced for LangGraph. Open the original publication for the complete report and context.",
@@ -7546,26 +7903,6 @@
       "productPublisher": "AI ecosystem",
       "monitor": true,
       "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "58300a8cd5099a6a18",
-      "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
-      "summary": "AI provider-monitor coverage surfaced for Together AI. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LV3dkdGl1OElZNjhibkVKOTZlcERZUW1zcGc3eklhbXJMMlJQUUxpWDdScEtvYVZBaEFoTlpRNjgxbk5ReWJqLW9ZU2Z1ZDFsTThMTTg1WTFvc29jdUNyV1huWWhMVUFRRGc?oc=5",
-      "source": "The New Stack · provider monitor",
-      "publishedAt": "2026-12-15T16:59:47.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor"
-      ],
-      "providers": [
-        "together"
-      ],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -7625,35 +7962,6 @@
         "deepseek"
       ],
       "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "2318f92e28fdbce3eb",
-      "title": "Samsung's whisper-quiet AI dishwasher is $399 off with free delivery",
-      "summary": "Product wire coverage surfaced for Whisper. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGJsYUlxeEdwTnIwM0JiNHhXckFrOGtXbVNZRXVwUHk2Z0t2U0pzWU5taWNrdUhCLWxIOTN1X0pwXzNvZzZKcVhaczVmSHczQm1xNGF6UmdqQlpXUGprN3dNODN3eGtldzVuOHB6S3hBVlZiZUx0OHFrWDUyRWJRNm11ajMxdXZEUW4xZXJZU3JtS1pNVGR3aTRMUmM2M1U?oc=5",
-      "source": "Product Wire · Whisper",
-      "publishedAt": "2026-12-15T16:32:00.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Product wire",
-        "Whisper",
-        "OpenAI",
-        "speech",
-        "open source",
-        "models"
-      ],
-      "providers": [
-        "openai"
-      ],
-      "productId": "whisper",
-      "productName": "Whisper",
-      "productPublisher": "OpenAI",
-      "monitor": true,
-      "isProduct": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -7783,26 +8091,6 @@
       "aiConfidence": "high",
       "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png",
       "imageOrigin": "feed"
-    },
-    {
-      "id": "b25be0b2197835293c",
-      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - AP News",
-      "summary": "AI-only source monitor surfaced this update from AP News AI Policy. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5",
-      "source": "AP News AI Policy",
-      "publishedAt": "2026-12-15T15:53:02.000Z",
-      "category": "Compliance & Ethics",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "openai"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
     },
     {
       "id": "57b60854c9b397916f",
@@ -7941,6 +8229,24 @@
       "providers": [],
       "monitor": true,
       "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "e4e85abf509fd1acab",
+      "title": "This Water Heater Puts an AI Data Center in Your Utility Closet - CNET",
+      "summary": "AI-only source monitor surfaced this update from CNET AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnVrN2RBZXY3ckRmYzZJQ245VHdWcVR3U0tBMFd6VGFWOEFtRGMwWVFsVTRoYUNMczhrQkh3YU1kcnp5Z0EyalVTQTJmczFDME9kZlNJUUNPdjNLaF9NNmVRbnFuaWZNRThJUWpiR0hVV2VobzFFaHc0dmt4SGNZZEJ1UER6Z1phQ0JVaHJjMA?oc=5",
+      "source": "CNET AI",
+      "publishedAt": "2026-12-15T15:00:08.000Z",
+      "category": "Infrastructure",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
       "image": null,
       "imageOrigin": null
     },
@@ -8218,6 +8524,45 @@
       "imageOrigin": null
     },
     {
+      "id": "3920a605cc3ec81f96",
+      "title": "Your vectors are portable. Are your search results? - InfoWorld",
+      "summary": "AI-only source monitor surfaced this update from InfoWorld AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2xUVG44cG1XTzBxOURjMDh4Z1pLTmZmanlfYkFxODJkQ0hMek5xUXJKRmlhQl9vUzM1ejItcWExVDlpbnlNczNYZGQwMVk4ZFdLTFhha0staktnb1FXcUhDY3pPcDBWNXFUM2g1RGQ1UnFZODB6WFRKdW1LTTJ5NklqQ21ndGR6ek9OZHJOVjJCXzRXVTllWllwY3E?oc=5",
+      "source": "InfoWorld AI",
+      "publishedAt": "2026-12-15T09:02:53.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "9346ffd96340be22a2",
+      "title": "PixVerse V7 vs Runway Gen-4.5: The Scores Can't Meet",
+      "summary": "AI provider-monitor coverage surfaced for Runway. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZRkVNTkM1emV2a1loMmtEZmtjNzhOb1Y5NUh3aHV1X1BfRkJfZW5RRFVkRW5QQ0F4eXBRYlhCV1NtaVNuVUpmSmZoN1ZEa2VubHhEbmRGZ21YN3lydE8yOGlNVzkyaVRIZkFqYw?oc=5",
+      "source": "OrcaRouter · provider monitor",
+      "publishedAt": "2026-12-15T09:02:18.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor",
+        "Multimodal"
+      ],
+      "providers": [
+        "runway"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "705293e57b5515e6e1",
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
       "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not ma",
@@ -8341,27 +8686,6 @@
       "imageOrigin": null
     },
     {
-      "id": "2423b4e6224f81b2f6",
-      "title": "BackOfficeBench: Can AI Agents Run a Back Office? - LlamaIndex",
-      "summary": "AI-only source monitor surfaced this update from LlamaIndex Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xd1VaRjVUamhDdDdPZVhPd3ZzN1VrX0FHcElMbHhVM3FvdUgtX3h6amd0RWY2Z1RTUW52Q3RldmtkTzE5c3AyMTlrMzZSNUc2elAxU2dJM2hRWTdCclNra1JPUUs1TnpULVE?oc=5",
-      "source": "LlamaIndex Blog",
-      "publishedAt": "2026-12-15T07:37:41.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor",
-        "Agents"
-      ],
-      "providers": [
-        "meta"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "5015ea4e135e64c65b",
       "title": "LIVoice-Simul-4B vs Voxtral 3: Who Left Out Interpreting",
       "summary": "Product wire coverage surfaced for Voxtral. Open the original publication for the complete report and context.",
@@ -8386,26 +8710,6 @@
       "productPublisher": "Mistral AI",
       "monitor": true,
       "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "61baf916a3be6b389a",
-      "title": "AI Engineer Intern (Life Sciences) in Helsinki, Finland | Advanced Micro Devices, Inc - AMD",
-      "summary": "AI-only source monitor surfaced this update from AMD AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FUjR3XzYwUlBpdjI1bmdSTnRPWnRPVWZpWW5QQlZzbGcyQi1nMkttWTc2NWRaajdsT1hLVWRZU1ctOE5la3ZNZDRDZ0R4eEVNSTZSVVNSYkd2MzdLR1JhSFc0Q1doVzhhLTh3?oc=5",
-      "source": "AMD AI",
-      "publishedAt": "2026-12-15T05:39:25.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "amd"
-      ],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -8537,6 +8841,26 @@
       "imageOrigin": null
     },
     {
+      "id": "fb9381f3c7e5aae3e8",
+      "title": "Sakana Code - Sakana AI",
+      "summary": "AI-only source monitor surfaced this update from Sakana AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhRXN5YnBWbjVFLVdfdzRQdzlkUURuY2RsT2VCY1d2TXB1ZjhDMy1yc253UHp5VU1xZEY4?oc=5",
+      "source": "Sakana AI",
+      "publishedAt": "2026-12-15T02:00:30.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "sakana"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "bf9bb85f0539f8f55e",
       "title": "GitLab backs off from hidden messages to AI agents after online pushback - InfoWorld",
       "summary": "AI-only source monitor surfaced this update from InfoWorld AI. Open the original publication for full context.",
@@ -8552,28 +8876,6 @@
       "providers": [],
       "monitor": true,
       "aiConfidence": "medium",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "567b27bcbf67c255e3",
-      "title": "DeepSeek V4.1 Flash 1214 - API Pricing & Benchmarks - OpenRouter",
-      "summary": "AI-only source monitor surfaced this update from OpenRouter Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3Z3FGb2UyaDB1UC1JSkF6c2ZmX2dVOTIzNkN2ZGR0cTFHcVF3eXBoT3h1bERSLVZYc18zbjF0NkFROWt4YmJyX0ZrMUR0MlNGQUNJeUMwLXdYZTdhYkQyTnlSUHNxT0xFajFTQw?oc=5",
-      "source": "OpenRouter Blog",
-      "publishedAt": "2026-12-15T00:30:30.000Z",
-      "category": "Products & Agents",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor",
-        "Research"
-      ],
-      "providers": [
-        "deepseek",
-        "openrouter"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
     },
@@ -8645,12 +8947,12 @@
       "imageOrigin": null
     },
     {
-      "id": "545ea85692f0a9d274",
+      "id": "e74f52b56e4ee437f2",
       "title": "Ray-Ban Meta AI Glasses Distribution and Training in El Paso, Texas",
       "summary": "Product wire coverage surfaced for Ray-Ban Meta AI. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNVpCOEVFSDFmWnd1dHR2clQtWlVocEFESUo4NWZGVWNaOUpVXy1KalFHY1RxWjBjVU5LVm9PTUZsX0JIekpGdDJzenl0bGZ6U3B3TnRKWG45d0RweHdLMGxlVFMzb1o4Q2sxdGo3UEViQ1VZclVDd2lUXzdOVFljSWp0aGlVVktYQ1ExOFRKNFZjT2JOOGxLenVFSGU3UUNTeEpkaFBja1E5RDBkQVZIa3lkZ1h1NFR2RGJCMzNLRjMwWFZJZXg2R3gzS0hNYmhBMEJwOGpJaTdNS0hLcVJ3Qkp2eFVVYTVvdVRn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbDNEOTBFWHpLSVpVcmVOeTVCbTA3UWJwR1RWRmw4dHRYUFRWaUlHTHZta3lpRGN2akVDVVctV2JwZnlDMXk5WHJyOTlSdkZCd1ZXRkZ3cC0zVFpuY3JRd0pOTElEeWY2UTdtVWdGUjhTX2xaWlpDYU0xSllqN21UVk84Vlo3SHlhV1ZvUnhKWW5zMUE2MXpIUXlZSGJEaGlza2hUV2RqTmRXZjJBYlRXcDZBbE9CRVhDQjl6RENnNGc1VTBhWm55ODhaWTJYQzFxc2FoU1dmTXNGbzZheVlCOTRKbmt5UQ?oc=5",
       "source": "Product Wire · Ray-Ban Meta AI",
-      "publishedAt": "2026-12-14T23:59:40.000Z",
+      "publishedAt": "2026-12-14T23:32:26.000Z",
       "category": "Products & Agents",
       "provenance": "journalism",
       "tags": [
@@ -8819,24 +9121,6 @@
       "imageOrigin": null
     },
     {
-      "id": "17608b53d57b325e29",
-      "title": "Your right to data portability - ICO",
-      "summary": "AI-only source monitor surfaced this update from UK ICO AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjBIOUdrMmdVUklnS3ZfaFN1SEU4blA5UmZwWWVFYlBXNzB0UF9NbHVZNkhaS1UwQlpWR29fRWhNcXcwVWUzTGhod1BxbG5VUWxpZ2VuSnNISUdnTXhsWkFpTWI1Z3BYQzhjY0licXp0TXRPS1h0MHJZMTZjUlZKR2ltSTM3Tnl1T2VWUlAtRE1WcnhnUXpCWDZwZUNWRExsZVI2aUZvWFROT2N3TG4zWnZCSHBodXQ2ZlhpZmpweGw2emUyVVNubg?oc=5",
-      "source": "UK ICO AI",
-      "publishedAt": "2026-12-14T18:54:49.000Z",
-      "category": "Industry",
-      "provenance": "official",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "62da5ae4ab829cd6ee",
       "title": "ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement",
       "summary": "AI provider-monitor coverage surfaced for ByteDance Seed / Doubao. Open the linked publication for the complete report and context.",
@@ -8870,26 +9154,6 @@
       ],
       "providers": [
         "apple"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "8bc341ff0d519aa809",
-      "title": "Recent cryptography developments – Intel’s perspective - Intel",
-      "summary": "AI-only source monitor surfaced this update from Intel AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGhNZFRXZmlFbkt4ejBsZlJUckxjdGF2RTVKRGo4VkdQTFYyWmw0UjUxMXpGUm53U0k3R04xaXFhQlV4U0pfd01WY1IxQlhpRzNUYzRxTWlObkdGSmhxX3ZqTGkzT3NZMXpZSWw4akZSTG1fSUdNUzZ6UWc0MklKM3MyODh4REFEMk13OHhRWDk5YXE1YUo1bzdB?oc=5",
-      "source": "Intel AI",
-      "publishedAt": "2026-12-14T18:22:31.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "intel"
       ],
       "monitor": true,
       "aiConfidence": "high",
@@ -8939,6 +9203,24 @@
       "publishedAt": "2026-12-14T17:55:15.000Z",
       "category": "Industry",
       "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "2ab13462528671c6b9",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements - Cloudflare Blog",
+      "summary": "AI-only source monitor surfaced this update from Cloudflare AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SaEJXamRYSW1tUHVLMjBrMWFfY0s3VUdHalFwajNzNTF0eUdCSm1RNk93dnZ6elZnR1Z0Z3V6aEhDbmo0OFNidllJUTQ3X29iRE5UR2NxUFZDMU1vQ0NlTWV3YUJJdHZUMDNqNw?oc=5",
+      "source": "Cloudflare AI",
+      "publishedAt": "2026-12-14T17:18:28.000Z",
+      "category": "Compliance & Ethics",
+      "provenance": "primary",
       "tags": [
         "Source monitor"
       ],
@@ -9038,6 +9320,27 @@
       "aiConfidence": "high",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
       "imageOrigin": "feed"
+    },
+    {
+      "id": "cee9cfad5468e3bdc3",
+      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "summary": "AI provider-monitor coverage surfaced for Google DeepMind. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
+      "source": "CNBC · provider monitor",
+      "publishedAt": "2026-12-14T17:00:01.000Z",
+      "category": "Products & Agents",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor",
+        "Agents"
+      ],
+      "providers": [
+        "google"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
     },
     {
       "id": "f6ba581dedf703224a",
@@ -9319,24 +9622,6 @@
       "imageOrigin": null
     },
     {
-      "id": "e76c323d645cb10b3f",
-      "title": "The AI winners and losers of 2026 – from useful to just plain evil - ZDNET",
-      "summary": "AI-only source monitor surfaced this update from ZDNET AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZmhrRlVVVzl4cFNSaXZsLXJXbkFSV2VkWF9OdmJwYll5UWhBcFdweE05WG0xUjRubUdWa29mT05RM3A5TzlWckw0Q2RQQ3BHdmZMVUd0ZEN1QmhycTJRSW54RGhjNXc?oc=5",
-      "source": "ZDNET AI",
-      "publishedAt": "2026-12-14T13:19:05.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "bb03f2beb498414ce4",
       "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
       "summary": "During last October’s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy updates from other banks and financial institutions. These measures are a response to AI agents that take actions on a user’s behalf—including, in some cases, accessing their bank accounts . “Agents in ",
@@ -9384,6 +9669,27 @@
       "imageOrigin": null
     },
     {
+      "id": "dd5ed5f828a1d6299c",
+      "title": "huihui_ai Qwen4-abliterated - Ollama",
+      "summary": "AI-only source monitor surfaced this update from Ollama Blog. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CVzFXUGJKc290SGpTX012cVlGUXFKQUdJNnBDR0R0aTlSNW1IQ19qTHpJZVMzM1FLNjFLMGpncTAyWllnM2xZSXFibFFtSHp3SDI4UzN5dmFXQQ?oc=5",
+      "source": "Ollama Blog",
+      "publishedAt": "2026-12-14T12:11:20.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "meta",
+        "qwen"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "77ed82e9d0b8a8cc26",
       "title": "Tavus introduces conversational AI kiosk",
       "summary": "Product wire coverage surfaced for Tavus. Open the original publication for the complete report and context.",
@@ -9406,24 +9712,6 @@
       "productPublisher": "AI ecosystem",
       "monitor": true,
       "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "f31893fe57625e358d",
-      "title": "The world stops waiting for a US-China AI deal - Politico",
-      "summary": "AI-only source monitor surfaced this update from POLITICO AI Policy. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzcUdtV3hkc0Vpb0ZITHVUbi1FUGdfX2dpMTJ3Vm1zeFRka2F3VTdHNmVmQ3c1c1ZILTVGT0s0eXRNdXVtUk5CeGVHeXluUkVqU0std24xVjNfQzdLSTU1eFUwMkFCY1Y0ZWc5SmtzUnBvRDZTTm5XZ2d5YlVFUQ?oc=5",
-      "source": "POLITICO AI Policy",
-      "publishedAt": "2026-12-14T11:00:00.000Z",
-      "category": "Compliance & Ethics",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -9472,24 +9760,6 @@
       "providers": [],
       "monitor": false,
       "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "18658fdb8b5e031508",
-      "title": "Weaving interfaces that blend chat and GUI - InfoWorld",
-      "summary": "AI-only source monitor surfaced this update from InfoWorld AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcmFpTUVoMWdkMXV3b2lyOUp2WXRpRE9tMmhrQmV3UC0tV3Y1OUpzNjZLeFdnMHFnb1FtLVlLRE5ZTTQ4N3AzZ3BoX3pPa2E2VHJpa0tENjAzUWxaOHR2ZlhBTEh3clFnbzVfQXRTazBBaDBDbmpKWkpLOERUYXFBT2d6MTlYMXlCR1hHQ2RsMjVnSkE?oc=5",
-      "source": "InfoWorld AI",
-      "publishedAt": "2026-12-14T09:02:00.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
       "image": null,
       "imageOrigin": null
     },
@@ -9603,27 +9873,6 @@
       "imageOrigin": null
     },
     {
-      "id": "dd5ed5f828a1d6299c",
-      "title": "huihui_ai Qwen4-abliterated - Ollama",
-      "summary": "AI-only source monitor surfaced this update from Ollama Blog. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CVzFXUGJKc290SGpTX012cVlGUXFKQUdJNnBDR0R0aTlSNW1IQ19qTHpJZVMzM1FLNjFLMGpncTAyWllnM2xZSXFibFFtSHp3SDI4UzN5dmFXQQ?oc=5",
-      "source": "Ollama Blog",
-      "publishedAt": "2026-12-14T07:20:48.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "meta",
-        "qwen"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "f01aac0ca3bc9b1932",
       "title": "ByteDance to disable app-control features on Doubao AI phones",
       "summary": "AI provider-monitor coverage surfaced for ByteDance Seed / Doubao. Open the linked publication for the complete report and context.",
@@ -9719,35 +9968,6 @@
       "imageOrigin": null
     },
     {
-      "id": "25e54ffa801cfb0da9",
-      "title": "Tei Nacua Plans to Leave BYU for Transfer Portal",
-      "summary": "Product wire coverage surfaced for Text Embeddings Inference. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kZ2R1VVBzTF9YZElOTnFjUGFOTzdkQ0JwR3NqX3FBdDdFNjJac1EyOGpzSUhNTTFRdm9FMUJRckFCcnhsT0lqaWF5NUFfSWt0Y3BjYVROR3pUcHBGUGNaMWw2Sm1ZaDB6bDJucnZ3YjlyYm5PZF8xX19LZw?oc=5",
-      "source": "Product Wire · Text Embeddings Inference",
-      "publishedAt": "2026-12-13T23:12:00.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Product wire",
-        "Text Embeddings Inference",
-        "Hugging Face",
-        "embeddings",
-        "inference",
-        "open source"
-      ],
-      "providers": [
-        "huggingface"
-      ],
-      "productId": "text-embeddings-inference",
-      "productName": "Text Embeddings Inference",
-      "productPublisher": "Hugging Face",
-      "monitor": true,
-      "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "ff6481acf013bc9cd9",
       "title": "Mistral, Morocco Open-Source Voxtral Mini 4B for Live Darija",
       "summary": "Product wire coverage surfaced for Voxtral. Open the original publication for the complete report and context.",
@@ -9772,6 +9992,26 @@
       "productPublisher": "Mistral AI",
       "monitor": true,
       "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "003924264d46811fa4",
+      "title": "Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work",
+      "summary": "AI provider-monitor coverage surfaced for Meta AI. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzV4STZ4VXY5MjRQdVlfaW5Sb3ZCcDNUR1hFVEQyYW9LN0txUkE1UzFRRjlwbFFkVnUxU2FHQmRnOEJZamxTd3o0UTJ5X2pNajZTUmx1TXBwcFR0YjdxeHBOMlNNSHBLQ3pFMEJyZ2tfV1E0cDd3SXE0MksybkVvMWNDbFhoWlJHZkN2dkI2UXh3NjFuR3puX0xXUzBMdHJWVVZxT2lQeTFRV21kNzRLVVp6Ylg?oc=5",
+      "source": "Forbes · provider monitor",
+      "publishedAt": "2026-12-13T18:24:01.000Z",
+      "category": "Frontier Models",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor"
+      ],
+      "providers": [
+        "meta"
+      ],
+      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -9987,12 +10227,12 @@
       "imageOrigin": null
     },
     {
-      "id": "9d32216ff4d8428dbf",
+      "id": "064591b8919aa46b35",
       "title": "Ray-Ban Meta AI Glasses Distribution and Training in Columbus, OH",
       "summary": "Product wire coverage surfaced for Ray-Ban Meta AI. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRXdjdnhhM3FQczRfMFFRb0toRkxSX21JQnBLZzlKNmx3aFozSl9MRy15OUR1MjhqcjVzUXVIQkZ2WDdJMmhCV2psQk5fS2dYUmE1TzRHSlF1ZkltNXVWcmNsRWVfOHV4M3FGUDJzUHNSVHpwbFR2UnVHX3NlZ2UzZXRBSlhNVkkwOXlqZjBhaW40aWpLSV9TcERibk9oaERkWUs3NnlYaldHVzloZUtLOEthT3pob0NRZGM4M184RjE0TElDMnh6aUc3dUZSTVRFRmo0eDA5Z3UyTmZhZUxjbXl3UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY1RkZmZEXzJsRURRSEZwREVGNXRJM1ZuV3FZWkNtdzczcDJLVGhKVEJiZVZnRnp1bnlKa2Rmb1RwbTRBTWZxZG1OY2JlUzFSNjNjbjlEUkZNNXBZY3ZRQXdleThJZl81Z1drSHczaEJJRkFZVi1aZXQtUndHUEhBN1JNMU5mMFRPOXh0ZWVrZ28xYjBBU0VZX3NONXNjY2JRZGJmVXFlTUVoVW04TE5xOEpjYjUtcmMwUmhfTDFpdEc3cEFleVRoTE0xeEMwTVNLNWFfMUtkQnd3VmN2bmxkQlozd29TSFNBYmc?oc=5",
       "source": "Product Wire · Ray-Ban Meta AI",
-      "publishedAt": "2026-12-13T01:12:16.000Z",
+      "publishedAt": "2026-12-13T01:33:50.000Z",
       "category": "Products & Agents",
       "provenance": "journalism",
       "tags": [
@@ -10081,22 +10321,30 @@
       "imageOrigin": "feed"
     },
     {
-      "id": "fceae3ee57c0d7b4c6",
-      "title": "Palmyra-Eagle schools OK single-building plan",
-      "summary": "AI provider-monitor coverage surfaced for Writer. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWmQ1dDRhdWdNU0RjMlNFNkhlN2poRGFhZTMtQmFCZ2pycEUwRXhKXzdrS01DM0thc3pyYTBBRV9nVlJyVGdhU2p1dTFONkN2ODZaMUtnOXJqU2lBVXFsWXZkTzcyR2VZdDRmWmZLZ0xEQ2xBT3VsLXprVE1za181ZEQ3Q1V0cE53U09GaURaZ2cwY1ZTbEwtUmozbEZHcUtEVGsyVTRtUno5NDRwaUhFM3o0ZjlRYmJLemZPWmJubUJVdDM3Qmh4cnNOYy1ZVzBRV2c?oc=5",
-      "source": "Greater Milwaukee Today · provider monitor",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "category": "Industry",
+      "id": "e51603587996ad6305",
+      "title": "Can One Person Command A Fleet Of Drones? Pentagon Taps Musk’s SpaceX",
+      "summary": "Product wire coverage surfaced for Cohere Command. Open the original publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFl5WFNBQUdzYXZYUkVPdEtrSGpKckdTUm5nZUNobDNyenZJT3dYQTY4T1pfaHhuaWlSVUcwZEROZ2NNQ2JScXNWYVdPYlpuQWJfS1BPRzk1WU1HQkdWN2dvRmpMbkloS3QyVXdMaS14LXRFZFhBQVFaVWM5bk9sRWdVb1ZjTWtKTGJ2UWdvSzVMa3NIM2gybWt3OUV3MmV0cl9GTENB?oc=5",
+      "source": "Product Wire · Cohere Command",
+      "publishedAt": "2026-12-12T12:02:25.000Z",
+      "category": "Products & Agents",
       "provenance": "journalism",
       "tags": [
-        "Provider monitor",
-        "Enterprise"
+        "Product wire",
+        "Cohere Command",
+        "Cohere",
+        "models",
+        "enterprise",
+        "developer"
       ],
       "providers": [
-        "writer"
+        "cohere"
       ],
+      "productId": "cohere-command",
+      "productName": "Cohere Command",
+      "productPublisher": "Cohere",
       "monitor": true,
+      "isProduct": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -10155,6 +10403,24 @@
       "productPublisher": "Stability AI",
       "monitor": true,
       "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "838aad36f2c6b5487f",
+      "title": "Malaysian Banks Warn Against Sharing Credentials with AI Tools - OECD AI Policy Observatory",
+      "summary": "AI-only source monitor surfaced this update from OECD.AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aSUpJR2kwOHF3R1FGZ2p1UUdTZHdRZUFmMVFkYmp5em14UnRqNGg3NlQ3d0lmS3pkV0hTYlZJUXhvYjlNQnhiaHJJdi00M0xSSzd2dy1HMA?oc=5",
+      "source": "OECD.AI",
+      "publishedAt": "2026-12-12T10:29:33.000Z",
+      "category": "Compliance & Ethics",
+      "provenance": "official",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -10267,33 +10533,6 @@
       "providers": [],
       "productId": "notion-ai",
       "productName": "Notion AI",
-      "productPublisher": "AI ecosystem",
-      "monitor": true,
-      "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "78116063c4675536ee",
-      "title": "Google SynthID Detector Reads C2PA Credentials, Adds HeyGen",
-      "summary": "Product wire coverage surfaced for HeyGen. Open the original publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXFTZGdTaHZMLThXZTV1bzB6X3ZFRWlPOFZ0eWxEajZqSlR4cC1kbVlmNzFjdGUxVG5kLV9pR1p3Q2FVZnlsTjFWSjNBMVA5MjBLY3M2Y1M1N291VWxlME16M0Nyb1RxcVZtZktVajNVcHdHU2pSVkkzQWFDZVVTVXNoRXJ5QVNXckk2ZGJB?oc=5",
-      "source": "Product Wire · HeyGen",
-      "publishedAt": "2026-12-12T07:57:32.000Z",
-      "category": "Products & Agents",
-      "provenance": "journalism",
-      "tags": [
-        "Product wire",
-        "HeyGen",
-        "AI ecosystem",
-        "video",
-        "avatars",
-        "creative AI"
-      ],
-      "providers": [],
-      "productId": "heygen",
-      "productName": "HeyGen",
       "productPublisher": "AI ecosystem",
       "monitor": true,
       "isProduct": true,
@@ -10559,26 +10798,6 @@
       "imageOrigin": null
     },
     {
-      "id": "df9b17abf2d7102431",
-      "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
-      "summary": "AI provider-monitor coverage surfaced for OpenAI. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RWlpaTN4NHRlSnlnLTRUbmtYQUFLMjFHbE9PYS1rdDQzZm5PVlh2enBwQWFQN2dHT3NmRmVZZU12MnNvMm9Jczc2R05nSFNaUUlNdGlIRV9PdWphb3FuSUE?oc=5",
-      "source": "Yahoo Finance · provider monitor",
-      "publishedAt": "2026-12-11T21:22:37.000Z",
-      "category": "Frontier Models",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor"
-      ],
-      "providers": [
-        "openai"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "3ab79cc7ac3f319e73",
       "title": "SUU Professor Receives $1 Million Utah AI Moonshot Award to Strengthen Proactive Mental Health Support",
       "summary": "AI provider-monitor coverage surfaced for Moonshot AI / Kimi. Open the linked publication for the complete report and context.",
@@ -10606,44 +10825,6 @@
       "source": "Axios AI",
       "publishedAt": "2026-12-11T20:41:27.000Z",
       "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "131070d5109e681037",
-      "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving",
-      "summary": "AI provider-monitor coverage surfaced for Intel AI. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0VqZFZQaHBNaC1IUk5GVjhhVGtVQnAzNFJhVGFSbkc5NjJQZHlacVRDeEZHOTNLUWhFWHBzVGJVb0o5YzA2TEpaLVRVbW15dVpfemJTeVVodWZSYnZnSVZldnRQQk9DYzlaSmdZUGtkbXJRWVVqSmtFVjlkM2tiWVdpaWppUFhoelJBLTBiUkFPR0cyMENKWG0xdHo1WUZRQmp1TEtLRXpEQWhuMnVHQWYzLUltWTjSAbwBQVVfeXFMTlNpUnFlUTZOSFg5OWNuVU5RbndxU2htYnFlb0lWUEJXVVBVeFhzNThPbXBjb3Q4UzNNc2FVeFhZNHd5SXJ2WTVCWVM2OFc3NnMwY3lxVkh6VmY0a3B1TFlnUE53cXNNTlBSMkFudlJPOENxVGJadlg5UW56ejc2T1NOeFlIN0otSWtwemxmNi1Ob1ZZSnAwYzNOSktKODdEcHdVTjRObFZNSVkyU1UzVHdtNXBZbllwMFByQjQ?oc=5",
-      "source": "Fox News · provider monitor",
-      "publishedAt": "2026-12-11T20:09:38.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor"
-      ],
-      "providers": [
-        "intel"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "24f0367d65a74f0e75",
-      "title": "Forget locaI, on-prem and cloud AI – HP says the future is ambient compute - TechRadar",
-      "summary": "AI-only source monitor surfaced this update from TechRadar AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRU1hMDRGaTJhcVM0SGxSaFNHaExBWEN4OEtOVDNhNmh4Y3piNkJQYW5ITzIzT3FFWHZqczhFZGRFb3gyemx2bHFZcWtwTUdicVdXNHB3UWJtSHJBc01VV1pXV21uT0ppdEhKZ19rd1R5dGFuQXJhUmIxWHc2eEFfRm5IcGZfQ2dhaFM3RmpXaDRrU0hsaTVwbms4T3BqWTdTUDFR?oc=5",
-      "source": "TechRadar AI",
-      "publishedAt": "2026-12-11T20:00:00.000Z",
-      "category": "Infrastructure",
       "provenance": "journalism",
       "tags": [
         "Source monitor"
@@ -10725,26 +10906,6 @@
       ],
       "providers": [
         "intel"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "0aafc0169d7929caa0",
-      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-      "summary": "AI provider-monitor coverage surfaced for OpenAI. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
-      "source": "CNBC · provider monitor",
-      "publishedAt": "2026-12-11T19:00:01.000Z",
-      "category": "Frontier Models",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor"
-      ],
-      "providers": [
-        "openai"
       ],
       "monitor": true,
       "aiConfidence": "high",
@@ -10837,52 +10998,12 @@
       "imageOrigin": null
     },
     {
-      "id": "f6a06fe2a68d9679cc",
-      "title": "28 AI Agents Multimodal Output Statistics Shaping Creative Production in 2027 - lumalabs.ai",
-      "summary": "AI-only source monitor surfaced this update from Luma AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40SXdObFBySVRkdHhuRllKYS13T1lHSDBvOXRVMzkyU04yc0V4S1c5dmdmYkt3d1YzSFBjcjcyX18tR2ZSZjhfT2Z4Z3BrSjVoY2xROGlUVTBadXlXdTI3MTlOLVFDLXlrNkdmak83Nkc?oc=5",
-      "source": "Luma AI",
-      "publishedAt": "2026-12-11T15:57:22.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor",
-        "Agents",
-        "Multimodal"
-      ],
-      "providers": [
-        "luma"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "83085e21a9cecac662",
       "title": "IR 8605A, Control Overlays for Securing SI Systems: Controls for Securing Predictive SI Systems - NIST Computer Security Resource Center | CSRC (.gov)",
       "summary": "AI-only source monitor surfaced this update from NIST Artificial Intelligence. Open the original publication for full context.",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PRFAxRzRDZWRRZmp0Tzk2aEpuS2pYRzY5RVdVMmhjSmhiWWF6SGhpRE9zSV95emF3akNTdjNBS0R4dEJSM096dVYta1Rwem5oRkE?oc=5",
       "source": "NIST Artificial Intelligence",
       "publishedAt": "2026-12-11T15:51:02.000Z",
-      "category": "Compliance & Ethics",
-      "provenance": "official",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "e7c7905117c7785ea7",
-      "title": "North Carolina Artificial Intelligence Impact Assessment - OECD AI Policy Observatory",
-      "summary": "AI-only source monitor surfaced this update from OECD.AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVnlvSGJlX1dhMTNxVjMtWkxnNktTeklVU25RdXQwd1ZibGV2TE5kUnlEUDV0bFRaUmhhdFFLRXZlR2VsV1l1azhqS3dzRGhRQmVUWjlqczdNTHZjRHUydHNpV3Q3YTV0WlhqeHFnaERLdDVOUnBBZ3ByUUQ2a3hudWhjNUlXaHNzc0lCTWFYSnNQc2R1X3c?oc=5",
-      "source": "OECD.AI",
-      "publishedAt": "2026-12-11T15:17:24.000Z",
       "category": "Compliance & Ethics",
       "provenance": "official",
       "tags": [
@@ -10913,24 +11034,6 @@
       "imageOrigin": "feed"
     },
     {
-      "id": "99fed4a369ad1b70a2",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust - Cloudflare Blog",
-      "summary": "AI-only source monitor surfaced this update from Cloudflare AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BWks3MVFDSnhEWmhsTDY1TFJMV204dUZPYkRvMWZqdkZVay1qMFNraVFZZzljNW9nWHlBUWtWQUxDRTJvQkVfbVVLMkljZ2ZnWVNEaW9tN2hySmZHVXc?oc=5",
-      "source": "Cloudflare AI",
-      "publishedAt": "2026-12-11T14:06:57.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "ed4a253bbf53739fdc",
       "title": "Texas grid operator disqualifies 18 AI data center projects after audit",
       "summary": "Product wire coverage surfaced for Operator. Open the original publication for the complete report and context.",
@@ -10956,24 +11059,6 @@
       "monitor": true,
       "isProduct": true,
       "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "f579a9d82d5ac09807",
-      "title": "The 9 AI tools I paid for in 2026 – and the 7 I’m keeping in 2027 - ZDNET",
-      "summary": "AI-only source monitor surfaced this update from ZDNET AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oQWg3engxODNfdGRjU2NRU2pmcjdsdTNSaUZCenBNcHNjSndiQ2FJZ1lKOGd0c1ZOdEpYVHEwbHJLUmxVQldqZndNWkZiZW9MZXZhTkJlWWhRTzlaTnppT3NLdno0TnhkVXUya3AxTjBwODhCaWNicURKSEVnZw?oc=5",
-      "source": "ZDNET AI",
-      "publishedAt": "2026-12-11T13:09:34.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
       "image": null,
       "imageOrigin": null
     },
@@ -11019,24 +11104,6 @@
       "monitor": true,
       "isProduct": true,
       "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "8300559ab31d5e54d3",
-      "title": "AI models often skew searches by guessing, then finding online sources that match their guesses - The Register",
-      "summary": "AI-only source monitor surfaced this update from The Register AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTHlqNl9VdWM3QjBiTDBvcVZnWWF4RklPendJaExCd0J4bEw2QzVuNkVFV185YUt2SXRJVGcxdVdRLXNyYzM4Q2tEa3pQZV9TLXBYOGZ0QXdiel8xazZIdFdQQ0tDNHJrT1RqLXpaZmI0TWVHUndtaUVSSEk0UHlRXzAySmQ0b2dGaWFUVTdTdUJvVnJOWVRDMEo4UlFLM1BDczZWekhuOEtHNjE2blN0NDQ1SXhsTGkzQ1VsT2Z5akpfb3prOTZYbGdEaWlTVFVfUWZBVGNzOGo1cWU2dF90cUFGTXZJUQ?oc=5",
-      "source": "The Register AI",
-      "publishedAt": "2026-12-11T11:02:00.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
       "image": null,
       "imageOrigin": null
     },
@@ -11115,26 +11182,6 @@
       "imageOrigin": null
     },
     {
-      "id": "e23ba7c9850c47a5fb",
-      "title": "Service Status - status.x.ai",
-      "summary": "AI-only source monitor surfaced this update from xAI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE10N0VUTEhKbXJQbDdEd0p4VUVscUhGa3ViMTdJV041M3NQNFdNWElZcS13dnR4Tkk?oc=5",
-      "source": "xAI",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [
-        "xai"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
       "id": "a3ebe246084509dcb0",
       "title": "Research note: How do AI agents behave when facing human and AI adversaries? - METR",
       "summary": "AI-only source monitor surfaced this update from METR. Open the original publication for full context.",
@@ -11174,6 +11221,24 @@
       "imageOrigin": null
     },
     {
+      "id": "f579a9d82d5ac09807",
+      "title": "The 9 AI tools I paid for in 2026 – and the 7 I’m keeping in 2027 - ZDNET",
+      "summary": "AI-only source monitor surfaced this update from ZDNET AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oQWg3engxODNfdGRjU2NRU2pmcjdsdTNSaUZCenBNcHNjSndiQ2FJZ1lKOGd0c1ZOdEpYVHEwbHJLUmxVQldqZndNWkZiZW9MZXZhTkJlWWhRTzlaTnppT3NLdno0TnhkVXUya3AxTjBwODhCaWNicURKSEVnZw?oc=5",
+      "source": "ZDNET AI",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
+      "aiConfidence": "medium",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
       "id": "204573ccc57d20b536",
       "title": "NATIONAL SECURITY PRESIDENTIAL MEMORANDUM/NSPM-19 - The White House (.gov)",
       "summary": "AI-only source monitor surfaced this update from White House AI Policy. Open the original publication for full context.",
@@ -11192,18 +11257,60 @@
       "imageOrigin": null
     },
     {
-      "id": "07873a05f05df78067",
-      "title": "President of the General Assembly to convene Special Informal Meeting of the Assembly “Responsible AI: A Transformation that Belongs to All” - Welcome to the United Nations",
-      "summary": "AI-only source monitor surfaced this update from United Nations AI Governance. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYU95MWYzNXdEdzVhZklpV3pQa094aFJDUXFjQWJVWFpFU0JfRE5zRTY0U0lVOTMzMVhfa0ZoTkJyMVpxRDlhWEpLUkdwZGVtTEN6Sk1CRDNfc0l3aVVFMVpHVHRSb0U3TEU4bXlra1pYaUZhZXg3enE1NTFGczlBMENkX0dBU2J1M29NaEtlblNqZW9DVE5HRjhxTlNnUlpvZGRmbl9oUXNpQmpMaGl1YXhLdk1mQQ?oc=5",
-      "source": "United Nations AI Governance",
+      "id": "0aafc0169d7929caa0",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "summary": "AI provider-monitor coverage surfaced for OpenAI. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+      "source": "CNBC · provider monitor",
       "publishedAt": "2026-12-11T08:00:00.000Z",
-      "category": "Compliance & Ethics",
-      "provenance": "official",
+      "category": "Frontier Models",
+      "provenance": "journalism",
       "tags": [
-        "Source monitor"
+        "Provider monitor"
       ],
-      "providers": [],
+      "providers": [
+        "openai"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "df9b17abf2d7102431",
+      "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
+      "summary": "AI provider-monitor coverage surfaced for OpenAI. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RWlpaTN4NHRlSnlnLTRUbmtYQUFLMjFHbE9PYS1rdDQzZm5PVlh2enBwQWFQN2dHT3NmRmVZZU12MnNvMm9Jczc2R05nSFNaUUlNdGlIRV9PdWphb3FuSUE?oc=5",
+      "source": "Yahoo Finance · provider monitor",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "Frontier Models",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor"
+      ],
+      "providers": [
+        "openai"
+      ],
+      "monitor": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "131070d5109e681037",
+      "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving",
+      "summary": "AI provider-monitor coverage surfaced for Intel AI. Open the linked publication for the complete report and context.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0VqZFZQaHBNaC1IUk5GVjhhVGtVQnAzNFJhVGFSbkc5NjJQZHlacVRDeEZHOTNLUWhFWHBzVGJVb0o5YzA2TEpaLVRVbW15dVpfemJTeVVodWZSYnZnSVZldnRQQk9DYzlaSmdZUGtkbXJRWVVqSmtFVjlkM2tiWVdpaWppUFhoelJBLTBiUkFPR0cyMENKWG0xdHo1WUZRQmp1TEtLRXpEQWhuMnVHQWYzLUltWTjSAbwBQVVfeXFMTlNpUnFlUTZOSFg5OWNuVU5RbndxU2htYnFlb0lWUEJXVVBVeFhzNThPbXBjb3Q4UzNNc2FVeFhZNHd5SXJ2WTVCWVM2OFc3NnMwY3lxVkh6VmY0a3B1TFlnUE53cXNNTlBSMkFudlJPOENxVGJadlg5UW56ejc2T1NOeFlIN0otSWtwemxmNi1Ob1ZZSnAwYzNOSktKODdEcHdVTjRObFZNSVkyU1UzVHdtNXBZbllwMFByQjQ?oc=5",
+      "source": "Fox News · provider monitor",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "Industry",
+      "provenance": "journalism",
+      "tags": [
+        "Provider monitor"
+      ],
+      "providers": [
+        "intel"
+      ],
       "monitor": true,
       "aiConfidence": "high",
       "image": null,
@@ -11234,6 +11341,26 @@
       "productPublisher": "Z.AI / Zhipu",
       "monitor": true,
       "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "1ed898b07a2f1903f8",
+      "title": "Antidoom - Liquid AI Docs",
+      "summary": "AI-only source monitor surfaced this update from Liquid AI. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OXzRXaWR5T0twNnVLMFRFMUVNWEZ5Qjd2bDdIRHI2b0NQWlRmLW5Wc1ZsQ05LcjB3ZlZ5elFmRVdHUGlLZ2s3V0djVFFNZDkyLWJJUDNuSlg2dnVnVVhVRUpaeEpqMmNqaWc?oc=5",
+      "source": "Liquid AI",
+      "publishedAt": "2026-12-11T06:22:12.000Z",
+      "category": "Industry",
+      "provenance": "primary",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [
+        "liquid"
+      ],
+      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -11323,6 +11450,24 @@
       "productPublisher": "Hugging Face",
       "monitor": true,
       "isProduct": true,
+      "aiConfidence": "high",
+      "image": null,
+      "imageOrigin": null
+    },
+    {
+      "id": "4360080e613594cad7",
+      "title": "Congress asks for billions for NSA after encryption threat briefings - Politico",
+      "summary": "AI-only source monitor surfaced this update from POLITICO AI Policy. Open the original publication for full context.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2pqWjJHSmJsMTBudFhCWEFveF8xYlNKdjF3ZFRDNGhtbDhSaElBOVdMUHEtNE41VW1fM0JtTmJibjlDQjBOM3hkUUtud3ByRW8ydmhUSlpIUlhFRnRHeEo4d1BQRFlJU3JYakFRUEFNRE5rNHhOUGFRTjRXb1JJRXNUeVNJektWTElMR1VCck9VWmdQSWhsMXhDdw?oc=5",
+      "source": "POLITICO AI Policy",
+      "publishedAt": "2026-12-11T01:19:00.000Z",
+      "category": "Compliance & Ethics",
+      "provenance": "journalism",
+      "tags": [
+        "Source monitor"
+      ],
+      "providers": [],
+      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
@@ -11763,101 +11908,6 @@
       "productPublisher": "AI ecosystem",
       "monitor": true,
       "isProduct": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "061fa0009c20622731",
-      "title": "Fireworks AI, Baseten, Together AI, and Modular Named Leaders in ABI Research's Managed Inference Platform Providers Ranking",
-      "summary": "AI provider-monitor coverage surfaced for Together AI. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHhQR0dxQzNSbHltcWJteUNsaHl3WUcwZjRNZzBHTXpGU0k3cm5Qamx6clJpelJNUHlnRFJ5NElZRDhNMGhMN2dVREVTWWNwSnk3UHkxVFRrNUVaVngxdEZXalhvMkY1X3U5LUdKZVEyNmZKTDYxVUhPQ2xPQmt6NlBTWDlsMG9UN2VxZjItU0ZzS1ZZaEJKU1JLVl8?oc=5",
-      "source": "Yahoo Finance · provider monitor",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "category": "Research",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor",
-        "Research"
-      ],
-      "providers": [
-        "together"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "92799d28da8769a41f",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Google DeepMind",
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "category": "Industry",
-      "provenance": "primary",
-      "tags": [],
-      "providers": [
-        "google"
-      ],
-      "monitor": false,
-      "aiConfidence": "high",
-      "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-      "imageOrigin": "feed"
-    },
-    {
-      "id": "d987e0addd6d37611e",
-      "title": "Kai-Fu Lee, CEO of 01.AI and former president of Google China: \"Open AI is to China what electric cars were to its industry\"",
-      "summary": "AI provider-monitor coverage surfaced for 01.AI. Open the linked publication for the complete report and context.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zTENyUVltS2trVVlwcVNXRW1RSEMwTlppcnlhcmxsZjZxcEZmZE1DQXptYk9obW4yalpSUndienR0Z05nRzhqNlZfelBDeGwwcVR6bTlMQVlORmdvMTlEZklBQnpUM0VZRTh4YXN5RFVOc0tQYkRqRXRWNHloMk0?oc=5",
-      "source": "El Mundo America · provider monitor",
-      "publishedAt": "2026-12-10T12:45:57.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Provider monitor"
-      ],
-      "providers": [
-        "yi"
-      ],
-      "monitor": true,
-      "aiConfidence": "high",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "ea55611ba3d5c3ee4d",
-      "title": "Chinese AI firms fall further behind US rivals - Semafor",
-      "summary": "AI-only source monitor surfaced this update from Semafor AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV3l5c1FWeVFOQWZrQllGODlXM29fVTQ1WW9xUWVqMVlieUJtS2FaU1ZSVldMeWlBNnlaUm1PN3N3YWZyZ01Ra0dONHMtY1htbFZ0clJpamxyT3h4TEx4clgxZ05vNmZJQmNTcXlvUmRlMTlZcWhLLWo4UTZ5N3RHQzlteWU4dDF1VHBWTUpERE04V1gzOGFuVmFYeVVQTXJUd3RZT2JIQ3NoWnQzeUEzMHpTak01MEQxbER3Qkd0ZmRKWkhFU09DelZmdHRQdw?oc=5",
-      "source": "Semafor AI",
-      "publishedAt": "2026-12-10T11:55:00.000Z",
-      "category": "Industry",
-      "provenance": "journalism",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
-      "aiConfidence": "medium",
-      "image": null,
-      "imageOrigin": null
-    },
-    {
-      "id": "76210bbfbdf601c6ff",
-      "title": "From Principles to Practice: Understanding IEEE 7010™ and Measuring Human Well-Being - IEEE Standards Association",
-      "summary": "AI-only source monitor surfaced this update from IEEE Standards AI. Open the original publication for full context.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY01MUE1WMXgzdk1vMTZfRXhDTUtyUHQ2UlVzaGVYV0dRUEJIMEFYTmFmZzdFeURwOWZIQ2RwN0llOHpaTVJ2eGdmc2o2STI4RUVaa3FQYkhhQXJWNnJKSFVVN0dIYWVjYjloT20wMHZRUUdybzV6UHJETGVpMHBiUmxxN21QVFU4eDk0T0t6c2cxQTV5SXdSUENQQXdwZ0trbGNnTkxTX3hHY2hmZHdhVXhaaVY3aXMwdVdtdjd2SC1ZNlVTdHc?oc=5",
-      "source": "IEEE Standards AI",
-      "publishedAt": "2026-12-10T11:30:12.000Z",
-      "category": "Industry",
-      "provenance": "official",
-      "tags": [
-        "Source monitor"
-      ],
-      "providers": [],
-      "monitor": true,
       "aiConfidence": "high",
       "image": null,
       "imageOrigin": null
