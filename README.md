@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-19 18:44 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-19 22:00 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
 | 01 | **Perplexity** | Products & Agents | ◈ | ● HIGH | [Perplexity for Engineering \| AI Coding Agents for Your Stack - Perplexity](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHd2RDemtRS0UwaTE2LVRpb3lPWWg4aUFWbWFqajRNRlpsQko0ZFc1b3FpcDlWT0g3YWFkRTN3S1ZfSWlKUTRnMldUdVQ2UHJid2ZyaXNVZDJIMTR1WDNBcg?oc=5) |
-| 02 | **Product Wire · Lovable** | Products & Agents | ◈ | ● HIGH | [What Is Lovable AI? How It Works and What It Costs](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xRUZxOHpLUl80c2N4TjlXZWloX0VacDNyS1VuUDFSMGZDVHBuWmRGQzdscEt3eDNiVWxjVjM3QlhkRU41SE1VMFNOUXpCUVNMMVpSSF9Zcm14Z1ktTG5wck1UTQ?oc=5) |
-| 03 | **Product Wire · ChatGPT Search** | Products & Agents | ◈ | ● HIGH | [ChatGPT Search Leads Hyderabad Family Into ₹15.35-Lakh Fraud](https://news.google.com/rss/articles/CBMikAFBVV95cUxNam1XcGx0Tlp2S0N0SFotNVlMZUZsVk50T3IzejRlb1lFMVZ0UUlEbWtMOUpGQ2xvYzJOZloteUpQbVZLZ2M0TktQNFlVTHd4NU8wR0pkM2Jqcmtnc3k5OU9JS011Vkl4SG1JOGtNcmVuUEZPeGVpYWpvLVlRWUd5SkVZRWZoNUU5MnBOOW0tRTY?oc=5) |
-| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard > Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
-| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 07 | **Engadget AI** | Industry | ◈ | ◐ MED | [AI - Engadget](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaWppekJIanAxREhUcFNSaWlEMmRCYzVJd1dNZWhYQkEwaEpxaHJPRU9FaWdvZi1PM0lib0FnMEFYT3RUQjd2eFF6YXFKQQ?oc=5) |
-| 08 | **Engadget AI** | Industry | ◈ | ◐ MED | [These 5 Settings Can Make Your Monitor Easier On The Eyes - Engadget](https://news.google.com/rss/articles/CBMiekFVX3lxTE1JQ0J4c3VWLUxHV0pWblJBTzRfVzQ1emxOZF93OW1MV1YtSERxRktDMjdZV3lsOXpZVVlEQWkxbHVmemM3M0k5NDdtbkFCdGhzT2pNa3dUa0Nzb0tRbUlxZnlfVDdiZXVwdHNPQ1hJQXZPNjNEN2RFWG1B?oc=5) |
-| 09 | **The Decoder** | Industry | 🖼️ | ● HIGH | [OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/) |
-| 10 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [Nexus: Smart model router for code and cowork \| Fireworks - Fireworks AI](https://news.google.com/rss/articles/CBMiQEFVX3lxTE84QTQ1cmU5c0ZCbjNNb0VVYkR4Q2Jqb095WHhZb0R3UFpRV0VGa3dGQWQwWHI4dzRCMFVfUUJwbUs?oc=5) |
-| 11 | **The Decoder** | Safety & Security | 🖼️ | ● HIGH | [Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level](https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/) |
-| 12 | **IEEE Spectrum AI** | Industry | 🖼️ | ● HIGH | [California Compels Big Tech to Label Media to Reveal Deepfakes](https://spectrum.ieee.org/california-deepfake-law) |
+| 02 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) |
+| 03 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
+| 04 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard > Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
+| 07 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 08 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
+| 09 | **ACM TechPolicy AI** | Compliance & Ethics | ◈ | ● HIGH | [The State of Post-Hoc Local XAI Techniques for Image Processing: Challenges and Motivations - ACM Digital Library](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KLWZkRlFMSkt6bFRpeXlpZnl6enEzMnhUVkhUajg2VEJWa3RnTTNfakRON2FOOFdLeE1KU3RabXhGejlrbTBKZU9aU0lpTEk?oc=5) |
+| 10 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026) |
+| 11 | **Luma AI** | Products & Agents | ◈ | ● HIGH | [API key - platform.lumalabs.ai](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5) |
+| 12 | **Product Wire · Lovable** | Products & Agents | ◈ | ● HIGH | [What Is Lovable AI? How It Works and What It Costs](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xRUZxOHpLUl80c2N4TjlXZWloX0VacDNyS1VuUDFSMGZDVHBuWmRGQzdscEt3eDNiVWxjVjM3QlhkRU41SE1VMFNOUXpCUVNMMVpSSF9Zcm14Z1ktTG5wck1UTQ?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
