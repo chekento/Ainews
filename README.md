@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-20 06:05 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-20 11:59 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 02 | **Perplexity** | Products & Agents | ◈ | ● HIGH | [Perplexity for Engineering \| AI Coding Agents for Your Stack - Perplexity](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHd2RDemtRS0UwaTE2LVRpb3lPWWg4aUFWbWFqajRNRlpsQko0ZFc1b3FpcDlWT0g3YWFkRTN3S1ZfSWlKUTRnMldUdVQ2UHJid2ZyaXNVZDJIMTR1WDNBcg?oc=5) |
-| 03 | **Product Wire · DeepSeek API** | Products & Agents | ◈ | ● HIGH | [DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5) |
-| 04 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
-| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard > Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
-| 07 | **Product Wire · ChatGPT Search** | Products & Agents | ◈ | ● HIGH | [How to Use ChatGPT Search: Web Search, Sources and Chrome](https://news.google.com/rss/articles/CBMibEFVX3lxTE1IV1o2SU9GYlRCMGVYbF80Sk00R0l5Q3lXdjM2am0yaXd5MlphRHpNWEZGWTF0UEp3X2VTVmhER1JzZ0Z3MUVpTFdjWjZyLXJFaUxfUWVWRlZ2TU4wZm1jZ29KdXdtMjdUaFBQZw?oc=5) |
-| 08 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) |
-| 09 | **Product Wire · Claude Desktop** | Products & Agents | ◈ | ● HIGH | [Claude Desktop App: Download, Plans and Quick Entry on Mac](https://news.google.com/rss/articles/CBMiY0FVX3lxTE05RHNJSXVjSURGNUFvblJxN3VKY2hmTzhEOTB2cjNId0QzVlJua05lMkRHX1VLTFpCNzZEVkFreDJTTGwybU5LMzZJdV9mM19jZjg5dldtOVNXczRPaTEwX1pmQQ?oc=5) |
-| 10 | **Product Wire · Gemini API** | Products & Agents | ◈ | ● HIGH | [Google doubles Gemini API rates as AI-assisted coding costs surge](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5) |
-| 11 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) |
-| 12 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) |
+| 01 | **The Decoder** | Research | 🖼️ | ◐ MED | [Neil Lawrence says AI can now handle "almost any abstract deductive thinking" humans have done](https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/) |
+| 02 | **The Decoder** | Industry | 🖼️ | ● HIGH | [OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics](https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/) |
+| 03 | **The Decoder** | Compliance & Ethics | 🖼️ | ◐ MED | [China's "World AI Cooperation Organization" officially begins operations in Shanghai](https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/) |
+| 04 | **WIRED AI** | Products & Agents | 🖼️ | ● HIGH | [I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 06 | **The Decoder** | Safety & Security | 🖼️ | ● HIGH | [Simple AI agents outperform complex analysis tools at detecting software logic bugs](https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/) |
+| 07 | **Perplexity** | Products & Agents | ◈ | ● HIGH | [Perplexity for Engineering \| AI Coding Agents for Your Stack - Perplexity](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHd2RDemtRS0UwaTE2LVRpb3lPWWg4aUFWbWFqajRNRlpsQko0ZFc1b3FpcDlWT0g3YWFkRTN3S1ZfSWlKUTRnMldUdVQ2UHJid2ZyaXNVZDJIMTR1WDNBcg?oc=5) |
+| 08 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
+| 09 | **Luma AI** | Products & Agents | ◈ | ● HIGH | [API key - platform.lumalabs.ai](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5) |
+| 10 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 11 | **Product Wire · DeepSeek API** | Products & Agents | ◈ | ● HIGH | [DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5) |
+| 12 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
