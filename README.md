@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-19 22:00 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-20 00:45 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Perplexity** | Products & Agents | ◈ | ● HIGH | [Perplexity for Engineering \| AI Coding Agents for Your Stack - Perplexity](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHd2RDemtRS0UwaTE2LVRpb3lPWWg4aUFWbWFqajRNRlpsQko0ZFc1b3FpcDlWT0g3YWFkRTN3S1ZfSWlKUTRnMldUdVQ2UHJid2ZyaXNVZDJIMTR1WDNBcg?oc=5) |
-| 02 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) |
-| 03 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
-| 04 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) |
-| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard > Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
-| 07 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 08 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
-| 09 | **ACM TechPolicy AI** | Compliance & Ethics | ◈ | ● HIGH | [The State of Post-Hoc Local XAI Techniques for Image Processing: Challenges and Motivations - ACM Digital Library](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KLWZkRlFMSkt6bFRpeXlpZnl6enEzMnhUVkhUajg2VEJWa3RnTTNfakRON2FOOFdLeE1KU3RabXhGejlrbTBKZU9aU0lpTEk?oc=5) |
-| 10 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026) |
-| 11 | **Luma AI** | Products & Agents | ◈ | ● HIGH | [API key - platform.lumalabs.ai](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5) |
-| 12 | **Product Wire · Lovable** | Products & Agents | ◈ | ● HIGH | [What Is Lovable AI? How It Works and What It Costs](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xRUZxOHpLUl80c2N4TjlXZWloX0VacDNyS1VuUDFSMGZDVHBuWmRGQzdscEt3eDNiVWxjVjM3QlhkRU41SE1VMFNOUXpCUVNMMVpSSF9Zcm14Z1ktTG5wck1UTQ?oc=5) |
+| 01 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) |
+| 02 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
+| 03 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard > Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 06 | **Product Wire · Claude Desktop** | Products & Agents | ◈ | ● HIGH | [Claude Desktop App: Download, Plans and Quick Entry on Mac](https://news.google.com/rss/articles/CBMiY0FVX3lxTE05RHNJSXVjSURGNUFvblJxN3VKY2hmTzhEOTB2cjNId0QzVlJua05lMkRHX1VLTFpCNzZEVkFreDJTTGwybU5LMzZJdV9mM19jZjg5dldtOVNXczRPaTEwX1pmQQ?oc=5) |
+| 07 | **Product Wire · DeepSeek API** | Products & Agents | ◈ | ● HIGH | [DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5) |
+| 08 | **Product Wire · Gemini API** | Products & Agents | ◈ | ● HIGH | [Google doubles Gemini API rates as AI-assisted coding costs surge](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5) |
+| 09 | **Perplexity** | Products & Agents | ◈ | ● HIGH | [Perplexity for Engineering \| AI Coding Agents for Your Stack - Perplexity](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHd2RDemtRS0UwaTE2LVRpb3lPWWg4aUFWbWFqajRNRlpsQko0ZFc1b3FpcDlWT0g3YWFkRTN3S1ZfSWlKUTRnMldUdVQ2UHJid2ZyaXNVZDJIMTR1WDNBcg?oc=5) |
+| 10 | **CASRAI · provider monitor** | Open Source | ◈ | ● HIGH | [Meta releases Muse Glimmer 1.5 AI model, 30B open weights for one GPU](https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTYyUUVwMkdXT1BWVTBsTUZfT0g2b01DbkI5WURCOUJsWVpHXzllem1iOVBSbWhrSkRmZUg5YmNfTWdubnVDZjZSbDhEX3lSbF9jZ1BadVpyWWVvOHhxR2pDNlViZUNldUlmS3JFeEwwUEJ4Z3loUHRCTkxvX2lheWktTFpNUQ?oc=5) |
+| 11 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) |
+| 12 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
