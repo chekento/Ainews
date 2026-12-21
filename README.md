@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-21 16:03 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-21 22:56 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **IEEE Spectrum AI** | Compliance & Ethics | 🖼️ | ● HIGH | [The Top 6 Tech Policy Stories of 2026](https://spectrum.ieee.org/top-tech-policy-news-2026) |
-| 02 | **GitHub AI & ML** | Industry | ◈ | ● HIGH | [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) |
-| 03 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) |
-| 04 | **Product Wire · Stable Diffusion** | Products & Agents | ◈ | ● HIGH | [AI And Copyright: Getty Fails In Its Attempt To Block The Importation And Use Of Stable Diffusion AI In England And Wales](https://news.google.com/rss/articles/CBMioAJBVV95cUxQY0RwRlc5NXR2Qkl0NUVpNW1lZXBub3paY0lRSUdjUTdqZUc1SUZ3MVVITzdBdTk0cFR4anhNUlZXVDZMYnkxZEUwUWtpR0EyYXBPMXh4eEUzZU5lbm1meUZkZlJreXdyTTQzVW1LZEUyNHcxamlsU2hYQldhWDhKeFdpMW1VSWNibkFybU1rZ044MHhocFNSR0hDWERiTnhSQk9EVnd0RWNTMUtoRTJGdW9PaWdPcE8xYjFzUThrM2hPLXVqRzdwazBBMGp1ZTB5TlU5RnJXUkJleVZiUTBwd29PMDV6SU45UXVaRzQtZlNFM19VZFZscEd0TDd3WktjVWVocVllSjk5SzNJX0VYSnBRdklpUFlGV3BQdGFKV0Q?oc=5) |
-| 05 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic) |
-| 06 | **TechCrunch AI** | Products & Agents | ◈ | ● HIGH | [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) |
-| 07 | **TechCrunch AI** | Research | ◈ | ● HIGH | [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) |
-| 08 | **Product Wire · Movie Gen** | Products & Agents | ◈ | ● HIGH | [Meta Enables Image and Video Generation for Users of Its AI Model "Movie Gen"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSDJmU3Fib09ubDM0VVJTcTZvbFZlWlZNLVFBdkVIWlpmeFZYOGRId2gzX0xaam1Ca2ZpenZIblREQk1rZHhlS19na3hiVDBDS2Y2UjlZemlZRWg2TUNpNUkxZVdrWDRGbWtCdmMySTdZOFJ6WHpTVjhBTF84M3RTa2p0ZjdkaS1pUXNaUUxwS1JLRU9RMUVvalhn?oc=5) |
-| 09 | **OpenAI News** | Research | ◈ | ● HIGH | [Introducing OpenAI Voyager](https://openai.com/index/voyager) |
-| 10 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 11 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) |
-| 12 | **The Verge AI** | Safety & Security | 🖼️ | ● HIGH | [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) |
+| 01 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Sign in - Cursor - Cursor](https://news.google.com/rss/articles/CBMiPEFVX3lxTE1CZFFnLWFwdVBkc0Y4VkFpaFFBVzJkRk9KNk85dktTS2RucTFnODVNS2FkRUVLOTEzM3RQSQ?oc=5) |
+| 02 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/) |
+| 03 | **WIRED AI** | Infrastructure | 🖼️ | ● HIGH | [Congress Just Took the AI Chip War Against China Into Its Own Hands](https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/) |
+| 04 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/) |
+| 05 | **Berkeley AI Research** | Research | ◈ | ● HIGH | [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/) |
+| 06 | **AWS Machine Learning** | Compliance & Ethics | ◈ | ● HIGH | [Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/) |
+| 07 | **The Decoder** | Products & Agents | 🖼️ | ● HIGH | [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/) |
+| 08 | **Berkeley AI Research** | Infrastructure | ◈ | ● HIGH | [Learning Continually from Inference Compute](https://bair.berkeley.edu/blog/2026/12/21/population-serving/) |
+| 09 | **The Verge AI** | Research | 🖼️ | ● HIGH | [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) |
+| 10 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) |
+| 11 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 12 | **AWS Machine Learning** | Frontier Models | ◈ | ● HIGH | [Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
