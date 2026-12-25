@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-25 10:13 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-25 17:21 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **The Decoder** | Industry | 🖼️ | ◐ MED | [New text models aim to fool AI detectors into thinking a human wrote the text](https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/) |
-| 02 | **OrcaRouter · provider monitor** | Industry | ◈ | ● HIGH | [Seedance 2.6 vs Runway Gen-4.5: 5.2x the Price for One Take](https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TEZwbmZYLXl0Ulg5dUZySGRfZDRXMGdZUWdPV01HVFBlaUJnWEUzZEhZdmRYbTRJd2ltSUZfNndkNjVqSHk5RzFPOHVQYnRrYVpDODVpOGxLdkM1R1NCYWw3RzBtR0pWSVZxdkhn?oc=5) |
-| 03 | **Product Wire · Veo** | Products & Agents | ◈ | ● HIGH | [Seedance 2.6 vs Google Veo 3.1: 276 Elo for 1.6x the Price](https://news.google.com/rss/articles/CBMibkFVX3lxTE5jUWgzX1pXdkJXNHdKWXVFaWJxcGNNSV9yaldXOVdqNXU1QmJGdURjZDRUeDlyT1BxbllZaXd2aDNrbWVCQ2FkSmZDeVJ3Y3JGdzdFX2owQ3kzWkUwTGJ0RmJ3elZQMEFJcmx5ODJ3?oc=5) |
-| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 05 | **The Decoder** | Research | 🖼️ | ● HIGH | [Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds](https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/) |
-| 06 | **Startup Fortune · provider monitor** | Frontier Models | ◈ | ● HIGH | [Z.ai opens GLM-5.4 weights, then cuts its license revenue bar to $1 billion](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1hveEZQOE9BbHRqTXd1VndYOFFvZldYOU9BWFVES0VDRVFJcnYzWFlvdllIczlKWVlmMFduYnU5LXJvRTVkNWpyNnc5NTV6YmxVNFpFUk84Tnp3UmM3akExajZ3WTBzM0dPbks0NDc1ZEQ0RkNYX25mWjJFTC1pbHVqek5EWnJ0QTl6OVF5end2dm56X21BaDZvRVBZeVFk?oc=5) |
-| 07 | **Product Wire · DeepSeek API** | Products & Agents | ◈ | ● HIGH | [DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5) |
-| 08 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
-| 09 | **MLQ.ai · provider monitor** | Industry | ◈ | ● HIGH | [Tencent restructures Hunyuan AI team, pushes back on 40% layoff rumors](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUENKQnJxeDhiSjFveFBVcDc0RERNbTdFbmZFclBJLVRUOGdPQk00ZUdaSmNXWWlfVU5JRURuYjBDNV9wYnRRS0xHMER0UW02RWxVSXMtU01ZMVNYdW9mdlpTV2RyODNoZWJ0UndwNDBqamFUcXB3clV5dVJXemdiMmZpWG5kV091NUtHZXluVWpib2c?oc=5) |
-| 10 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) |
-| 11 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838) |
-| 12 | **arXiv cs.AI** | Safety & Security | ◈ | ● HIGH | [The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs](https://arxiv.org/abs/2612.37840) |
+| 01 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
+| 02 | **OpenRouter Blog** | Products & Agents | ◈ | ● HIGH | [Kimi K3.2 Flash - API Pricing & Providers - OpenRouter](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaUEdpLUhFVXRiOXNYVmZBaVk2bzBDWVZNOEpsYUs4Z0FWR2xHbnVMSmJ5ZFpfME01Y083SmpnalpSRmdTQzJfajA3Y2o4SkZOTW55aF80dEhxcnly?oc=5) |
+| 03 | **The Decoder** | Industry | 🖼️ | ◐ MED | [Dutch court orders Meta to stop selling its AI smart glasses immediately](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/) |
+| 04 | **The Decoder** | Industry | 🖼️ | ● HIGH | [OpenAI explains how your personal data shapes what ChatGPT finds on the web](https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 06 | **Product Wire · Diffusers** | Products & Agents | ◈ | ● HIGH | [5 Best Essential Oil Diffusers of 2026: Top Aromatherapy Picks for Your Home](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WUWxBVUlRdExfeHlXeUVPbUhWYkFuM3JqVnAyQXRVRVR5SEpFa05fWFlBYTEyZUx5c2NSNTRoRXZFQUFYUGtHd0FMWlZrOWk0UmlwQThic1NrelFOR3FJQTFn?oc=5) |
+| 07 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
+| 08 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) |
+| 09 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Sign in - Cursor - Cursor](https://news.google.com/rss/articles/CBMiPEFVX3lxTE1CZFFnLWFwdVBkc0Y4VkFpaFFBVzJkRk9KNk85dktTS2RucTFnODVNS2FkRUVLOTEzM3RQSQ?oc=5) |
+| 10 | **The Decoder** | Research | 🖼️ | ◐ MED | [AI agents still struggle to turn meeting videos into finished file edits, study shows](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/) |
+| 11 | **The Decoder** | Industry | 🖼️ | ◐ MED | [New text models aim to fool AI detectors into thinking a human wrote the text](https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/) |
+| 12 | **OrcaRouter · provider monitor** | Industry | ◈ | ● HIGH | [Seedance 2.6 vs Runway Gen-4.5: 5.2x the Price for One Take](https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TEZwbmZYLXl0Ulg5dUZySGRfZDRXMGdZUWdPV01HVFBlaUJnWEUzZEhZdmRYbTRJd2ltSUZfNndkNjVqSHk5RzFPOHVQYnRrYVpDODVpOGxLdkM1R1NCYWw3RzBtR0pWSVZxdkhn?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
