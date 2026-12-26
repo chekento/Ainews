@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-26 08:59 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-26 15:38 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **The Decoder** | Open Source | 🖼️ | ● HIGH | [Researchers test AI agents on cloning popular open-source software without source code](https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/) |
-| 02 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact](https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/) |
-| 03 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
-| 04 | **Product Wire · Kimi** | Products & Agents | ◈ | ● HIGH | [Is Kimi AI Safe? Privacy, China and Your Data (2026)](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQ0VrY2tDTlQtRVprYUIycXZiNGxOX1ZUdXNLUjE4YVVSZnBYTkhYUENvUjM4bTR0a2lDTk5yY1NwWUJrQ1ZYVg?oc=5) |
-| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 06 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) |
-| 07 | **arXiv cs.AI** | Safety & Security | ◈ | ● HIGH | [Safe Automated Research](https://arxiv.org/abs/2612.39815) |
-| 08 | **arXiv cs.AI** | Safety & Security | ◈ | ● HIGH | [Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824) |
-| 09 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels](https://arxiv.org/abs/2612.39826) |
-| 10 | **arXiv cs.AI** | Compliance & Ethics | ◈ | ● HIGH | [Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves](https://arxiv.org/abs/2612.39836) |
-| 11 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [MateriAl: A virtual characterization engineer for short fiber-reinforced composites](https://arxiv.org/abs/2612.39837) |
-| 12 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856) |
+| 01 | **IEEE Spectrum AI** | Industry | 🖼️ | ● HIGH | [Power-Hungry Data Centers Welcome Analog Chips in 2027](https://spectrum.ieee.org/analog-ai-chips) |
+| 02 | **Product Wire · Stable Audio** | Products & Agents | ◈ | ● HIGH | [OpenAI Sound vs ElevenLabs vs Stable Audio 3 — 2 of 354 clips passed our timing test](https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVnhwOGt2a1RTc0Nual9iUHRDVWFvdlNmOHRJM0swVlRrajAtb2VuSEdhazUtN3BkMUZ6YUg0cjk5QnlHOFN2ZjVrd2pYZ0VjaG8zSWNzbW9xOHhLckZTYWNGWE5EQ25rUUtKMXVVV1ZUMXBn?oc=5) |
+| 03 | **The Decoder** | Research | 🖼️ | ● HIGH | [Don't push ChatGPT and other chatbots too hard on medical advice, study warns](https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/) |
+| 04 | **404 Media AI** | Industry | ◈ | ● HIGH | [Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe - 404 Media](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHdoRE5PSlF2enB3NktrNm5Nc3UxSjA1c0tSZFpJenhsOHlBQnhkeXN5NVFnSmpadkE2aVJVTElQZ1RWT0JZUHFsckhQVzI0OHU0ZlBFUEZvUG1tX3Z5LVlSODlCMDhOMWhITE5WV1dGclBhczYyUFVwRWs2bHlfRi1mbTdrTnJBQkFDQ0NzOTUyMHhyZ2RxVGItRlhqblNuVnpn?oc=5) |
+| 05 | **Product Wire · NotebookLM** | Products & Agents | ◈ | ● HIGH | [NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mU1I4b0g1QlpldGJDb0YyWS1ETmlXR2tuVlU5Ync4ZkwzazNWcnFDSU1zZlR1Y1I4RFIwYU5EX0xrZnRJYWk2YzlFMHRtMGtk?oc=5) |
+| 06 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
+| 07 | **The Decoder** | Research | 🖼️ | ◐ MED | [AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half](https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/) |
+| 08 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 09 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 10 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [AI Apps For Creators \| ElevenCreative - ElevenLabs](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HZGxEcXhpWEpLYnBXcURZZTY2UVNsR0FST00tLTE5OGVXc2xCWVFWSzAxb3J6Ylc4VXpNT0RRdEdoT3JuaHR6MEJRRQ?oc=5) |
+| 11 | **WIRED AI** | Frontier Models | 🖼️ | ● HIGH | [Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/) |
+| 12 | **The Decoder** | Industry | 🖼️ | ● HIGH | [Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
