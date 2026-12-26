@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-26 02:35 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-26 08:59 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Product Wire · Le Chat** | Products & Agents | ◈ | ● HIGH | [Is Mistral AI (Le Chat) Down? Company Status Page Reports Degraded Performance](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HTGxNYVo5ejJGMERnQ1pmWE82Tm1wVjVsZ3ZTbkpHNlNiMi1QTGFXMGtoRno2MEpCR2hULWVial9sS2xJcGZSRDZBb2NiZXlrTXEtSk0tazJ4Qmh2NGpaRlpn?oc=5) |
-| 02 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
-| 03 | **TechCrunch AI** | Safety & Security | ◈ | ● HIGH | [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/) |
-| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 06 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
-| 07 | **The Decoder** | Open Source | 🖼️ | ● HIGH | [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/) |
-| 08 | **The Decoder** | Open Source | 🖼️ | ● HIGH | [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/) |
-| 09 | **Startup Fortune · provider monitor** | Industry | ◈ | ● HIGH | [ByteDance AI chief Wu Yonghui resigns weeks after CEO takes over Seed](https://news.google.com/rss/articles/CBMingFBVV95cUxQdjdlWWZYTE5DVE9pc0pkWjBTZmNzcVhxMDRiZktXMHpVTTBPdE1Td1EweEpYZ0xEN0Qwa1I0NVJQbzFfcDFsU09XRXloZGotOTN1OE1TZk5JeEttMXlKQ0ExREY4cVN0V1VqalpDVVZLSjh1M1pHN3FFaGJZS0ttOUk1cTZuLUVBbk1zYklJal9VTjN1LUIwSWlFYUZHdw?oc=5) |
-| 10 | **404 Media AI** | Industry | ◈ | ◐ MED | [Christmas Open Thread: What Is Your Family Using AI For? - 404 Media](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcERuUURaOEtMdDE2TU9DUkl2M3hWUDVrU2NEZEJabWJYQ0tZZHROX3hocmFFRTJVemQ0RWJ5NjJXOFlveGFISnZtV1BjNzZWcjZCZEVwUHQ4bHRUSFpoekNmLTJVOGZ0OGF4b1FrbWZmNmtwNVlDbWJJWEQyZnBySUZFQk44dw?oc=5) |
-| 11 | **Product Wire · ChatGPT Search** | Products & Agents | ◈ | ● HIGH | [OpenAI Details the Data Driving ChatGPT Search](https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVBoQlg3M0pKbnBoM2NmMVAxOF80YkZhbG55aVQ2S2NlZnNCOFZSRVhwMDgtTy1KZzFSVmxKVGNsWXdhM0NXWWs0aXp6U3hEN1paYWZRaUpGa0ZBazBxVzlCRUdIcnBtbXZOQU5WOVRtODFwS0doa2JRMGdfYnotVHFsT1ZmOVo2MUdRcS0zWlBPc2Ux?oc=5) |
-| 12 | **OpenRouter Blog** | Products & Agents | ◈ | ● HIGH | [Kimi K3.2 Flash - API Pricing & Providers - OpenRouter](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaUEdpLUhFVXRiOXNYVmZBaVk2bzBDWVZNOEpsYUs4Z0FWR2xHbnVMSmJ5ZFpfME01Y083SmpnalpSRmdTQzJfajA3Y2o4SkZOTW55aF80dEhxcnly?oc=5) |
+| 01 | **The Decoder** | Open Source | 🖼️ | ● HIGH | [Researchers test AI agents on cloning popular open-source software without source code](https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/) |
+| 02 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact](https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/) |
+| 03 | **Fireworks AI Blog** | Industry | ◈ | ● HIGH | [- Fireworks AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93ek5kR1VZc0V4clZPdm9CeGZONnI4aXlKa2lmZmpZVDM3cktiU2lqM2Uta0dNS1pEMWl5MndnOUY2V0hJN2VUMnZZRQ?oc=5) |
+| 04 | **Product Wire · Kimi** | Products & Agents | ◈ | ● HIGH | [Is Kimi AI Safe? Privacy, China and Your Data (2026)](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQ0VrY2tDTlQtRVprYUIycXZiNGxOX1ZUdXNLUjE4YVVSZnBYTkhYUENvUjM4bTR0a2lDTk5yY1NwWUJrQ1ZYVg?oc=5) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 06 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) |
+| 07 | **arXiv cs.AI** | Safety & Security | ◈ | ● HIGH | [Safe Automated Research](https://arxiv.org/abs/2612.39815) |
+| 08 | **arXiv cs.AI** | Safety & Security | ◈ | ● HIGH | [Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824) |
+| 09 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels](https://arxiv.org/abs/2612.39826) |
+| 10 | **arXiv cs.AI** | Compliance & Ethics | ◈ | ● HIGH | [Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves](https://arxiv.org/abs/2612.39836) |
+| 11 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [MateriAl: A virtual characterization engineer for short fiber-reinforced composites](https://arxiv.org/abs/2612.39837) |
+| 12 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
