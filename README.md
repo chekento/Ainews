@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-30 15:00 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-30 21:13 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Lifehacker · provider monitor** | Industry | ◈ | ● HIGH | [How to Turn Off Apple Intelligence on Your iPhone](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSkpiUmpKMW9ndVc5bGdrUVNhQ1YtTS02TVA3OHJXQmxDXzJFXzJpcGUycWZJU2xwS0xtZkg5V0VvOGpmSnB0S29QZVlGb0tNWW51NE9NbWVLQjBNNW5NcFFtajFHRC1nMFhaUTJISkhxdS03c3FoeVhpU0U4UUhfSjlXUQ?oc=5) |
-| 02 | **The Verge AI** | Frontier Models | 🖼️ | ● HIGH | [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) |
-| 03 | **Product Wire · Notion AI** | Products & Agents | ◈ | ● HIGH | [Notion AI Review: Is It Worth Paying For in 2027?](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzktbmFqWnRvS0FRa3hQTmVteXZhWkpuRDRaeHozUHp0elpIemRuODg2VkFPOXhmdFM1UWptQVgzMkxQLUlzN0VTRUw1QUV6ZUtYdzdMdmhhTlN3Wjk2Y3ZhdE5wZk9BMDRRV0pnTzNYVkg1YXhpS0lnMWpRYmhvdUdlTW0wOHNq?oc=5) |
-| 04 | **IEEE Spectrum AI** | Industry | 🖼️ | ● HIGH | [Top Tech 2027](https://spectrum.ieee.org/special-reports/top-tech-2027/) |
-| 05 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits](https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/) |
-| 06 | **Tech Times · provider monitor** | Frontier Models | ◈ | ● HIGH | [AI Reward Hacking Audit: AI21 Labs Reports Catching Skipped Work in 60 Times Fewer Tries](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR1QtTEt0X2FDUFVxUFdXbUViT2dCSnE4UHYyUVBQa01CZVhJb3g0T0tGa0hNSUVwZXNRWjdvT3o4WXNUQUtkU1ZEeFJ2LTh1a3BWcWlzTXhEMmlFd19sa0d0SFZxZ0MxN0E2Szd4dW82bk5wd0RGNEJjSW9fOG9NUXBXaU5BNWh2dDFFQlVqTzdOdEhaSGRkdWpaWjJyV19mUjFRenZidHFDT01SU3RHSEE3eW1zclNlMjdGcVlsTzNZYlR3TWxNN1U0UzZrX1J1d0NSbTNB?oc=5) |
-| 07 | **MLQ.ai · provider monitor** | Industry | ◈ | ● HIGH | [Naver's HyperCLOVA X OMNI hits 88.3% on web agents at 0.46 cents a task](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFpqcE1HWG12MVRvaFhTOEFDMjRBZTJXU0M3c2pKSmZLd01rQkxFc1ZmOVdaaURyc2UxQkJvRzVNLUszdjhXQmpiYl9IcjV5S2kxYS01ZFRJd2hzM2dsMEFNQkdDOFNDRjBMcWFWZkJmcjZWcmhaQXZwRUR3RE1Mbk5EZklNZVZrNUdVbk85Q05hUQ?oc=5) |
-| 08 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard → Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
-| 09 | **Product Wire · Qwen-Image** | Products & Agents | ◈ | ● HIGH | [Qwen-Image-3.5 vs Qwen-Image-3.0: 126 Elo More at 40% of the Price](https://news.google.com/rss/articles/CBMidEFVX3lxTE80eWViS3gxUlQxekJKYzlHUml1Y3RwZ1hVeldwR2hYOVB4UnJqbTczU1FfaXdUdFJGVmdYSDhITWtPMjlxX1lxVURpN0ZIMmlfeUxyU05iMTB0bHNyTXBVXzFBUDYtdXhVTDlHUlJzS3pvN1E4?oc=5) |
-| 10 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 11 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6](https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/) |
-| 12 | **Replicate Blog** | Industry | ◈ | ● HIGH | [Sign in with GitHub - Replicate - Replicate](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycUI4NGc0Vm9xazZBNEZGaU5YQVdNYi1LZFY1OUZqbEsta0dHRFlsQ2RTNHFFTnNYazBYUWZ6VDFEdnd0U3k5U19nVQ?oc=5) |
+| 01 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 02 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) |
+| 03 | **Engadget AI** | Industry | ◈ | ◐ MED | [AI - Engadget](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaWppekJIanAxREhUcFNSaWlEMmRCYzVJd1dNZWhYQkEwaEpxaHJPRU9FaWdvZi1PM0lib0FnMEFYT3RUQjd2eFF6YXFKQQ?oc=5) |
+| 04 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [ElevenLabs Audio Detector - ElevenLabs](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSFdJbWdpZmxoZnpGZTcxb0pOWGZuMU9ZdEVwUVZJX3BzNEdkQlNsazNZaXp2M2tZbE9xc1h3UEV5SVluLXowaHZCR213b2VUcWc?oc=5) |
+| 05 | **The Decoder** | Compliance & Ethics | 🖼️ | ◐ MED | [Medical journal NEJM AI makes AI checks a standard part of peer review](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/) |
+| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard → Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
+| 07 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 08 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers](https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/) |
+| 09 | **Product Wire · OpenAI API** | Products & Agents | ◈ | ● HIGH | [OpenAI API News and Updates](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDNXhXd1E0MWN2MEdpeVlORVktYjlaRmROWXk4SzVrVE12alM2VFpoYUxkNFlSRF9rN3BwYVlYV24tOFlvdVNxQw?oc=5) |
+| 10 | **POLITICO AI Policy** | Compliance & Ethics | ◈ | ● HIGH | [CEOs can now turn to bots to prep for Democrats’ oversight - Politico](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFNTb1pDbHBNWjQ4eHR3QXBhcktpUGRwVXF6ME5lSEgtNk12TER1bTZQVU9OdjE2b21iTDFyWnNiTUZScUxXMGI4bTduRFdXejFPa24wYVR6cUV4cG5kM0NCSDVnZlpsWXJMWXFyc0hlZE9GMXFQZ2syY1lJVXBTb3hIZVdKaHJGbDZ6RmtqeTZ2X0ZCRkVMT1BFazJ5aVJJ?oc=5) |
+| 11 | **Stability AI** | Industry | ◈ | ● HIGH | [Billing - Stability AI Platform - Stability AI Platform](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wdGxjd2VyT0tKNGdfN2pYM1VENEY3MG82UGxSYmZpREhxV29jZktBdzJWV3cxampGSWxkalU4M2t0UnI5U2VYMGhEdnoyTzhWSi1ZRTNvYkRERjg?oc=5) |
+| 12 | **The Decoder** | Industry | 🖼️ | ◐ MED | [When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
