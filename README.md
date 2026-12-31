@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-30 21:13 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2026-12-31 02:04 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 01 | **AWS Machine Learning** | Industry | ◈ | ● HIGH | [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) |
 | 02 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) |
-| 03 | **Engadget AI** | Industry | ◈ | ◐ MED | [AI - Engadget](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaWppekJIanAxREhUcFNSaWlEMmRCYzVJd1dNZWhYQkEwaEpxaHJPRU9FaWdvZi1PM0lib0FnMEFYT3RUQjd2eFF6YXFKQQ?oc=5) |
-| 04 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [ElevenLabs Audio Detector - ElevenLabs](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSFdJbWdpZmxoZnpGZTcxb0pOWGZuMU9ZdEVwUVZJX3BzNEdkQlNsazNZaXp2M2tZbE9xc1h3UEV5SVluLXowaHZCR213b2VUcWc?oc=5) |
-| 05 | **The Decoder** | Compliance & Ethics | 🖼️ | ◐ MED | [Medical journal NEJM AI makes AI checks a standard part of peer review](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/) |
-| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Cursor Dashboard → Integrations - Cursor](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnlCN21KQng5bUt4SFVMQlM3VHlZWm5OeWdoYzRDNWc2YlE3NTNsMzZRSkRmbU5OOXRWVzg4Y3h3RnRnRWtmQm84SWxkZnZ6UFBn?oc=5) |
-| 07 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 08 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers](https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/) |
-| 09 | **Product Wire · OpenAI API** | Products & Agents | ◈ | ● HIGH | [OpenAI API News and Updates](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDNXhXd1E0MWN2MEdpeVlORVktYjlaRmROWXk4SzVrVE12alM2VFpoYUxkNFlSRF9rN3BwYVlYV24tOFlvdVNxQw?oc=5) |
-| 10 | **POLITICO AI Policy** | Compliance & Ethics | ◈ | ● HIGH | [CEOs can now turn to bots to prep for Democrats’ oversight - Politico](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFNTb1pDbHBNWjQ4eHR3QXBhcktpUGRwVXF6ME5lSEgtNk12TER1bTZQVU9OdjE2b21iTDFyWnNiTUZScUxXMGI4bTduRFdXejFPa24wYVR6cUV4cG5kM0NCSDVnZlpsWXJMWXFyc0hlZE9GMXFQZ2syY1lJVXBTb3hIZVdKaHJGbDZ6RmtqeTZ2X0ZCRkVMT1BFazJ5aVJJ?oc=5) |
-| 11 | **Stability AI** | Industry | ◈ | ● HIGH | [Billing - Stability AI Platform - Stability AI Platform](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wdGxjd2VyT0tKNGdfN2pYM1VENEY3MG82UGxSYmZpREhxV29jZktBdzJWV3cxampGSWxkalU4M2t0UnI5U2VYMGhEdnoyTzhWSi1ZRTNvYkRERjg?oc=5) |
-| 12 | **The Decoder** | Industry | 🖼️ | ◐ MED | [When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/) |
+| 03 | **The Decoder** | Compliance & Ethics | 🖼️ | ◐ MED | [Medical journal NEJM AI makes AI checks a standard part of peer review](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/) |
+| 04 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers](https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/) |
+| 05 | **The Decoder** | Industry | 🖼️ | ◐ MED | [When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/) |
+| 06 | **AWS Machine Learning** | Industry | ◈ | ● HIGH | [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/) |
+| 07 | **AWS Machine Learning** | Products & Agents | ◈ | ● HIGH | [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/) |
+| 08 | **The Verge AI** | Frontier Models | 🖼️ | ● HIGH | [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) |
+| 09 | **GitHub AI & ML** | Products & Agents | ◈ | ● HIGH | [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) |
+| 10 | **TechCrunch AI** | Frontier Models | ◈ | ● HIGH | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/) |
+| 11 | **The Verge AI** | Frontier Models | 🖼️ | ● HIGH | [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) |
+| 12 | **IEEE Spectrum AI** | Industry | 🖼️ | ● HIGH | [Top Tech 2027](https://spectrum.ieee.org/special-reports/top-tech-2027/) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
