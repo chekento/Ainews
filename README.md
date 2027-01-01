@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2027-01-01 12:34 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2027-01-01 20:23 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 02 | **OpenRouter Blog** | Industry | ◈ | ● HIGH | [Sign In - OpenRouter - OpenRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE1SS2hXdGlxc1ZLVGF1YnJzbmdjWm1jUm5xVmpHQW5nSmptSEpQN2dPM1lTX1IyUThrUHNmcGdnODlKQTBLd3dSVUcwX196MlBlblZROXF1d1BielRVU0lkMlAzZWlMaTR6bU5PNFdsTTlyWTF4bkVzS0s4RQ?oc=5) |
-| 03 | **OpenRouter Blog** | Industry | ◈ | ● HIGH | [Universe - OpenRouter - OpenRouter](https://news.google.com/rss/articles/CBMiREFVX3lxTE9GdkpPa1BvUVZTZmpuOUhmQlMwbXFjZXRqUzljOG1KNUpaUW94VlBWUEUyaF93ek5FazVzX01GU1BnRDRQ?oc=5) |
-| 04 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Audio Detector - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSFdJbWdpZmxoZnpGZTcxb0pOWGZuMU9ZdEVwUVZJX3BzNEdkQlNsazNZaXp2M2tZbE9xc1h3UEV5SVluLXowaHZCR213b2VUcWc?oc=5) |
-| 05 | **Luma AI** | Products & Agents | ◈ | ● HIGH | [API key - platform.lumalabs.ai](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5) |
-| 06 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Image & Video - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
-| 07 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [- ElevenLabs](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudUktb3ZxMEUxV08ycUxZYjFKNEpVZUxLSEUySmpUeWZNRlBBa2llQVZxV3dnVzVIemZqMzlTR1hHRk9sSXlOeGVTSGpFVUx6eWc4ZlFxTkE0XzA?oc=5) |
-| 08 | **The Decoder** | Industry | 🖼️ | ● HIGH | [OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/) |
-| 09 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 10 | **Luma AI** | Industry | ◈ | ● HIGH | [- app.lumalabs.ai](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RemJaNHljYXZ1ZC04dC1PUVVqVkhLSDZsMUQ0TjB2WG8xWkdwZTFUcE5jX0JTLWNhTDlXSVlzZDY1UHNQTHc?oc=5) |
-| 11 | **The Decoder** | Frontier Models | 🖼️ | ● HIGH | [Anthropic discloses a second Claude data leak involving fraud detection vendor Sift](https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/) |
-| 12 | **AP News AI Policy** | Compliance & Ethics | ◈ | ● HIGH | [Bengals win AFC North title with 37-30 victory over Ravens - AP News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOS29pVTBPVDdobnFqbHZWWTRQdG1JQkl3N19hNjIxLUd0ZktXT3hucDNDR1dGWjlRZFlxRHJ0VFYwWmxtRUdhNTBxZzBnbFlrdHR2UTBtQUxWeWt1XzgyNHktVDVnTzBOckZ1bHBHVEl1aGszSUFxOHBmeEtuU3drLTJfekxOeDA?oc=5) |
+| 01 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Image & Video - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
+| 02 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [- ElevenLabs](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudUktb3ZxMEUxV08ycUxZYjFKNEpVZUxLSEUySmpUeWZNRlBBa2llQVZxV3dnVzVIemZqMzlTR1hHRk9sSXlOeGVTSGpFVUx6eWc4ZlFxTkE0XzA?oc=5) |
+| 03 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/) |
+| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 05 | **Engadget AI** | Industry | ◈ | ◐ MED | [AI - Engadget](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaWppekJIanAxREhUcFNSaWlEMmRCYzVJd1dNZWhYQkEwaEpxaHJPRU9FaWdvZi1PM0lib0FnMEFYT3RUQjd2eFF6YXFKQQ?oc=5) |
+| 06 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 07 | **The Decoder** | Safety & Security | 🖼️ | ◐ MED | [Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate](https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/) |
+| 08 | **OpenRouter Blog** | Industry | ◈ | ● HIGH | [Sign In - OpenRouter - OpenRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE1SS2hXdGlxc1ZLVGF1YnJzbmdjWm1jUm5xVmpHQW5nSmptSEpQN2dPM1lTX1IyUThrUHNmcGdnODlKQTBLd3dSVUcwX196MlBlblZROXF1d1BielRVU0lkMlAzZWlMaTR6bU5PNFdsTTlyWTF4bkVzS0s4RQ?oc=5) |
+| 09 | **The Verge AI** | Frontier Models | 🖼️ | ● HIGH | [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) |
+| 10 | **Luma AI** | Industry | ◈ | ● HIGH | [- app.lumalabs.ai](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qQUlUMmtXb3E5ZDdEREQ4Ri1VS3E3bEpEek5mWGxxUGdIUm13dW0tUnFYcDNRQjFqbmdtZWwwR0tSdw?oc=5) |
+| 11 | **Product Wire · Google AI Studio** | Products & Agents | ◈ | ● HIGH | [Google AI Studio: What It Is, What Is Free, How to Use It](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xYTVxcHBOdlhtemFUcjBoekthU3Q5WEg2eGYtMWJpdVJuU2w0cWV5eXN0S3JOaWJSeHE0ejVwUVBoRksyN1dCSXUwTzVnZw?oc=5) |
+| 12 | **OpenRouter Blog** | Industry | ◈ | ● HIGH | [Universe - OpenRouter - OpenRouter](https://news.google.com/rss/articles/CBMiREFVX3lxTE9GdkpPa1BvUVZTZmpuOUhmQlMwbXFjZXRqUzljOG1KNUpaUW94VlBWUEUyaF93ek5FazVzX01GU1BnRDRQ?oc=5) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
