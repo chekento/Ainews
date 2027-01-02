@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2027-01-02 15:43 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2027-01-02 20:49 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **The Decoder** | Research | 🖼️ | ● HIGH | [Letting AI suggest research topics could narrow the scope of science](https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/) |
-| 02 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 03 | **The Decoder** | Compliance & Ethics | 🖼️ | ◐ MED | [New US limits on China's access to advanced AI chip technology take effect](https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/) |
-| 04 | **Engadget AI** | Industry | ◈ | ◐ MED | [AI - Engadget](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaWppekJIanAxREhUcFNSaWlEMmRCYzVJd1dNZWhYQkEwaEpxaHJPRU9FaWdvZi1PM0lib0FnMEFYT3RUQjd2eFF6YXFKQQ?oc=5) |
-| 05 | **The Decoder** | Research | 🖼️ | ● HIGH | [OpenAI reportedly lets AI agents research math and computer science without fixed goals](https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/) |
-| 06 | **OpenRouter Blog** | Industry | ◈ | ● HIGH | [Sign In - OpenRouter - OpenRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE1SS2hXdGlxc1ZLVGF1YnJzbmdjWm1jUm5xVmpHQW5nSmptSEpQN2dPM1lTX1IyUThrUHNmcGdnODlKQTBLd3dSVUcwX196MlBlblZROXF1d1BielRVU0lkMlAzZWlMaTR6bU5PNFdsTTlyWTF4bkVzS0s4RQ?oc=5) |
-| 07 | **Product Wire · Agent2Agent Protocol** | Products & Agents | ◈ | ● HIGH | [A2A says attackers used AI to copy customer data but can't yet count victims](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGl4U0pfZVZGU3U3Q3BEWHlFQWRwNG1ma1N2ZFRJX24xSm9wMWhaSWpvc1NwclBfdEpxRzV5OUJKelNhb1pJdXFJcXVvbm1xc09zZDZ0Tm9hbkdteUhybVJzcVR1blR0MW1ZNEx2emdsdUJjSnROcGhoMGZZU05hOXdaSFNKQ2l2ZjdTZzR3aTItYUp1UndzVGJtQ090TjBHQnBYaUl3?oc=5) |
+| 01 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) |
+| 02 | **The Decoder** | Research | 🖼️ | ● HIGH | [Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year](https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/) |
+| 03 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’](https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/) |
+| 04 | **TechCrunch AI** | Industry | ◈ | ● HIGH | [A bad week for Anthropic and privacy](https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/) |
+| 05 | **The Decoder** | Research | 🖼️ | ● HIGH | [Letting AI suggest research topics could narrow the scope of science](https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/) |
+| 06 | **The Decoder** | Compliance & Ethics | 🖼️ | ◐ MED | [New US limits on China's access to advanced AI chip technology take effect](https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/) |
+| 07 | **The Decoder** | Research | 🖼️ | ● HIGH | [OpenAI reportedly lets AI agents research math and computer science without fixed goals](https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/) |
 | 08 | **The Decoder** | Safety & Security | 🖼️ | ● HIGH | [Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks](https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/) |
-| 09 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Audio Detector - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSFdJbWdpZmxoZnpGZTcxb0pOWGZuMU9ZdEVwUVZJX3BzNEdkQlNsazNZaXp2M2tZbE9xc1h3UEV5SVluLXowaHZCR213b2VUcWc?oc=5) |
-| 10 | **Product Wire · Continue** | Products & Agents | ◈ | ● HIGH | [Smart Investor: Can the Healthcare Stock Rally Continue, Best AI Stocks, and IPO Outlook](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFdNUW9NU20yNk9xQzhKdVFRQ1NNUWRLRmRlVzRDU3d3ZDZKc2J6cGhUbUFmazJXT09RLUpGenpyOXU1OHpXazFvWkZjYTh6LVpuSTJSdDUwemJjQ1I4YkxrZ3hKZlloWnYzRUpmdHJxckd2OW5XbDdBRXBlSTFjc09zdllvVVRING1aVm96QXRFdmZCU1ZWQzE0UFBuWWhLOTJZUVhnbW5JVTRoYlBGeVVzZw?oc=5) |
-| 11 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Image & Video - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
-| 12 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [- ElevenLabs](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudUktb3ZxMEUxV08ycUxZYjFKNEpVZUxLSEUySmpUeWZNRlBBa2llQVZxV3dnVzVIemZqMzlTR1hHRk9sSXlOeGVTSGpFVUx6eWc4ZlFxTkE0XzA?oc=5) |
+| 09 | **The Decoder** | Compliance & Ethics | 🖼️ | ◐ MED | [China's proposed AI law would protect open-source developers from liability](https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/) |
+| 10 | **The Decoder** | Industry | 🖼️ | ● HIGH | [Why AI isn't out to take over the world, according to a Google Deepmind researcher](https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/) |
+| 11 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) |
+| 12 | **arXiv cs.AI** | Compliance & Ethics | ◈ | ● HIGH | [An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
