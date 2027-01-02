@@ -93,22 +93,22 @@ Search supports `source:`, `provider:`, `cat:`, `tag:`, `type:`, `after:`, `befo
 <!-- LATEST_AI_NEWS:START -->
 ## 🔴 Live AI Intelligence
 
-**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2027-01-02 01:31 UTC**
+**160 registered sources · 61 provider monitors · AI-only filter v4 · snapshot 2027-01-02 08:22 UTC**
 
 | # | Source | Desk | Media | AI relevance | Headline |
 |---:|---|---|:---:|---|---|
-| 01 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [- ElevenLabs](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudUktb3ZxMEUxV08ycUxZYjFKNEpVZUxLSEUySmpUeWZNRlBBa2llQVZxV3dnVzVIemZqMzlTR1hHRk9sSXlOeGVTSGpFVUx6eWc4ZlFxTkE0XzA?oc=5) |
-| 02 | **ACM TechPolicy AI** | Compliance & Ethics | ◈ | ● HIGH | [Negotiating risk boundaries in AI for policing through mixed-stakeholder deliberation - ACM Digital Library](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RR2d6dksxYkFTY0lCZ1RJNTk4ekVZVERzSnZlWDVYMF84WUEzdTgwTjI2emlGRkh3bS1KX2hCLWdvZlpIQmY2RzBudGkyOHFGSjRZVGc2NnFVdw?oc=5) |
-| 03 | **Luma AI** | Industry | ◈ | ● HIGH | [- app.lumalabs.ai](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qQUlUMmtXb3E5ZDdEREQ4Ri1VS3E3bEpEek5mWGxxUGdIUm13dW0tUnFYcDNRQjFqbmdtZWwwR0tSdw?oc=5) |
-| 04 | **OpenRouter Blog** | Industry | ◈ | ● HIGH | [Universe - OpenRouter - OpenRouter](https://news.google.com/rss/articles/CBMiREFVX3lxTE9GdkpPa1BvUVZTZmpuOUhmQlMwbXFjZXRqUzljOG1KNUpaUW94VlBWUEUyaF93ek5FazVzX01GU1BnRDRQ?oc=5) |
-| 05 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Audio Detector - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSFdJbWdpZmxoZnpGZTcxb0pOWGZuMU9ZdEVwUVZJX3BzNEdkQlNsazNZaXp2M2tZbE9xc1h3UEV5SVluLXowaHZCR213b2VUcWc?oc=5) |
-| 06 | **The Verge AI** | Industry | 🖼️ | ● HIGH | [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) |
-| 07 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [Image & Video - ElevenLabs - ElevenLabs](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYWlDajk4Z0hPblMwemNiMUZYam1qeEpZQmttTnRxX0ZOSm52dTE2TDFPdDZ1dEl6TUJsZzV4YXZSTEJKeXJMMm9lUzdZdjFkOUhodGVkSVJURDRQNXhUVWVR?oc=5) |
-| 08 | **Runway News** | Industry | ◈ | ● HIGH | [A Conversation with Girish Balakrishnan & Joel Kuwahara — Screening room - Runway AI Festival](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0VjdBWENuOXRTenpUVHVtTjRGSHQwa0o0cFV5T01JWWw3NXNnajV6a1AtbEo3T1FXVjNWQ3JqSG9oRlFCTFVpcm9wcVV1aUdRelhzMU9JeFIwTVU3QmxER1JxN1ZsQQ?oc=5) |
-| 09 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
-| 10 | **Product Wire · SAP Joule** | Products & Agents | ◈ | ● HIGH | [Reverse-Engineering Enterprise AI: SAP Joule Studio, MCP, and A2A Security in 2027 + Video](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lZmZhTkNlSllfN2szYjFoVGtnejRDS3AxRHJ5VGM5dTlhUHhQUENsdC1ybmlKOGdmZnlr?oc=5) |
-| 11 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
-| 12 | **Luma AI** | Products & Agents | ◈ | ● HIGH | [API key - platform.lumalabs.ai](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5) |
+| 01 | **Product Wire · Notion AI** | Products & Agents | ◈ | ● HIGH | [Notion AI Pricing 2027: Plans, Cost & Add-On Status](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZazlGdUFfUW1EZ281ajZHTWFMUEZZcXMtWVBDeVhtVjEtc2g4R2xTblVjVGxPNE5XVkRxYTVzU24wM0w1ZnhuRHBncnVPek0?oc=5) |
+| 02 | **ElevenLabs Blog** | Industry | ◈ | ● HIGH | [- ElevenLabs](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudUktb3ZxMEUxV08ycUxZYjFKNEpVZUxLSEUySmpUeWZNRlBBa2llQVZxV3dnVzVIemZqMzlTR1hHRk9sSXlOeGVTSGpFVUx6eWc4ZlFxTkE0XzA?oc=5) |
+| 03 | **Luma AI** | Products & Agents | ◈ | ● HIGH | [API key - platform.lumalabs.ai](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAzeHBuaGs5ZlpXMjlKUVVUbDBoTlVXb3pFbVpOcEotRDBSU3g3cTUzRlp5RVhNSjhOV3p4RGNlMlN0NEE?oc=5) |
+| 04 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Usage Dashboard - Cursor - Cursor](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1d2R6RlhlT0NrNmlHMUkwSVltYzVJMm5CUzRPOEZHSGdPbzJxNzFBOWlPZGVaekVvVFBkZ3VVa0pyRmRtWUdKTnlB?oc=5) |
+| 05 | **Cursor Blog** | Industry | ◈ | ● HIGH | [Billing - Cursor - Cursor](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nV25Pa3V2bElCcXUwYzEwSlpmc0picHR5YlRKM0xoZnNhZXliY19hVWNvVms0X29kLWdSaHJ1YjhTYlZMcHdybXMyUGY?oc=5) |
+| 06 | **OpenRouter Blog** | Industry | ◈ | ● HIGH | [Sign In - OpenRouter - OpenRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE1SS2hXdGlxc1ZLVGF1YnJzbmdjWm1jUm5xVmpHQW5nSmptSEpQN2dPM1lTX1IyUThrUHNmcGdnODlKQTBLd3dSVUcwX196MlBlblZROXF1d1BielRVU0lkMlAzZWlMaTR6bU5PNFdsTTlyWTF4bkVzS0s4RQ?oc=5) |
+| 07 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) |
+| 08 | **arXiv cs.AI** | Compliance & Ethics | ◈ | ● HIGH | [An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247) |
+| 09 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [Akili: Recognition of Prior Exposure Under Bounded Language Model Memory](https://arxiv.org/abs/2612.49257) |
+| 10 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns](https://arxiv.org/abs/2612.49295) |
+| 11 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [On the reliability of introspective self-reports in language models](https://arxiv.org/abs/2612.49305) |
+| 12 | **arXiv cs.AI** | Research | ◈ | ● HIGH | [Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306) |
 
 [→ Full generated dataset](data/news.json) · [→ Core sources](config/sources.json) · [→ Extended sources](config/sources-extra.json) · [→ Full transparency catalog](PRIVACY-SOURCES.md)
 
